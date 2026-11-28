@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "note": "Biblioteca de la app: secciones de inicio, libros, estado (available / comingSoon / hidden), portadas y fichas de Amazon. Se actualiza sin recompilar publicando library.json en el servidor de contenido (docs/CONTENT_OPERATIONS.md). Nunca concede acceso de pago.",
+ "note": "Biblioteca de la app: secciones de inicio, libros, estado (available / comingSoon / hidden), portadas y fichas de Amazon. Se actualiza sin recompilar publicando library.json en el servidor de contenido (docs/CONTENT_OPERATIONS.md). Nunca concede acceso de pago. Enlaces de Amazon de Máquinas y de los libros de juegos tomados de la web publicada (opción D, 28-11-2026).",
  "seriesUrl": "https://www.amazon.es/dp/B0HNMR614S?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk",
  "shelves": [
   {
@@ -53,7 +53,8 @@
      "status": "available",
      "cover": {
       "asset": "assets/covers/maquinas.jpg"
-     }
+     },
+     "amazonUrl": "https://www.amazon.es/dp/B0HP8JKB5C"
     }
    ]
   },
@@ -72,7 +73,8 @@
      "cover": {
       "asset": "assets/covers/oceano-juegos.jpg"
      },
-     "teaser": "48 juegos y aventuras bajo el mar"
+     "teaser": "48 juegos y aventuras bajo el mar",
+     "amazonUrl": "https://www.amazon.es/dp/B0HP8N6GL5"
     },
     {
      "id": "dragones-juegos",
@@ -84,16 +86,20 @@
      "cover": {
       "asset": "assets/covers/dragones-juegos.jpg"
      },
-     "teaser": "48 juegos y aventuras con dragones"
+     "teaser": "48 juegos y aventuras con dragones",
+     "amazonUrl": "https://www.amazon.es/dp/B0HQ2P1894"
     },
     {
      "id": "dinosaurios-juegos",
      "kind": "activities",
-     "name": "Dinosaurios",
-     "title": "Ágata y los dinosaurios: juega y aprende",
-     "status": "comingSoon",
-     "teaser": "Nuevas misiones con dinosaurios",
-     "eta": "En preparación"
+     "name": "El valle de los dinosaurios",
+     "title": "Ágata y el valle de los dinosaurios",
+     "status": "available",
+     "teaser": "48 juegos y aventuras con dinosaurios",
+     "cover": {
+      "asset": "assets/covers/dinosaurios-juegos.jpg"
+     },
+     "manifest": "actividades/dinosaurios-juegos/manifest.json"
     },
     {
      "id": "maquinas-juegos",
