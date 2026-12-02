@@ -10,129 +10,986 @@
   "world": "dinosaurios",
   "pdf": "AGATA_VALLE_DINOSAURIOS_INTERIOR_KDP_80P_MAESTRO.pdf",
   "seed": 27,
-  "exportedAt": "2026-12-02T20:27:41+00:00"
+  "exportedAt": "2026-12-02T21:47:45+00:00"
  },
  "files": {
-  "01/escena.jpg": "1e22855f782a50ca7244075255e7c3fd59b3d0daf07837dee258c909cddfd0c5",
-  "01/zona.jpg": "7f8c13a57bc69ea190086cf1a8a4bfaae3d2a2902568cc076b9abfc0b4030757",
-  "02/escena.jpg": "700533341d5ea7569156b8be8dfc2b64966918848a93a3eedeb59ed4c8bfda16",
-  "02/zona.jpg": "c3354ac5dc406dc984ecb9cc17fbf4a428d6f31dd75c6b084073bcbd98c1884e",
-  "03/escena.jpg": "f6c4e6e1395655c8eb3c6c17251c3c4a48bf751cee782af5fdf729101a72c5b2",
-  "03/zona.jpg": "2309ba2dc941dc2aa94fac340995222656e25710a0b45e847f7470a67d9eb042",
-  "04/escena.jpg": "ffaa714e7f4266edba62d8412d63c9fc0fec9d05f78bd96b57c11fbddbbdaf53",
-  "04/zona.jpg": "d1453c01d67be1472a3287b90b17135f76e82ca53bacb9a0635fb5cab7654225",
-  "05/escena.jpg": "d45fe8f11f22e5cfb26a1fa0e324daa061ef99560b7bcecb9f705280a06c7757",
-  "05/zona.jpg": "021e651ef46ac81729589758903d551d927b224043765a3e52565c2928e2ba2d",
-  "06/escena.jpg": "e656a3a42c600cc2c5666516770aa20376276ee06a1a9a548dbc3f19dd99d277",
-  "06/zona.jpg": "283fc07f123eac098aa18c49d0309de556cc0d181e330eee6369a36d434c292f",
-  "07/escena.jpg": "3bed93dccf3c6ccea3e44c3bc92bc0fd09b956f47b97a6fbf96e75e1c917d97b",
-  "07/zona.jpg": "20a5e143d4952b28e8f7e80ef5a1278461ac7f227efabf1c2a5c78921ff084d6",
-  "08/escena.jpg": "2b5d42c068d8542daff1be3cc8a156307a5efb3a9cb3cb540273f692283ea057",
-  "08/zona.jpg": "021a102b883505e9f4b0b7c28d1ebfc596a1794a5d280e778a71c7cc98b51a31",
+  "01/escena.jpg": "ecf23ba0e95ce9b4d3cc4771d35855280d03aeb063eb4b4979812f8ad80f8d57",
+  "01/zona.jpg": "37f8f1e67568b93c46776a066f69db373ce25c7896426de354cf42d3b1a3b277",
+  "02/escena.jpg": "d45fe8f11f22e5cfb26a1fa0e324daa061ef99560b7bcecb9f705280a06c7757",
+  "02/zona.jpg": "021e651ef46ac81729589758903d551d927b224043765a3e52565c2928e2ba2d",
+  "03/escena.jpg": "700533341d5ea7569156b8be8dfc2b64966918848a93a3eedeb59ed4c8bfda16",
+  "03/zona.jpg": "c3354ac5dc406dc984ecb9cc17fbf4a428d6f31dd75c6b084073bcbd98c1884e",
+  "04/escena.jpg": "48cebf7ead19964155e16e42b0847fadea205a8b79c6cb7773c5ef13f36cb478",
+  "04/zona.jpg": "46b4325c7abb7b76841706129c38f39d90df78ceb91acf7c92261b0e79ce5efd",
+  "05/escena.jpg": "2b5d42c068d8542daff1be3cc8a156307a5efb3a9cb3cb540273f692283ea057",
+  "05/zona.jpg": "021a102b883505e9f4b0b7c28d1ebfc596a1794a5d280e778a71c7cc98b51a31",
+  "06/escena.jpg": "eea2fd15889d03b435b8903e9ad5cb5a1cd2e49b4718922d3edbc5389154a276",
+  "06/op-0.png": "8148a43db47895c726c465011d7f29c33a37435bcb0837f38ddb3f49c5b4c984",
+  "06/op-1.png": "1f8dc7df215e064b03203a67ea942da56ed7c22bafe5af29a8ac1f3d1a53f3e0",
+  "06/zona.jpg": "0e21da0a8929e61f263a069020ef3fc45178d18a13294d666f4aaafecc02a976",
+  "07/escena.jpg": "f6c4e6e1395655c8eb3c6c17251c3c4a48bf751cee782af5fdf729101a72c5b2",
+  "07/zona.jpg": "2309ba2dc941dc2aa94fac340995222656e25710a0b45e847f7470a67d9eb042",
+  "08/escena.jpg": "3bed93dccf3c6ccea3e44c3bc92bc0fd09b956f47b97a6fbf96e75e1c917d97b",
+  "08/zona.jpg": "20a5e143d4952b28e8f7e80ef5a1278461ac7f227efabf1c2a5c78921ff084d6",
   "09/escena.jpg": "8f30a6721f7425217d89f1b5b0f7b3c515d3be5fb57c7f7d840807245ef4050a",
   "09/zona.jpg": "bc78721b108126080c93a3217b1186e6d99fe10d7641bece6de0512ad8198fdf",
-  "10/escena.jpg": "48cebf7ead19964155e16e42b0847fadea205a8b79c6cb7773c5ef13f36cb478",
-  "10/zona.jpg": "46b4325c7abb7b76841706129c38f39d90df78ceb91acf7c92261b0e79ce5efd",
-  "11/escena.jpg": "431055b98a0badf578aa8d28e8a315e36f093d1151af67654e8264ea317a0ea4",
-  "11/zona.jpg": "40eed7e13903800207b0b2689b90b3a38b56b160bc72a4b160c696d3261652d9",
-  "12/escena.jpg": "391bab126188063f3e2f47f15aecf086f82b3ff654b403528ac5b3d624787d31",
-  "12/zona.jpg": "b8e79f42794cf6b9450ae5595c12fea8471193e4052f6007f7e00fe375a195d0",
-  "13/escena.jpg": "eea2fd15889d03b435b8903e9ad5cb5a1cd2e49b4718922d3edbc5389154a276",
-  "13/op-0.png": "8148a43db47895c726c465011d7f29c33a37435bcb0837f38ddb3f49c5b4c984",
-  "13/op-1.png": "1f8dc7df215e064b03203a67ea942da56ed7c22bafe5af29a8ac1f3d1a53f3e0",
-  "13/zona.jpg": "0e21da0a8929e61f263a069020ef3fc45178d18a13294d666f4aaafecc02a976",
-  "14/escena.jpg": "ecf23ba0e95ce9b4d3cc4771d35855280d03aeb063eb4b4979812f8ad80f8d57",
-  "14/zona.jpg": "37f8f1e67568b93c46776a066f69db373ce25c7896426de354cf42d3b1a3b277",
-  "15/escena.jpg": "1d1df78808c4bdd08f533991e3e29a67848585736edda1f3536e168dc0f4f156",
-  "15/zona.jpg": "3f8b507adacfc1ec59d8323b9cd54e34a7a3dc5348d2195ce7e2129b019c8a15",
-  "16/escena.jpg": "232da6c60a44ecfd2d8635ade8ec8226e850f1b4f86de08549fc10629be70d49",
-  "16/zona.jpg": "71a54c464cbf99e411f2608601344d67a7f1bad58f0a7959b2e50d884079ce9a",
-  "17/escena.jpg": "1304f06d83d4a7453201a8403f11438a27e5e4783f9da82230e920b24850ecbb",
-  "17/op-0.png": "f07fa494f45027169a3cda8cf6ffd609a36276afbf1a9cae3350e22d596ad934",
-  "17/op-1.png": "87fe6906797d57fa2ec9ff9fadd8878476cc35b6ca9d0695a3df35ffd04dcaba",
-  "17/zona.jpg": "b62bdbca6f3d67392eb91a2fae689028946d7e012f865c233718ccdffc613480",
-  "18/escena.jpg": "b91c1fdc496965b4ace18a070164e99e19545b07816cd791b205e48ffd5efe1a",
-  "18/zona.jpg": "f4ec37ca79bd79d58a3f342b0b910624a15ea47f0cbc6c3b6455b1fff362c298",
-  "19/escena.jpg": "fcbda5e23b60f7dddf4cbd2914d753a33689a2f1090e8d45d9cf3ad2daaf5478",
-  "19/zona.jpg": "48e5f4f11d736640553759cc6eeea4d713aa3b23b19994f57547e871344873e5",
-  "20/escena.jpg": "0b0436dac77bbb2bbbffc227245dfc9a0ef48f9f1ac674c996133dcc2c5eae14",
-  "20/zona.jpg": "6e83d2b9b5f2a72a7627f4094a565c9a5efbf77f53ce64509f292dd1310d67a0",
-  "21/escena.jpg": "6886364ee7388fbaae9364f61817c72dc8efbc353272a2a80132a5c104c78ddb",
-  "21/zona.jpg": "a328ef6a7770fe9d0ad95770f35f722b99e3f14975a85fb65354a1bfc38f71e9",
-  "22/escena.jpg": "121d33011a8d1950f8a074e4d5dc88715a83e98d7f927418b65d7b6270dea22e",
-  "22/zona.jpg": "0fda969c18c277b0201261d70caffb5c145a1695c367b2f53232f50d1ce43992",
-  "23/escena.jpg": "ba757a8bd7ca5100095b37efb67b32cbf3d1517e8ce1739b6ff7d15866001b24",
-  "23/zona.jpg": "162c83c8ab221353de20d05c44209346fb310b6e50925ce8b6fa80760db92e85",
-  "24/escena.jpg": "8919bf0c87547a138af4ca0597e8d2ec81813aea5155022cda8b256d5f9f4dd9",
-  "24/zona.jpg": "3ad44138cc8083d4bf5b657e4a7ed83f6a05adc7994707fba7f69bf74b471d91",
-  "25/escena.jpg": "84c91cbf581fc958c6cd6fc5c8912d51a6a176baa2c902a644f9074bc74db8b6",
-  "25/zona.jpg": "bf9a175890d987634a32d856b15b3561356e1e74d1320f48b5ae3f1b64519c15",
-  "26/escena.jpg": "771170df75d1e979342bbf81dbf2ce15452d0d7caeb68106db1f3a2a7fa72027",
-  "26/zona.jpg": "2541fb5cd9488fe776f786810ab96f542e3bed37fc46b863c9535b5a05b777c1",
-  "27/escena.jpg": "06c8a64ceed6f30bcf9c54dfbcfb334a9bf3c8d029a6b7497154382f9833b18e",
-  "27/zona.jpg": "192bda91656e496b5e34f21185ff786e1646208a55057cd11ad4f720e0207f89",
-  "28/escena.jpg": "39263231ba892a426400614f748098de7e57ad8d3b0ff0134f1246f485c47e63",
-  "28/op-0.png": "a456acbc61d95a38bd0913d78ef6460dadba4e66ef52cd0bb66b85cb8b9ad3a6",
-  "28/op-1.png": "c04434b32bd5a3117ef71a6faa19cae4852dc6d2f6d65c58a0b625c30e0d18a8",
-  "28/zona.jpg": "75cf812d4524a59da304cf1e1550446834dd0ff67a0084262a3c0913c5c14e91",
-  "29/escena.jpg": "5b8f99143fb8b7b5545c090dbd1a7d15778b58a7ccc3addd2b0d86dce7128bc3",
-  "29/zona.jpg": "cf348c982ae784d09c0aad9eacd49a2c31b6793eb6edd37cdfad26066f2d85ce",
-  "30/escena.jpg": "ee0d0a44f6e7d9cb33bb73623d10713730c9ab85a93c2d3ccda7fd57f3832b6b",
-  "30/zona.jpg": "f51a247215c9bd4b5b8821a3d8a73ffcb7cec4060557a4cbf5f2a913143d28bc",
-  "31/escena.jpg": "a54d375f4611584da4d1d669f6319f34f5688e7ddfc3ee4d0c9807e20f5e5709",
-  "31/zona.jpg": "556438d449167238c390342232e7aece18f73d59648fe56debcb9e222a0da9ea",
-  "32/escena.jpg": "483b8ded90346d6bf631216374321d9ed19c1ddf6a16e5cb721c7e26fb3a8e9b",
-  "32/zona.jpg": "bb594738967c0cf9e2f31bc32151cd5cbdce0e244f9936f1ff132b0ea6cf170e",
-  "33/escena.jpg": "5aec3689c078afa0116ef2bd6c9f7bf7a6b10d03b87965edb86567026c99c1d4",
-  "33/zona.jpg": "589ab4c21e4e104e1a05ef4a6a757ccd44918a40643f135ef8d227ec93021d3f",
-  "34/escena.jpg": "c9f03ceb47c4f834e06401f322b05de1972b8b36d0a8fc3a3138a7feb3a44b22",
-  "34/zona.jpg": "a677f1d6ff77ab11d893f021bb568730a8659e41d25aa55f1336d15854f63a20",
-  "35/escena.jpg": "a2417183b560855e1b32926c58fdccfe98b56de8c742551ed5900061797ed337",
-  "35/zona.jpg": "24b4a970c553ec6011296b51836dbaa01727e3948fa8d7533aa76ff1b8b61038",
-  "36/escena.jpg": "3c7f66835b516b05499a5bbfe5c2e94b16973b51e43428965502a18cc6d99449",
-  "36/op-0.png": "80b7bc5e6d17a15fa989107f773da5f2d0fd4b1f062b855a7e5859437354cb7e",
-  "36/op-1.png": "05285406e219d6ea77f7a655ab4301ece99db8d460113ac37e2d644e34e06ae2",
-  "36/zona.jpg": "9fff4af5747b772427e02efb5f8441cca7b6446ca4900983bbe074753be9ef75",
-  "37/escena.jpg": "f791fad34134ac1803a2543e65f9594102cd7f642219ddf7cd81b346d275b10b",
-  "37/zona.jpg": "5f8e7b4805a13cd1df89377e003db49b07680b7c4a91e468afdf62e57df9966d",
+  "10/escena.jpg": "ffaa714e7f4266edba62d8412d63c9fc0fec9d05f78bd96b57c11fbddbbdaf53",
+  "10/zona.jpg": "d1453c01d67be1472a3287b90b17135f76e82ca53bacb9a0635fb5cab7654225",
+  "11/escena.jpg": "232da6c60a44ecfd2d8635ade8ec8226e850f1b4f86de08549fc10629be70d49",
+  "11/zona.jpg": "71a54c464cbf99e411f2608601344d67a7f1bad58f0a7959b2e50d884079ce9a",
+  "12/escena.jpg": "e656a3a42c600cc2c5666516770aa20376276ee06a1a9a548dbc3f19dd99d277",
+  "12/zona.jpg": "283fc07f123eac098aa18c49d0309de556cc0d181e330eee6369a36d434c292f",
+  "13/escena.jpg": "391bab126188063f3e2f47f15aecf086f82b3ff654b403528ac5b3d624787d31",
+  "13/zona.jpg": "b8e79f42794cf6b9450ae5595c12fea8471193e4052f6007f7e00fe375a195d0",
+  "14/escena.jpg": "1e22855f782a50ca7244075255e7c3fd59b3d0daf07837dee258c909cddfd0c5",
+  "14/op-inicio.png": "602dd539b104dcbbd9ad6d90c195c50d7792467ab365c77cffe2293da8a84d11",
+  "14/op-meta.png": "38281044e807f4cad30d5217edb059aab146ccffc7f9822fd79e2b2a9e466e44",
+  "14/zona.jpg": "7f8c13a57bc69ea190086cf1a8a4bfaae3d2a2902568cc076b9abfc0b4030757",
+  "15/escena.jpg": "431055b98a0badf578aa8d28e8a315e36f093d1151af67654e8264ea317a0ea4",
+  "15/op-inicio.png": "602dd539b104dcbbd9ad6d90c195c50d7792467ab365c77cffe2293da8a84d11",
+  "15/op-meta.png": "efc3b52b7e3a69144cc1b3c0b66a3e40b492ab055b6f10f2095da24da26cd1d3",
+  "15/zona.jpg": "40eed7e13903800207b0b2689b90b3a38b56b160bc72a4b160c696d3261652d9",
+  "16/escena.jpg": "1d1df78808c4bdd08f533991e3e29a67848585736edda1f3536e168dc0f4f156",
+  "16/zona.jpg": "3f8b507adacfc1ec59d8323b9cd54e34a7a3dc5348d2195ce7e2129b019c8a15",
+  "17/escena.jpg": "b91c1fdc496965b4ace18a070164e99e19545b07816cd791b205e48ffd5efe1a",
+  "17/zona.jpg": "f4ec37ca79bd79d58a3f342b0b910624a15ea47f0cbc6c3b6455b1fff362c298",
+  "18/escena.jpg": "fcbda5e23b60f7dddf4cbd2914d753a33689a2f1090e8d45d9cf3ad2daaf5478",
+  "18/zona.jpg": "48e5f4f11d736640553759cc6eeea4d713aa3b23b19994f57547e871344873e5",
+  "19/escena.jpg": "a54d375f4611584da4d1d669f6319f34f5688e7ddfc3ee4d0c9807e20f5e5709",
+  "19/zona.jpg": "556438d449167238c390342232e7aece18f73d59648fe56debcb9e222a0da9ea",
+  "20/escena.jpg": "1304f06d83d4a7453201a8403f11438a27e5e4783f9da82230e920b24850ecbb",
+  "20/op-0.png": "f07fa494f45027169a3cda8cf6ffd609a36276afbf1a9cae3350e22d596ad934",
+  "20/op-1.png": "87fe6906797d57fa2ec9ff9fadd8878476cc35b6ca9d0695a3df35ffd04dcaba",
+  "20/zona.jpg": "b62bdbca6f3d67392eb91a2fae689028946d7e012f865c233718ccdffc613480",
+  "21/escena.jpg": "39263231ba892a426400614f748098de7e57ad8d3b0ff0134f1246f485c47e63",
+  "21/op-0.png": "a456acbc61d95a38bd0913d78ef6460dadba4e66ef52cd0bb66b85cb8b9ad3a6",
+  "21/op-1.png": "c04434b32bd5a3117ef71a6faa19cae4852dc6d2f6d65c58a0b625c30e0d18a8",
+  "21/zona.jpg": "75cf812d4524a59da304cf1e1550446834dd0ff67a0084262a3c0913c5c14e91",
+  "22/escena.jpg": "3c7f66835b516b05499a5bbfe5c2e94b16973b51e43428965502a18cc6d99449",
+  "22/op-0.png": "80b7bc5e6d17a15fa989107f773da5f2d0fd4b1f062b855a7e5859437354cb7e",
+  "22/op-1.png": "05285406e219d6ea77f7a655ab4301ece99db8d460113ac37e2d644e34e06ae2",
+  "22/zona.jpg": "9fff4af5747b772427e02efb5f8441cca7b6446ca4900983bbe074753be9ef75",
+  "23/escena.jpg": "121d33011a8d1950f8a074e4d5dc88715a83e98d7f927418b65d7b6270dea22e",
+  "23/zona.jpg": "0fda969c18c277b0201261d70caffb5c145a1695c367b2f53232f50d1ce43992",
+  "24/escena.jpg": "483b8ded90346d6bf631216374321d9ed19c1ddf6a16e5cb721c7e26fb3a8e9b",
+  "24/zona.jpg": "bb594738967c0cf9e2f31bc32151cd5cbdce0e244f9936f1ff132b0ea6cf170e",
+  "25/escena.jpg": "06c8a64ceed6f30bcf9c54dfbcfb334a9bf3c8d029a6b7497154382f9833b18e",
+  "25/zona.jpg": "192bda91656e496b5e34f21185ff786e1646208a55057cd11ad4f720e0207f89",
+  "26/escena.jpg": "5aec3689c078afa0116ef2bd6c9f7bf7a6b10d03b87965edb86567026c99c1d4",
+  "26/zona.jpg": "589ab4c21e4e104e1a05ef4a6a757ccd44918a40643f135ef8d227ec93021d3f",
+  "27/escena.jpg": "ba757a8bd7ca5100095b37efb67b32cbf3d1517e8ce1739b6ff7d15866001b24",
+  "27/zona.jpg": "162c83c8ab221353de20d05c44209346fb310b6e50925ce8b6fa80760db92e85",
+  "28/escena.jpg": "a2417183b560855e1b32926c58fdccfe98b56de8c742551ed5900061797ed337",
+  "28/zona.jpg": "24b4a970c553ec6011296b51836dbaa01727e3948fa8d7533aa76ff1b8b61038",
+  "29/escena.jpg": "8919bf0c87547a138af4ca0597e8d2ec81813aea5155022cda8b256d5f9f4dd9",
+  "29/zona.jpg": "3ad44138cc8083d4bf5b657e4a7ed83f6a05adc7994707fba7f69bf74b471d91",
+  "30/escena.jpg": "0b0436dac77bbb2bbbffc227245dfc9a0ef48f9f1ac674c996133dcc2c5eae14",
+  "30/zona.jpg": "6e83d2b9b5f2a72a7627f4094a565c9a5efbf77f53ce64509f292dd1310d67a0",
+  "31/escena.jpg": "ee0d0a44f6e7d9cb33bb73623d10713730c9ab85a93c2d3ccda7fd57f3832b6b",
+  "31/zona.jpg": "f51a247215c9bd4b5b8821a3d8a73ffcb7cec4060557a4cbf5f2a913143d28bc",
+  "32/escena.jpg": "771170df75d1e979342bbf81dbf2ce15452d0d7caeb68106db1f3a2a7fa72027",
+  "32/zona.jpg": "2541fb5cd9488fe776f786810ab96f542e3bed37fc46b863c9535b5a05b777c1",
+  "33/escena.jpg": "6886364ee7388fbaae9364f61817c72dc8efbc353272a2a80132a5c104c78ddb",
+  "33/op-inicio.png": "e4472ef171425f542118a505909ad83d705cd3262fa6afccdd617deb6c968641",
+  "33/op-meta.png": "c42f5ca0efcebf1cb409f93d4e1c55351fda83c38d49059c1bc9ff1d83a59762",
+  "33/zona.jpg": "a328ef6a7770fe9d0ad95770f35f722b99e3f14975a85fb65354a1bfc38f71e9",
+  "34/escena.jpg": "84c91cbf581fc958c6cd6fc5c8912d51a6a176baa2c902a644f9074bc74db8b6",
+  "34/op-inicio.png": "e4472ef171425f542118a505909ad83d705cd3262fa6afccdd617deb6c968641",
+  "34/op-meta.png": "7302ebf617438f79802dc3d2bd4b4828d290c7dea764931d11b459f838aade0e",
+  "34/zona.jpg": "bf9a175890d987634a32d856b15b3561356e1e74d1320f48b5ae3f1b64519c15",
+  "35/escena.jpg": "5b8f99143fb8b7b5545c090dbd1a7d15778b58a7ccc3addd2b0d86dce7128bc3",
+  "35/zona.jpg": "cf348c982ae784d09c0aad9eacd49a2c31b6793eb6edd37cdfad26066f2d85ce",
+  "36/escena.jpg": "c9f03ceb47c4f834e06401f322b05de1972b8b36d0a8fc3a3138a7feb3a44b22",
+  "36/op-inicio.png": "e4472ef171425f542118a505909ad83d705cd3262fa6afccdd617deb6c968641",
+  "36/op-meta.png": "735ed7ca262163af1836d152488eaa6b5c4713a600cc82c86085fecce6a3320f",
+  "36/zona.jpg": "a677f1d6ff77ab11d893f021bb568730a8659e41d25aa55f1336d15854f63a20",
+  "37/escena.jpg": "c7d99d22811665ec3e633a1573032fe47ae45127ebfbea1afcd838b4a6a392ab",
+  "37/zona.jpg": "cdd87552f01d1e8cb06bdd4c49ec7a6ad53c8c2c68fcb985d3732e656c956968",
   "38/escena.jpg": "5cc7aea668f68d816dd6f11cc5cfc82afe6dbacb56dd496a6734029c88b123d2",
   "38/zona.jpg": "20523f0de8570ccb1b6a73d64b662e394c1c737c8fcf2e736b7a3005afb760eb",
-  "39/escena.jpg": "d5e4b7d1218a79e628f8086c017ead1c2c5c830db525382a205906153d7f04a3",
-  "39/zona.jpg": "4a2ea43a7d408711352d3efb8af6639dce2d455ac251cad35006eb62cade9ca7",
-  "40/escena.jpg": "4f6ddf00c9cd973fdddcf33c3d2625d15b37496ff4d6b1f463f7552a41709a21",
-  "40/zona.jpg": "0cbd37020e01a19f148a8e74b06572afc888353f520116a550894fabb2044959",
-  "41/escena.jpg": "d317967fb8d8eceabe11d9bce9e355a36555828b8111782b3327e76567b8d6a9",
-  "41/op-0.png": "ef60afcf1889196124ed71a6cc9bbcf11556c3878121fe57360454d2f5add0a2",
-  "41/op-1.png": "0f204e0c98a4c4681b4fd9562d9a8e62a1461b50c9811a8863e431af8dcca678",
-  "41/zona.jpg": "19502c2c706f0f1a998e3031797a7178f5557a3cb9b15a48842f3d5aa485191f",
-  "42/escena.jpg": "1278b5c9d5aed599e820a28ff2280bf453358a91e32970297dacb6ddf37e6dee",
-  "42/zona.jpg": "eb085991cf659f5fa00d5de65003a3c2370e4789626e5f135fc082320617dffa",
-  "43/escena.jpg": "f83421f19c831dcebf02bbabd81b02b56cdcbc928d1731e51dd04c7f7eddb10a",
-  "43/op-0-0.png": "1f8dc7df215e064b03203a67ea942da56ed7c22bafe5af29a8ac1f3d1a53f3e0",
-  "43/op-0-1.png": "ef60afcf1889196124ed71a6cc9bbcf11556c3878121fe57360454d2f5add0a2",
-  "43/op-0-2.png": "7c0a457ae9fafcb96b9960146735fe1d2ba157ef77ad2dcb9754ce1ef909dfd7",
-  "43/op-1-0.png": "59289e2aaeb98b96d81e80d5c3b69de9304e412f3e7dff25275fa6c3f8be2680",
-  "43/op-1-1.png": "0eed898de8ee3895f1e6f0767659595a3e5c68456f68c9bdfbfc3d907f0e2ead",
-  "43/zona.jpg": "859658e72313ef81263417f9c6903689670a4b48c6cd50260812b6e04efbed9f",
-  "44/escena.jpg": "d914a4e81cd87bbeef99646994acc94d0bf20425aae0e7976072c3e10ca13b58",
-  "44/zona.jpg": "0400de877d1c59cd610cd8edb8914d239517ff1ebb94d952b9559408bbef4bb1",
-  "45/escena.jpg": "b323a690e7940085818a69474c4d41d178b4b6bff69696233d9c5376ef680225",
-  "45/zona.jpg": "21ce4af7a9a111b1361e40560c4dc71e41dcd8f1d0e686fa6f6cabc056bb2256",
-  "46/escena.jpg": "d4b86fe525524e883afc04cfdde5d8aabf36778ca79da4e68ff53a00b7f9e239",
-  "46/zona.jpg": "2591531f40a6f120abff0da5c38b2f96fa6f936f3c0b0e4b044888ef975b33dd",
-  "47/escena.jpg": "c7d99d22811665ec3e633a1573032fe47ae45127ebfbea1afcd838b4a6a392ab",
-  "47/zona.jpg": "cdd87552f01d1e8cb06bdd4c49ec7a6ad53c8c2c68fcb985d3732e656c956968",
-  "48/escena.jpg": "b48346894065dad172c49047c912e6ea7f3affd8de31fc8ecc5f0993e53b8a1c",
-  "48/zona.jpg": "0cb569f57af2d0c53489c47982f466de61e215c1046306a59c57f6c7c0fc3728"
+  "39/escena.jpg": "d317967fb8d8eceabe11d9bce9e355a36555828b8111782b3327e76567b8d6a9",
+  "39/op-0.png": "ef60afcf1889196124ed71a6cc9bbcf11556c3878121fe57360454d2f5add0a2",
+  "39/op-1.png": "0f204e0c98a4c4681b4fd9562d9a8e62a1461b50c9811a8863e431af8dcca678",
+  "39/zona.jpg": "19502c2c706f0f1a998e3031797a7178f5557a3cb9b15a48842f3d5aa485191f",
+  "40/escena.jpg": "d4b86fe525524e883afc04cfdde5d8aabf36778ca79da4e68ff53a00b7f9e239",
+  "40/zona.jpg": "2591531f40a6f120abff0da5c38b2f96fa6f936f3c0b0e4b044888ef975b33dd",
+  "41/escena.jpg": "4f6ddf00c9cd973fdddcf33c3d2625d15b37496ff4d6b1f463f7552a41709a21",
+  "41/zona.jpg": "0cbd37020e01a19f148a8e74b06572afc888353f520116a550894fabb2044959",
+  "42/escena.jpg": "d914a4e81cd87bbeef99646994acc94d0bf20425aae0e7976072c3e10ca13b58",
+  "42/zona.jpg": "0400de877d1c59cd610cd8edb8914d239517ff1ebb94d952b9559408bbef4bb1",
+  "43/escena.jpg": "b48346894065dad172c49047c912e6ea7f3affd8de31fc8ecc5f0993e53b8a1c",
+  "43/zona.jpg": "0cb569f57af2d0c53489c47982f466de61e215c1046306a59c57f6c7c0fc3728",
+  "44/escena.jpg": "f791fad34134ac1803a2543e65f9594102cd7f642219ddf7cd81b346d275b10b",
+  "44/zona.jpg": "5f8e7b4805a13cd1df89377e003db49b07680b7c4a91e468afdf62e57df9966d",
+  "45/escena.jpg": "1278b5c9d5aed599e820a28ff2280bf453358a91e32970297dacb6ddf37e6dee",
+  "45/zona.jpg": "eb085991cf659f5fa00d5de65003a3c2370e4789626e5f135fc082320617dffa",
+  "46/escena.jpg": "f83421f19c831dcebf02bbabd81b02b56cdcbc928d1731e51dd04c7f7eddb10a",
+  "46/op-0-0.png": "1f8dc7df215e064b03203a67ea942da56ed7c22bafe5af29a8ac1f3d1a53f3e0",
+  "46/op-0-1.png": "ef60afcf1889196124ed71a6cc9bbcf11556c3878121fe57360454d2f5add0a2",
+  "46/op-0-2.png": "7c0a457ae9fafcb96b9960146735fe1d2ba157ef77ad2dcb9754ce1ef909dfd7",
+  "46/op-1-0.png": "59289e2aaeb98b96d81e80d5c3b69de9304e412f3e7dff25275fa6c3f8be2680",
+  "46/op-1-1.png": "0eed898de8ee3895f1e6f0767659595a3e5c68456f68c9bdfbfc3d907f0e2ead",
+  "46/zona.jpg": "859658e72313ef81263417f9c6903689670a4b48c6cd50260812b6e04efbed9f",
+  "47/escena.jpg": "d5e4b7d1218a79e628f8086c017ead1c2c5c830db525382a205906153d7f04a3",
+  "47/zona.jpg": "4a2ea43a7d408711352d3efb8af6639dce2d455ac251cad35006eb62cade9ca7",
+  "48/escena.jpg": "b323a690e7940085818a69474c4d41d178b4b6bff69696233d9c5376ef680225",
+  "48/op-inicio.png": "ecc4da06f70393b00c0ca2e624fa5bb4ee410cfbde3b03bef8ea29df76e0d2b4",
+  "48/op-meta.png": "b05699a2ff925165e2e2a2fb940d43edbd3714054759d48b0c18dcad6cd2c498",
+  "48/zona.jpg": "21ce4af7a9a111b1361e40560c4dc71e41dcd8f1d0e686fa6f6cabc056bb2256"
  },
  "missions": [
   {
    "number": 1,
+   "bookNumber": 14,
    "chapter": 1,
-   "chapterTitle": "El valle de los helechos",
+   "chapterTitle": "Primeros pasos",
+   "title": "¿Qué sobra en el nido?",
+   "level": "facil",
+   "instruction": "En cada fila hay un dibujo diferente. Tócalo.",
+   "type": "find",
+   "game": {
+    "items": [
+     {
+      "rect": [
+       9.0,
+       6.8,
+       106.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       133.8,
+       6.8,
+       106.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       258.7,
+       6.8,
+       106.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       383.5,
+       6.8,
+       106.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       9.0,
+       110.9,
+       106.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       133.8,
+       110.9,
+       106.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       258.7,
+       110.9,
+       106.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       383.5,
+       110.9,
+       106.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       9.0,
+       215.0,
+       106.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       133.8,
+       215.0,
+       106.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       258.7,
+       215.0,
+       106.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       383.5,
+       215.0,
+       106.8,
+       90.6
+      ],
+      "target": false
+     }
+    ]
+   },
+   "fabrica": "intruso",
+   "access": "free"
+  },
+  {
+   "number": 2,
+   "bookNumber": 5,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "El vuelo de la libélula",
+   "level": "facil",
+   "instruction": "Sigue con el lápiz el vuelo de la libélula hasta cada amigo.",
+   "type": "draw",
+   "game": {},
+   "fabrica": "trazo",
+   "access": "free"
+  },
+  {
+   "number": 3,
+   "bookNumber": 2,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Libélulas entre los helechos",
+   "level": "facil",
+   "instruction": "Entre los helechos vuelan 4 libélulas. Encuéntralas y haz un círculo a cada una.",
+   "type": "find",
+   "game": {
+    "items": [
+     {
+      "rect": [
+       115.1,
+       23.0,
+       65.6,
+       65.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       234.6,
+       32.9,
+       73.9,
+       73.9
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       416.9,
+       7.2,
+       71.2,
+       71.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       340.5,
+       50.5,
+       64.7,
+       64.7
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       412.6,
+       101.6,
+       64.4,
+       64.4
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       114.7,
+       142.6,
+       67.6,
+       67.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       188.8,
+       141.7,
+       66.2,
+       66.2
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       297.2,
+       124.2,
+       70.3,
+       70.3
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       108.4,
+       223.3,
+       66.2,
+       66.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       205.7,
+       219.0,
+       63.3,
+       63.3
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       288.2,
+       208.4,
+       71.4,
+       71.4
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       403.1,
+       222.2,
+       62.9,
+       62.9
+      ],
+      "target": false
+     }
+    ]
+   },
+   "fabrica": "busca",
+   "access": "free"
+  },
+  {
+   "number": 4,
+   "bookNumber": 10,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Huevos grandes y pequeños",
+   "level": "facil",
+   "instruction": "Toca los dibujos del más pequeño al más grande.",
+   "type": "order",
+   "game": {
+    "items": [
+     [
+      37.2,
+      98.5,
+      91.9,
+      120.1
+     ],
+     [
+      187.5,
+      56.3,
+      124.4,
+      162.2
+     ],
+     [
+      384.0,
+      134.3,
+      64.7,
+      84.3
+     ]
+    ],
+    "order": [
+     2,
+     0,
+     1
+    ]
+   },
+   "fabrica": "tamanos",
+   "access": "premium"
+  },
+  {
+   "number": 5,
+   "bookNumber": 8,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "El retrato del dinosaurio verde",
+   "level": "facil",
+   "instruction": "Colorea el dibujo como el modelo.",
+   "type": "draw",
+   "game": {},
+   "fabrica": "colorea_modelo",
+   "access": "premium"
+  },
+  {
+   "number": 6,
+   "bookNumber": 13,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Bebés que salen del huevo",
+   "level": "facil",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 3,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 2,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium"
+  },
+  {
+   "number": 7,
+   "bookNumber": 3,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Huevos en la orilla",
+   "level": "facil",
+   "instruction": "Toca un grupo y después su número.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      0.0,
+      3.2,
+      249.9,
+      97.8
+     ],
+     [
+      0.0,
+      107.3,
+      249.9,
+      97.8
+     ],
+     [
+      0.0,
+      211.4,
+      249.9,
+      97.8
+     ]
+    ],
+    "shadows": [
+     [
+      365.7,
+      31.8,
+      40.6,
+      40.6
+     ],
+     [
+      365.7,
+      135.9,
+      40.6,
+      40.6
+     ],
+     [
+      365.7,
+      240.0,
+      40.6,
+      40.6
+     ]
+    ],
+    "accept": [
+     [
+      2
+     ],
+     [
+      0
+     ],
+     [
+      1
+     ]
+    ]
+   },
+   "fabrica": "cantidades",
+   "access": "premium"
+  },
+  {
+   "number": 8,
+   "bookNumber": 7,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Mariposas por parejas",
+   "level": "facil",
+   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      9.0,
+      11.5,
+      106.8,
+      79.5
+     ],
+     [
+      133.8,
+      10.1,
+      106.8,
+      82.2
+     ],
+     [
+      258.7,
+      2.9,
+      106.8,
+      96.7
+     ],
+     [
+      383.5,
+      10.8,
+      106.8,
+      80.9
+     ]
+    ],
+    "shadows": [
+     [
+      9.0,
+      220.4,
+      106.8,
+      80.9
+     ],
+     [
+      133.8,
+      221.0,
+      106.8,
+      79.5
+     ],
+     [
+      258.7,
+      219.7,
+      106.8,
+      82.2
+     ],
+     [
+      383.5,
+      212.5,
+      106.8,
+      96.7
+     ]
+    ],
+    "accept": [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "fabrica": "parejas",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 9,
+   "bookNumber": 9,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Parejas en el nido",
+   "level": "facil",
+   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      9.0,
+      4.1,
+      106.8,
+      94.6
+     ],
+     [
+      147.8,
+      0.0,
+      78.9,
+      102.7
+     ],
+     [
+      269.0,
+      0.0,
+      85.8,
+      102.7
+     ],
+     [
+      383.5,
+      7.0,
+      106.8,
+      88.8
+     ]
+    ],
+    "shadows": [
+     [
+      19.4,
+      209.6,
+      85.8,
+      102.7
+     ],
+     [
+      133.8,
+      213.6,
+      106.8,
+      94.6
+     ],
+     [
+      258.7,
+      216.5,
+      106.8,
+      88.8
+     ],
+     [
+      397.5,
+      209.6,
+      78.9,
+      102.7
+     ]
+    ],
+    "accept": [
+     [
+      1
+     ],
+     [
+      3
+     ],
+     [
+      0
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "fabrica": "parejas",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 10,
+   "bookNumber": 4,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "¿De quién es esta sombra?",
+   "level": "facil",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      43.3,
+      0.0,
+      80.0,
+      102.7
+     ],
+     [
+      182.1,
+      0.0,
+      135.4,
+      102.7
+     ],
+     [
+      347.2,
+      0.0,
+      138.1,
+      102.7
+     ]
+    ],
+    "shadows": [
+     [
+      14.2,
+      209.6,
+      138.1,
+      102.7
+     ],
+     [
+      209.8,
+      209.6,
+      80.0,
+      102.7
+     ],
+     [
+      348.6,
+      209.6,
+      135.4,
+      102.7
+     ]
+    ],
+    "accept": [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 11,
+   "bookNumber": 16,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Sombras al atardecer",
+   "level": "facil",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      15.5,
+      0.0,
+      135.4,
+      102.7
+     ],
+     [
+      187.7,
+      0.0,
+      124.2,
+      102.7
+     ],
+     [
+      347.2,
+      0.0,
+      138.1,
+      102.7
+     ]
+    ],
+    "shadows": [
+     [
+      14.2,
+      209.6,
+      138.1,
+      102.7
+     ],
+     [
+      182.1,
+      209.6,
+      135.4,
+      102.7
+     ],
+     [
+      354.2,
+      209.6,
+      124.2,
+      102.7
+     ]
+    ],
+    "accept": [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 12,
+   "bookNumber": 6,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "El nido que cambió",
+   "level": "facil",
+   "instruction": "Compara los dos nidos: en el de la derecha han cambiado 3 cosas. ¿Cuáles son?",
+   "type": "differences",
+   "game": {
+    "pictures": [
+     [
+      0.0,
+      2.3,
+      240.9,
+      307.8
+     ],
+     [
+      258.9,
+      2.3,
+      240.9,
+      307.8
+     ]
+    ],
+    "changes": [
+     [
+      [
+       132.3,
+       218.3,
+       82.7,
+       82.7
+      ],
+      [
+       391.2,
+       218.3,
+       82.7,
+       82.7
+      ]
+     ],
+     [
+      [
+       42.8,
+       126.4,
+       74.8,
+       74.8
+      ],
+      [
+       301.7,
+       126.4,
+       74.8,
+       74.8
+      ]
+     ],
+     [
+      [
+       107.5,
+       17.6,
+       83.6,
+       83.6
+      ],
+      [
+       366.4,
+       17.6,
+       83.6,
+       83.6
+      ]
+     ]
+    ]
+   },
+   "fabrica": "diferencias",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 13,
+   "bookNumber": 12,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Un nido con muchas cosas",
+   "level": "facil",
+   "instruction": "¡Algo se ha movido en el nido! Encuentra los 3 cambios del dibujo de la derecha.",
+   "type": "differences",
+   "game": {
+    "pictures": [
+     [
+      0.0,
+      2.3,
+      240.9,
+      307.8
+     ],
+     [
+      258.9,
+      2.3,
+      240.9,
+      307.8
+     ]
+    ],
+    "changes": [
+     [
+      [
+       142.2,
+       150.3,
+       72.6,
+       72.6
+      ],
+      [
+       401.1,
+       150.3,
+       72.6,
+       72.6
+      ]
+     ],
+     [
+      [
+       14.9,
+       18.0,
+       73.0,
+       73.0
+      ],
+      [
+       273.8,
+       18.0,
+       73.0,
+       73.0
+      ]
+     ],
+     [
+      [
+       139.5,
+       55.7,
+       84.5,
+       84.5
+      ],
+      [
+       398.4,
+       55.7,
+       84.5,
+       84.5
+      ]
+     ]
+    ]
+   },
+   "fabrica": "diferencias",
+   "access": "premium",
+   "release": "2026-11-16"
+  },
+  {
+   "number": 14,
+   "bookNumber": 1,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
    "title": "El sendero del primer huevo",
    "level": "facil",
-   "instruction": "Lleva a Ágata por el sendero hasta el huevo. Empieza en la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 8,
@@ -324,563 +1181,23 @@
      30,
      31,
      39
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
-   "access": "free"
-  },
-  {
-   "number": 2,
-   "chapter": 1,
-   "chapterTitle": "El valle de los helechos",
-   "title": "Libélulas entre los helechos",
-   "level": "facil",
-   "instruction": "Entre los helechos vuelan 4 libélulas. Encuéntralas y haz un círculo a cada una.",
-   "type": "find",
-   "game": {
-    "items": [
-     {
-      "rect": [
-       115.1,
-       23.0,
-       65.6,
-       65.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       234.6,
-       32.9,
-       73.9,
-       73.9
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       416.9,
-       7.2,
-       71.2,
-       71.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       340.5,
-       50.5,
-       64.7,
-       64.7
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       412.6,
-       101.6,
-       64.4,
-       64.4
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       114.7,
-       142.6,
-       67.6,
-       67.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       188.8,
-       141.7,
-       66.2,
-       66.2
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       297.2,
-       124.2,
-       70.3,
-       70.3
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       108.4,
-       223.3,
-       66.2,
-       66.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       205.7,
-       219.0,
-       63.3,
-       63.3
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       288.2,
-       208.4,
-       71.4,
-       71.4
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       403.1,
-       222.2,
-       62.9,
-       62.9
-      ],
-      "target": false
-     }
-    ]
-   },
-   "fabrica": "busca",
-   "access": "free"
-  },
-  {
-   "number": 3,
-   "chapter": 1,
-   "chapterTitle": "El valle de los helechos",
-   "title": "Huevos en la orilla",
-   "level": "facil",
-   "instruction": "Toca un grupo y después su número.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      0.0,
-      3.2,
-      249.9,
-      97.8
-     ],
-     [
-      0.0,
-      107.3,
-      249.9,
-      97.8
-     ],
-     [
-      0.0,
-      211.4,
-      249.9,
-      97.8
-     ]
-    ],
-    "shadows": [
-     [
-      365.7,
-      31.8,
-      40.6,
-      40.6
-     ],
-     [
-      365.7,
-      135.9,
-      40.6,
-      40.6
-     ],
-     [
-      365.7,
-      240.0,
-      40.6,
-      40.6
-     ]
-    ],
-    "accept": [
-     [
-      2
-     ],
-     [
-      0
-     ],
-     [
-      1
-     ]
-    ]
-   },
-   "fabrica": "cantidades",
-   "access": "free"
-  },
-  {
-   "number": 4,
-   "chapter": 1,
-   "chapterTitle": "El valle de los helechos",
-   "title": "¿De quién es esta sombra?",
-   "level": "facil",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      43.3,
-      0.0,
-      80.0,
-      102.7
-     ],
-     [
-      182.1,
-      0.0,
-      135.4,
-      102.7
-     ],
-     [
-      347.2,
-      0.0,
-      138.1,
-      102.7
-     ]
-    ],
-    "shadows": [
-     [
-      14.2,
-      209.6,
-      138.1,
-      102.7
-     ],
-     [
-      209.8,
-      209.6,
-      80.0,
-      102.7
-     ],
-     [
-      348.6,
-      209.6,
-      135.4,
-      102.7
-     ]
-    ],
-    "accept": [
-     [
-      1
-     ],
-     [
-      2
-     ],
-     [
-      0
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "premium"
-  },
-  {
-   "number": 5,
-   "chapter": 1,
-   "chapterTitle": "El valle de los helechos",
-   "title": "El vuelo de la libélula",
-   "level": "facil",
-   "instruction": "Sigue con el lápiz el vuelo de la libélula hasta cada amigo.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "trazo",
-   "access": "premium"
-  },
-  {
-   "number": 6,
-   "chapter": 1,
-   "chapterTitle": "El valle de los helechos",
-   "title": "El nido que cambió",
-   "level": "facil",
-   "instruction": "Compara los dos nidos: en el de la derecha han cambiado 3 cosas. ¿Cuáles son?",
-   "type": "differences",
-   "game": {
-    "pictures": [
-     [
-      0.0,
-      2.3,
-      240.9,
-      307.8
-     ],
-     [
-      258.9,
-      2.3,
-      240.9,
-      307.8
-     ]
-    ],
-    "changes": [
-     [
-      [
-       132.3,
-       218.3,
-       82.7,
-       82.7
-      ],
-      [
-       391.2,
-       218.3,
-       82.7,
-       82.7
-      ]
-     ],
-     [
-      [
-       42.8,
-       126.4,
-       74.8,
-       74.8
-      ],
-      [
-       301.7,
-       126.4,
-       74.8,
-       74.8
-      ]
-     ],
-     [
-      [
-       107.5,
-       17.6,
-       83.6,
-       83.6
-      ],
-      [
-       366.4,
-       17.6,
-       83.6,
-       83.6
-      ]
-     ]
-    ]
-   },
-   "fabrica": "diferencias",
-   "access": "premium"
-  },
-  {
-   "number": 7,
-   "chapter": 1,
-   "chapterTitle": "El valle de los helechos",
-   "title": "Mariposas por parejas",
-   "level": "facil",
-   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      9.0,
-      11.5,
-      106.8,
-      79.5
-     ],
-     [
-      133.8,
-      10.1,
-      106.8,
-      82.2
-     ],
-     [
-      258.7,
-      2.9,
-      106.8,
-      96.7
-     ],
-     [
-      383.5,
-      10.8,
-      106.8,
-      80.9
-     ]
-    ],
-    "shadows": [
-     [
-      9.0,
-      220.4,
-      106.8,
-      80.9
-     ],
-     [
-      133.8,
-      221.0,
-      106.8,
-      79.5
-     ],
-     [
-      258.7,
-      219.7,
-      106.8,
-      82.2
-     ],
-     [
-      383.5,
-      212.5,
-      106.8,
-      96.7
-     ]
-    ],
-    "accept": [
-     [
-      1
-     ],
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      0
-     ]
-    ]
-   },
-   "fabrica": "parejas",
-   "access": "premium"
-  },
-  {
-   "number": 8,
-   "chapter": 1,
-   "chapterTitle": "El valle de los helechos",
-   "title": "El retrato del dinosaurio verde",
-   "level": "facil",
-   "instruction": "Colorea el dibujo como el modelo.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "colorea_modelo",
    "access": "premium",
-   "release": "2026-11-09"
+   "release": "2026-11-16"
   },
   {
-   "number": 9,
-   "chapter": 2,
-   "chapterTitle": "El nido de los huevos gigantes",
-   "title": "Parejas en el nido",
-   "level": "facil",
-   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      9.0,
-      4.1,
-      106.8,
-      94.6
-     ],
-     [
-      147.8,
-      0.0,
-      78.9,
-      102.7
-     ],
-     [
-      269.0,
-      0.0,
-      85.8,
-      102.7
-     ],
-     [
-      383.5,
-      7.0,
-      106.8,
-      88.8
-     ]
-    ],
-    "shadows": [
-     [
-      19.4,
-      209.6,
-      85.8,
-      102.7
-     ],
-     [
-      133.8,
-      213.6,
-      106.8,
-      94.6
-     ],
-     [
-      258.7,
-      216.5,
-      106.8,
-      88.8
-     ],
-     [
-      397.5,
-      209.6,
-      78.9,
-      102.7
-     ]
-    ],
-    "accept": [
-     [
-      1
-     ],
-     [
-      3
-     ],
-     [
-      0
-     ],
-     [
-      2
-     ]
-    ]
-   },
-   "fabrica": "parejas",
-   "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 10,
-   "chapter": 2,
-   "chapterTitle": "El nido de los huevos gigantes",
-   "title": "Huevos grandes y pequeños",
-   "level": "facil",
-   "instruction": "Toca los dibujos del más pequeño al más grande.",
-   "type": "order",
-   "game": {
-    "items": [
-     [
-      37.2,
-      98.5,
-      91.9,
-      120.1
-     ],
-     [
-      187.5,
-      56.3,
-      124.4,
-      162.2
-     ],
-     [
-      384.0,
-      134.3,
-      64.7,
-      84.3
-     ]
-    ],
-    "order": [
-     2,
-     0,
-     1
-    ]
-   },
-   "fabrica": "tamanos",
-   "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 11,
-   "chapter": 2,
-   "chapterTitle": "El nido de los huevos gigantes",
+   "number": 15,
+   "bookNumber": 11,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
    "title": "El camino hasta mamá diplodocus",
    "level": "facil",
-   "instruction": "Mamá diplodocus espera a Ágata. Busca el camino desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 8,
@@ -1072,238 +1389,20 @@
      30,
      31,
      39
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
    "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 12,
-   "chapter": 2,
-   "chapterTitle": "El nido de los huevos gigantes",
-   "title": "Un nido con muchas cosas",
-   "level": "facil",
-   "instruction": "¡Algo se ha movido en el nido! Encuentra los 3 cambios del dibujo de la derecha.",
-   "type": "differences",
-   "game": {
-    "pictures": [
-     [
-      0.0,
-      2.3,
-      240.9,
-      307.8
-     ],
-     [
-      258.9,
-      2.3,
-      240.9,
-      307.8
-     ]
-    ],
-    "changes": [
-     [
-      [
-       142.2,
-       150.3,
-       72.6,
-       72.6
-      ],
-      [
-       401.1,
-       150.3,
-       72.6,
-       72.6
-      ]
-     ],
-     [
-      [
-       14.9,
-       18.0,
-       73.0,
-       73.0
-      ],
-      [
-       273.8,
-       18.0,
-       73.0,
-       73.0
-      ]
-     ],
-     [
-      [
-       139.5,
-       55.7,
-       84.5,
-       84.5
-      ],
-      [
-       398.4,
-       55.7,
-       84.5,
-       84.5
-      ]
-     ]
-    ]
-   },
-   "fabrica": "diferencias",
-   "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 13,
-   "chapter": 2,
-   "chapterTitle": "El nido de los huevos gigantes",
-   "title": "Bebés que salen del huevo",
-   "level": "facil",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 3,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 2,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium",
    "release": "2026-11-16"
   },
   {
-   "number": 14,
+   "number": 16,
+   "bookNumber": 15,
    "chapter": 2,
-   "chapterTitle": "El nido de los huevos gigantes",
-   "title": "¿Qué sobra en el nido?",
-   "level": "facil",
-   "instruction": "En cada fila hay un dibujo diferente. Tócalo.",
-   "type": "find",
-   "game": {
-    "items": [
-     {
-      "rect": [
-       9.0,
-       6.8,
-       106.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       133.8,
-       6.8,
-       106.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       258.7,
-       6.8,
-       106.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       383.5,
-       6.8,
-       106.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       9.0,
-       110.9,
-       106.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       133.8,
-       110.9,
-       106.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       258.7,
-       110.9,
-       106.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       383.5,
-       110.9,
-       106.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       9.0,
-       215.0,
-       106.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       133.8,
-       215.0,
-       106.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       258.7,
-       215.0,
-       106.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       383.5,
-       215.0,
-       106.8,
-       90.6
-      ],
-      "target": false
-     }
-    ]
-   },
-   "fabrica": "intruso",
-   "access": "premium",
-   "release": "2026-11-16"
-  },
-  {
-   "number": 15,
-   "chapter": 2,
-   "chapterTitle": "El nido de los huevos gigantes",
+   "chapterTitle": "Pequeños exploradores",
    "title": "Huellas hasta la orilla",
    "level": "intermedio",
    "instruction": "Repasa las huellas que van del nido a la orilla.",
@@ -1314,100 +1413,10 @@
    "release": "2026-11-16"
   },
   {
-   "number": 16,
-   "chapter": 2,
-   "chapterTitle": "El nido de los huevos gigantes",
-   "title": "Sombras al atardecer",
-   "level": "facil",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      15.5,
-      0.0,
-      135.4,
-      102.7
-     ],
-     [
-      187.7,
-      0.0,
-      124.2,
-      102.7
-     ],
-     [
-      347.2,
-      0.0,
-      138.1,
-      102.7
-     ]
-    ],
-    "shadows": [
-     [
-      14.2,
-      209.6,
-      138.1,
-      102.7
-     ],
-     [
-      182.1,
-      209.6,
-      135.4,
-      102.7
-     ],
-     [
-      354.2,
-      209.6,
-      124.2,
-      102.7
-     ]
-    ],
-    "accept": [
-     [
-      1
-     ],
-     [
-      2
-     ],
-     [
-      0
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "premium",
-   "release": "2026-11-16"
-  },
-  {
    "number": 17,
-   "chapter": 3,
-   "chapterTitle": "El lago de los cuellos largos",
-   "title": "Peces y ranas del lago",
-   "level": "intermedio",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 3,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 5,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium",
-   "release": "2026-11-16"
-  },
-  {
-   "number": 18,
-   "chapter": 3,
-   "chapterTitle": "El lago de los cuellos largos",
+   "bookNumber": 18,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "Cuellos que bailan",
    "level": "intermedio",
    "instruction": "El diplodocus mueve el cuello: repasa sus tres caminos.",
@@ -1415,12 +1424,13 @@
    "game": {},
    "fabrica": "trazo",
    "access": "premium",
-   "release": "2026-11-23"
+   "release": "2026-11-16"
   },
   {
-   "number": 19,
-   "chapter": 3,
-   "chapterTitle": "El lago de los cuellos largos",
+   "number": 18,
+   "bookNumber": 19,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "Escondidos en los juncos",
    "level": "intermedio",
    "instruction": "Entre los juncos hay una tortuga, una rana y una libélula. Encuentra cada una.",
@@ -1551,9 +1561,621 @@
    "release": "2026-11-23"
   },
   {
+   "number": 19,
+   "bookNumber": 31,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "El estegosaurio posa",
+   "level": "intermedio",
+   "instruction": "Colorea el dibujo como el modelo.",
+   "type": "draw",
+   "game": {},
+   "fabrica": "colorea_modelo",
+   "access": "premium",
+   "release": "2026-11-23"
+  },
+  {
    "number": 20,
-   "chapter": 3,
-   "chapterTitle": "El lago de los cuellos largos",
+   "bookNumber": 17,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Peces y ranas del lago",
+   "level": "intermedio",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 3,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 5,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium",
+   "release": "2026-11-23"
+  },
+  {
+   "number": 21,
+   "bookNumber": 28,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Huellas y huesos",
+   "level": "intermedio",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 3,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 5,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium",
+   "release": "2026-11-23"
+  },
+  {
+   "number": 22,
+   "bookNumber": 36,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Gemas y ámbar",
+   "level": "intermedio",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 4,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 2,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium",
+   "release": "2026-11-23"
+  },
+  {
+   "number": 23,
+   "bookNumber": 22,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Gemelas en la orilla",
+   "level": "intermedio",
+   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      6.8,
+      11.5,
+      86.3,
+      79.5
+     ],
+     [
+      106.6,
+      24.6,
+      86.3,
+      53.4
+     ],
+     [
+      206.4,
+      7.2,
+      86.3,
+      88.1
+     ],
+     [
+      306.4,
+      0.0,
+      85.8,
+      102.7
+     ],
+     [
+      406.0,
+      15.5,
+      86.3,
+      71.7
+     ]
+    ],
+    "shadows": [
+     [
+      6.8,
+      225.1,
+      86.3,
+      71.7
+     ],
+     [
+      106.8,
+      209.6,
+      85.8,
+      102.7
+     ],
+     [
+      206.4,
+      234.1,
+      86.3,
+      53.4
+     ],
+     [
+      306.2,
+      221.0,
+      86.3,
+      79.5
+     ],
+     [
+      406.0,
+      216.8,
+      86.3,
+      88.1
+     ]
+    ],
+    "accept": [
+     [
+      3
+     ],
+     [
+      2
+     ],
+     [
+      4
+     ],
+     [
+      1
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "fabrica": "parejas",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 24,
+   "bookNumber": 32,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Huellas gemelas",
+   "level": "intermedio",
+   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      6.8,
+      8.3,
+      86.3,
+      85.8
+     ],
+     [
+      106.6,
+      13.3,
+      86.3,
+      75.9
+     ],
+     [
+      206.4,
+      13.7,
+      86.3,
+      75.3
+     ],
+     [
+      306.2,
+      5.9,
+      86.3,
+      91.0
+     ],
+     [
+      406.3,
+      0.0,
+      85.8,
+      102.7
+     ]
+    ],
+    "shadows": [
+     [
+      6.8,
+      215.4,
+      86.3,
+      91.0
+     ],
+     [
+      106.8,
+      209.6,
+      85.8,
+      102.7
+     ],
+     [
+      206.4,
+      217.9,
+      86.3,
+      85.8
+     ],
+     [
+      306.2,
+      222.8,
+      86.3,
+      75.9
+     ],
+     [
+      406.0,
+      223.3,
+      86.3,
+      75.3
+     ]
+    ],
+    "accept": [
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      0
+     ],
+     [
+      1
+     ]
+    ]
+   },
+   "fabrica": "parejas",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 25,
+   "bookNumber": 27,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Alas entre los árboles",
+   "level": "intermedio",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      9.0,
+      14.4,
+      106.8,
+      73.7
+     ],
+     [
+      133.8,
+      10.1,
+      106.8,
+      82.2
+     ],
+     [
+      258.7,
+      11.5,
+      106.8,
+      79.5
+     ],
+     [
+      399.3,
+      0.0,
+      75.3,
+      102.7
+     ]
+    ],
+    "shadows": [
+     [
+      9.0,
+      221.0,
+      106.8,
+      79.5
+     ],
+     [
+      149.6,
+      209.6,
+      75.3,
+      102.7
+     ],
+     [
+      258.7,
+      219.7,
+      106.8,
+      82.2
+     ],
+     [
+      383.5,
+      224.0,
+      106.8,
+      73.7
+     ]
+    ],
+    "accept": [
+     [
+      3
+     ],
+     [
+      2
+     ],
+     [
+      0
+     ],
+     [
+      1
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 26,
+   "bookNumber": 33,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Sombras en la ladera",
+   "level": "intermedio",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      9.0,
+      4.1,
+      106.8,
+      94.6
+     ],
+     [
+      133.8,
+      6.3,
+      106.8,
+      89.9
+     ],
+     [
+      269.0,
+      0.0,
+      85.8,
+      102.7
+     ],
+     [
+      383.5,
+      4.3,
+      106.8,
+      94.0
+     ]
+    ],
+    "shadows": [
+     [
+      9.0,
+      213.8,
+      106.8,
+      94.0
+     ],
+     [
+      133.8,
+      213.6,
+      106.8,
+      94.6
+     ],
+     [
+      258.7,
+      215.9,
+      106.8,
+      89.9
+     ],
+     [
+      393.9,
+      209.6,
+      85.8,
+      102.7
+     ]
+    ],
+    "accept": [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 27,
+   "bookNumber": 23,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "El ritmo del lago",
+   "level": "intermedio",
+   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
+   "type": "choice",
+   "game": {
+    "options": [
+     [
+      52.3,
+      194.2,
+      96.9,
+      87.7
+     ],
+     [
+      201.4,
+      201.9,
+      96.9,
+      72.3
+     ],
+     [
+      350.6,
+      197.8,
+      96.9,
+      80.4
+     ]
+    ],
+    "correct": 0
+   },
+   "fabrica": "serie",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 28,
+   "bookNumber": 35,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Piedras de colores",
+   "level": "intermedio",
+   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
+   "type": "choice",
+   "game": {
+    "options": [
+     [
+      52.3,
+      208.0,
+      96.9,
+      59.9
+     ],
+     [
+      201.4,
+      194.9,
+      96.9,
+      86.1
+     ],
+     [
+      350.6,
+      188.6,
+      96.9,
+      98.9
+     ]
+    ],
+    "correct": 1
+   },
+   "fabrica": "serie",
+   "access": "premium",
+   "release": "2026-12-07"
+  },
+  {
+   "number": 29,
+   "bookNumber": 24,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "¿Quién se esconde en los puntos?",
+   "level": "intermedio",
+   "instruction": "Une los puntos del 1 al 18 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      257.5,
+      21.4
+     ],
+     [
+      315.8,
+      42.9
+     ],
+     [
+      354.2,
+      93.3
+     ],
+     [
+      327.2,
+      145.8
+     ],
+     [
+      315.3,
+      188.4
+     ],
+     [
+      344.6,
+      238.4
+     ],
+     [
+      384.9,
+      283.1
+     ],
+     [
+      340.2,
+      329.9
+     ],
+     [
+      275.7,
+      319.6
+     ],
+     [
+      215.4,
+      326.3
+     ],
+     [
+      150.8,
+      306.0
+     ],
+     [
+      115.2,
+      252.0
+     ],
+     [
+      136.9,
+      191.1
+     ],
+     [
+      160.4,
+      236.8
+     ],
+     [
+      199.6,
+      203.5
+     ],
+     [
+      220.8,
+      160.9
+     ],
+     [
+      207.5,
+      109.3
+     ],
+     [
+      212.9,
+      57.5
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
+   "access": "premium",
+   "release": "2026-12-07"
+  },
+  {
+   "number": 30,
+   "bookNumber": 20,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "¿Qué ha cambiado en el lago?",
    "level": "intermedio",
    "instruction": "El lago de la derecha tiene 4 diferencias. Señálalas con un círculo.",
@@ -1634,15 +2256,176 @@
    },
    "fabrica": "diferencias",
    "access": "premium",
-   "release": "2026-11-23"
+   "release": "2026-12-07"
   },
   {
-   "number": 21,
-   "chapter": 3,
-   "chapterTitle": "El lago de los cuellos largos",
+   "number": 31,
+   "bookNumber": 30,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Dos claros del bosque",
+   "level": "intermedio",
+   "instruction": "Los dos claros parecen iguales, pero hay 4 cosas distintas. Búscalas.",
+   "type": "differences",
+   "game": {
+    "pictures": [
+     [
+      0.0,
+      2.3,
+      240.9,
+      307.8
+     ],
+     [
+      258.9,
+      2.3,
+      240.9,
+      307.8
+     ]
+    ],
+    "changes": [
+     [
+      [
+       61.5,
+       169.9,
+       65.6,
+       65.6
+      ],
+      [
+       320.4,
+       169.9,
+       65.6,
+       65.6
+      ]
+     ],
+     [
+      [
+       81.1,
+       69.9,
+       68.9,
+       68.9
+      ],
+      [
+       340.0,
+       69.9,
+       68.9,
+       68.9
+      ]
+     ],
+     [
+      [
+       8.6,
+       97.8,
+       65.3,
+       65.3
+      ],
+      [
+       267.5,
+       97.8,
+       65.3,
+       65.3
+      ]
+     ],
+     [
+      [
+       163.8,
+       13.5,
+       70.1,
+       70.1
+      ],
+      [
+       422.7,
+       13.5,
+       70.1,
+       70.1
+      ]
+     ]
+    ]
+   },
+   "fabrica": "diferencias",
+   "access": "premium",
+   "release": "2026-12-07"
+  },
+  {
+   "number": 32,
+   "bookNumber": 26,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Siguiendo las huellas",
+   "level": "intermedio",
+   "instruction": "Empieza en Ágata y sigue las flechas con el dedo, casilla a casilla.",
+   "type": "maze",
+   "game": {
+    "cols": 6,
+    "rows": 4,
+    "rect": [
+     27.5,
+     58.6,
+     444.8,
+     296.5
+    ],
+    "adj": {
+     "0": [],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": [],
+     "5": [],
+     "6": [],
+     "7": [],
+     "8": [],
+     "9": [],
+     "10": [],
+     "11": [],
+     "12": [
+      18
+     ],
+     "13": [],
+     "14": [
+      15,
+      20
+     ],
+     "15": [
+      14
+     ],
+     "16": [],
+     "17": [],
+     "18": [
+      12,
+      19
+     ],
+     "19": [
+      18,
+      20
+     ],
+     "20": [
+      14,
+      19
+     ],
+     "21": [],
+     "22": [],
+     "23": []
+    },
+    "path": [
+     12,
+     18,
+     19,
+     20,
+     14,
+     15
+    ]
+   },
+   "fabrica": "flechas",
+   "access": "premium",
+   "release": "2026-12-07"
+  },
+  {
+   "number": 33,
+   "bookNumber": 21,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "El camino de piedras",
    "level": "intermedio",
-   "instruction": "En la isla espera el mapa del valle. Salta de piedra en piedra desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 10,
@@ -1931,238 +2714,23 @@
      48,
      49,
      59
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
    "access": "premium",
-   "release": "2026-11-23"
+   "release": "2026-12-14"
   },
   {
-   "number": 22,
-   "chapter": 3,
-   "chapterTitle": "El lago de los cuellos largos",
-   "title": "Gemelas en la orilla",
-   "level": "intermedio",
-   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      6.8,
-      11.5,
-      86.3,
-      79.5
-     ],
-     [
-      106.6,
-      24.6,
-      86.3,
-      53.4
-     ],
-     [
-      206.4,
-      7.2,
-      86.3,
-      88.1
-     ],
-     [
-      306.4,
-      0.0,
-      85.8,
-      102.7
-     ],
-     [
-      406.0,
-      15.5,
-      86.3,
-      71.7
-     ]
-    ],
-    "shadows": [
-     [
-      6.8,
-      225.1,
-      86.3,
-      71.7
-     ],
-     [
-      106.8,
-      209.6,
-      85.8,
-      102.7
-     ],
-     [
-      206.4,
-      234.1,
-      86.3,
-      53.4
-     ],
-     [
-      306.2,
-      221.0,
-      86.3,
-      79.5
-     ],
-     [
-      406.0,
-      216.8,
-      86.3,
-      88.1
-     ]
-    ],
-    "accept": [
-     [
-      3
-     ],
-     [
-      2
-     ],
-     [
-      4
-     ],
-     [
-      1
-     ],
-     [
-      0
-     ]
-    ]
-   },
-   "fabrica": "parejas",
-   "access": "premium",
-   "release": "2026-11-23"
-  },
-  {
-   "number": 23,
-   "chapter": 3,
-   "chapterTitle": "El lago de los cuellos largos",
-   "title": "El ritmo del lago",
-   "level": "intermedio",
-   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
-   "type": "choice",
-   "game": {
-    "options": [
-     [
-      52.3,
-      194.2,
-      96.9,
-      87.7
-     ],
-     [
-      201.4,
-      201.9,
-      96.9,
-      72.3
-     ],
-     [
-      350.6,
-      197.8,
-      96.9,
-      80.4
-     ]
-    ],
-    "correct": 0
-   },
-   "fabrica": "serie",
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 24,
-   "chapter": 3,
-   "chapterTitle": "El lago de los cuellos largos",
-   "title": "¿Quién se esconde en los puntos?",
-   "level": "intermedio",
-   "instruction": "Une los puntos del 1 al 18 con el dedo, empezando en el círculo verde.",
-   "type": "dots",
-   "game": {
-    "points": [
-     [
-      257.5,
-      21.4
-     ],
-     [
-      315.8,
-      42.9
-     ],
-     [
-      354.2,
-      93.3
-     ],
-     [
-      327.2,
-      145.8
-     ],
-     [
-      315.3,
-      188.4
-     ],
-     [
-      344.6,
-      238.4
-     ],
-     [
-      384.9,
-      283.1
-     ],
-     [
-      340.2,
-      329.9
-     ],
-     [
-      275.7,
-      319.6
-     ],
-     [
-      215.4,
-      326.3
-     ],
-     [
-      150.8,
-      306.0
-     ],
-     [
-      115.2,
-      252.0
-     ],
-     [
-      136.9,
-      191.1
-     ],
-     [
-      160.4,
-      236.8
-     ],
-     [
-      199.6,
-      203.5
-     ],
-     [
-      220.8,
-      160.9
-     ],
-     [
-      207.5,
-      109.3
-     ],
-     [
-      212.9,
-      57.5
-     ]
-    ]
-   },
-   "fabrica": "puntos (solo en la app; sustituye a recortables)",
-   "appOnly": true,
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 25,
-   "chapter": 4,
-   "chapterTitle": "El bosque de las huellas",
+   "number": 34,
+   "bookNumber": 25,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "El sendero del bosque",
    "level": "intermedio",
-   "instruction": "El estegosaurio está al final del sendero. Ayuda a Ágata a llegar desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 10,
@@ -2447,194 +3015,20 @@
      39,
      49,
      59
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
    "access": "premium",
-   "release": "2026-11-30"
+   "release": "2026-12-14"
   },
   {
-   "number": 26,
-   "chapter": 4,
-   "chapterTitle": "El bosque de las huellas",
-   "title": "Siguiendo las huellas",
-   "level": "intermedio",
-   "instruction": "Empieza en Ágata y sigue las flechas con el dedo, casilla a casilla.",
-   "type": "maze",
-   "game": {
-    "cols": 6,
-    "rows": 4,
-    "rect": [
-     27.5,
-     58.6,
-     444.8,
-     296.5
-    ],
-    "adj": {
-     "0": [],
-     "1": [],
-     "2": [],
-     "3": [],
-     "4": [],
-     "5": [],
-     "6": [],
-     "7": [],
-     "8": [],
-     "9": [],
-     "10": [],
-     "11": [],
-     "12": [
-      18
-     ],
-     "13": [],
-     "14": [
-      15,
-      20
-     ],
-     "15": [
-      14
-     ],
-     "16": [],
-     "17": [],
-     "18": [
-      12,
-      19
-     ],
-     "19": [
-      18,
-      20
-     ],
-     "20": [
-      14,
-      19
-     ],
-     "21": [],
-     "22": [],
-     "23": []
-    },
-    "path": [
-     12,
-     18,
-     19,
-     20,
-     14,
-     15
-    ]
-   },
-   "fabrica": "flechas",
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 27,
-   "chapter": 4,
-   "chapterTitle": "El bosque de las huellas",
-   "title": "Alas entre los árboles",
-   "level": "intermedio",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      9.0,
-      14.4,
-      106.8,
-      73.7
-     ],
-     [
-      133.8,
-      10.1,
-      106.8,
-      82.2
-     ],
-     [
-      258.7,
-      11.5,
-      106.8,
-      79.5
-     ],
-     [
-      399.3,
-      0.0,
-      75.3,
-      102.7
-     ]
-    ],
-    "shadows": [
-     [
-      9.0,
-      221.0,
-      106.8,
-      79.5
-     ],
-     [
-      149.6,
-      209.6,
-      75.3,
-      102.7
-     ],
-     [
-      258.7,
-      219.7,
-      106.8,
-      82.2
-     ],
-     [
-      383.5,
-      224.0,
-      106.8,
-      73.7
-     ]
-    ],
-    "accept": [
-     [
-      3
-     ],
-     [
-      2
-     ],
-     [
-      0
-     ],
-     [
-      1
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 28,
-   "chapter": 4,
-   "chapterTitle": "El bosque de las huellas",
-   "title": "Huellas y huesos",
-   "level": "intermedio",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 3,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 5,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 29,
-   "chapter": 4,
-   "chapterTitle": "El bosque de las huellas",
+   "number": 35,
+   "bookNumber": 29,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "La seta en la cuadrícula",
    "level": "intermedio",
    "instruction": "Pinta en la cuadrícula de la derecha la misma seta, casilla a casilla.",
@@ -2642,289 +3036,16 @@
    "game": {},
    "fabrica": "cuadricula",
    "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 30,
-   "chapter": 4,
-   "chapterTitle": "El bosque de las huellas",
-   "title": "Dos claros del bosque",
-   "level": "intermedio",
-   "instruction": "Los dos claros parecen iguales, pero hay 4 cosas distintas. Búscalas.",
-   "type": "differences",
-   "game": {
-    "pictures": [
-     [
-      0.0,
-      2.3,
-      240.9,
-      307.8
-     ],
-     [
-      258.9,
-      2.3,
-      240.9,
-      307.8
-     ]
-    ],
-    "changes": [
-     [
-      [
-       61.5,
-       169.9,
-       65.6,
-       65.6
-      ],
-      [
-       320.4,
-       169.9,
-       65.6,
-       65.6
-      ]
-     ],
-     [
-      [
-       81.1,
-       69.9,
-       68.9,
-       68.9
-      ],
-      [
-       340.0,
-       69.9,
-       68.9,
-       68.9
-      ]
-     ],
-     [
-      [
-       8.6,
-       97.8,
-       65.3,
-       65.3
-      ],
-      [
-       267.5,
-       97.8,
-       65.3,
-       65.3
-      ]
-     ],
-     [
-      [
-       163.8,
-       13.5,
-       70.1,
-       70.1
-      ],
-      [
-       422.7,
-       13.5,
-       70.1,
-       70.1
-      ]
-     ]
-    ]
-   },
-   "fabrica": "diferencias",
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 31,
-   "chapter": 4,
-   "chapterTitle": "El bosque de las huellas",
-   "title": "El estegosaurio posa",
-   "level": "intermedio",
-   "instruction": "Colorea el dibujo como el modelo.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "colorea_modelo",
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 32,
-   "chapter": 4,
-   "chapterTitle": "El bosque de las huellas",
-   "title": "Huellas gemelas",
-   "level": "intermedio",
-   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      6.8,
-      8.3,
-      86.3,
-      85.8
-     ],
-     [
-      106.6,
-      13.3,
-      86.3,
-      75.9
-     ],
-     [
-      206.4,
-      13.7,
-      86.3,
-      75.3
-     ],
-     [
-      306.2,
-      5.9,
-      86.3,
-      91.0
-     ],
-     [
-      406.3,
-      0.0,
-      85.8,
-      102.7
-     ]
-    ],
-    "shadows": [
-     [
-      6.8,
-      215.4,
-      86.3,
-      91.0
-     ],
-     [
-      106.8,
-      209.6,
-      85.8,
-      102.7
-     ],
-     [
-      206.4,
-      217.9,
-      86.3,
-      85.8
-     ],
-     [
-      306.2,
-      222.8,
-      86.3,
-      75.9
-     ],
-     [
-      406.0,
-      223.3,
-      86.3,
-      75.3
-     ]
-    ],
-    "accept": [
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      4
-     ],
-     [
-      0
-     ],
-     [
-      1
-     ]
-    ]
-   },
-   "fabrica": "parejas",
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 33,
-   "chapter": 5,
-   "chapterTitle": "La montaña del volcán dormido",
-   "title": "Sombras en la ladera",
-   "level": "intermedio",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      9.0,
-      4.1,
-      106.8,
-      94.6
-     ],
-     [
-      133.8,
-      6.3,
-      106.8,
-      89.9
-     ],
-     [
-      269.0,
-      0.0,
-      85.8,
-      102.7
-     ],
-     [
-      383.5,
-      4.3,
-      106.8,
-      94.0
-     ]
-    ],
-    "shadows": [
-     [
-      9.0,
-      213.8,
-      106.8,
-      94.0
-     ],
-     [
-      133.8,
-      213.6,
-      106.8,
-      94.6
-     ],
-     [
-      258.7,
-      215.9,
-      106.8,
-      89.9
-     ],
-     [
-      393.9,
-      209.6,
-      85.8,
-      102.7
-     ]
-    ],
-    "accept": [
-     [
-      1
-     ],
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      0
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "premium",
    "release": "2026-12-14"
   },
   {
-   "number": 34,
-   "chapter": 5,
-   "chapterTitle": "La montaña del volcán dormido",
+   "number": 36,
+   "bookNumber": 34,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "El camino al volcán",
    "level": "intermedio",
-   "instruction": "Sube con Ágata por las rocas hasta el volcán dormido, desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 10,
@@ -3219,177 +3340,172 @@
      39,
      49,
      59
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
    "access": "premium",
    "release": "2026-12-14"
   },
   {
-   "number": 35,
-   "chapter": 5,
-   "chapterTitle": "La montaña del volcán dormido",
-   "title": "Piedras de colores",
-   "level": "intermedio",
-   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
-   "type": "choice",
+   "number": 37,
+   "bookNumber": 47,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "La manada en el espejo",
+   "level": "avanzado",
+   "instruction": "En cada fila hay un dibujo diferente. Tócalo.",
+   "type": "find",
    "game": {
-    "options": [
-     [
-      52.3,
-      208.0,
-      96.9,
-      59.9
-     ],
-     [
-      201.4,
-      194.9,
-      96.9,
-      86.1
-     ],
-     [
-      350.6,
-      188.6,
-      96.9,
-      98.9
-     ]
-    ],
-    "correct": 1
-   },
-   "fabrica": "serie",
-   "access": "premium",
-   "release": "2026-12-14"
-  },
-  {
-   "number": 36,
-   "chapter": 5,
-   "chapterTitle": "La montaña del volcán dormido",
-   "title": "Gemas y ámbar",
-   "level": "intermedio",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
+    "items": [
      {
-      "icon": "op-0.png",
-      "answer": 4,
-      "options": []
+      "rect": [
+       9.0,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": false
      },
      {
-      "icon": "op-1.png",
-      "answer": 2,
-      "options": []
+      "rect": [
+       108.8,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       208.7,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       308.5,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       408.3,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       9.0,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       108.8,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       208.7,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       308.5,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       408.3,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       9.0,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       108.8,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       208.7,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       308.5,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       408.3,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": false
      }
     ]
    },
-   "fabrica": "cuenta",
-   "access": "premium",
-   "release": "2026-12-14"
-  },
-  {
-   "number": 37,
-   "chapter": 5,
-   "chapterTitle": "La montaña del volcán dormido",
-   "title": "La ladera que cambió",
-   "level": "avanzado",
-   "instruction": "Hay 5 cambios en la ladera de la derecha; alguno está del revés. ¡Encuéntralos!",
-   "type": "differences",
-   "game": {
-    "pictures": [
-     [
-      0.0,
-      2.3,
-      240.9,
-      307.8
-     ],
-     [
-      258.9,
-      2.3,
-      240.9,
-      307.8
-     ]
-    ],
-    "changes": [
-     [
-      [
-       11.3,
-       153.4,
-       66.0,
-       66.0
-      ],
-      [
-       270.2,
-       153.4,
-       66.0,
-       66.0
-      ]
-     ],
-     [
-      [
-       8.6,
-       49.8,
-       63.8,
-       63.8
-      ],
-      [
-       267.5,
-       49.8,
-       63.8,
-       63.8
-      ]
-     ],
-     [
-      [
-       94.9,
-       87.2,
-       61.1,
-       61.1
-      ],
-      [
-       353.8,
-       87.2,
-       61.1,
-       61.1
-      ]
-     ],
-     [
-      [
-       169.4,
-       167.0,
-       60.8,
-       60.8
-      ],
-      [
-       428.3,
-       167.0,
-       60.8,
-       60.8
-      ]
-     ],
-     [
-      [
-       148.7,
-       14.2,
-       64.9,
-       64.9
-      ],
-      [
-       407.6,
-       14.2,
-       64.9,
-       64.9
-      ]
-     ]
-    ]
-   },
-   "fabrica": "diferencias",
+   "fabrica": "intruso",
    "access": "premium",
    "release": "2026-12-14"
   },
   {
    "number": 38,
-   "chapter": 5,
-   "chapterTitle": "La montaña del volcán dormido",
+   "bookNumber": 38,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
    "title": "Tesoros entre las piedras",
    "level": "avanzado",
    "instruction": "Hay dos tesoros de cada clase escondidos entre las piedras. Encuéntralos todos.",
@@ -3566,21 +3682,132 @@
   },
   {
    "number": 39,
-   "chapter": 5,
-   "chapterTitle": "La montaña del volcán dormido",
-   "title": "El volcán de los espejos",
+   "bookNumber": 41,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "Flores para las guirnaldas",
    "level": "avanzado",
-   "instruction": "El volcán es igual por los dos lados. Pinta las casillas que faltan a la derecha.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "simetria",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 2,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 6,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
    "access": "premium",
    "release": "2026-12-21"
   },
   {
    "number": 40,
-   "chapter": 5,
-   "chapterTitle": "La montaña del volcán dormido",
+   "bookNumber": 46,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "Siluetas al atardecer",
+   "level": "avanzado",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      6.8,
+      9.0,
+      86.3,
+      84.7
+     ],
+     [
+      106.6,
+      15.5,
+      86.3,
+      71.4
+     ],
+     [
+      206.4,
+      4.7,
+      86.3,
+      93.1
+     ],
+     [
+      306.2,
+      17.1,
+      86.3,
+      68.3
+     ],
+     [
+      416.4,
+      0.0,
+      65.3,
+      102.7
+     ]
+    ],
+    "shadows": [
+     [
+      6.8,
+      226.7,
+      86.3,
+      68.3
+     ],
+     [
+      106.6,
+      214.3,
+      86.3,
+      93.1
+     ],
+     [
+      206.4,
+      225.1,
+      86.3,
+      71.4
+     ],
+     [
+      316.6,
+      209.6,
+      65.3,
+      102.7
+     ],
+     [
+      406.0,
+      218.6,
+      86.3,
+      84.7
+     ]
+    ],
+    "accept": [
+     [
+      4
+     ],
+     [
+      2
+     ],
+     [
+      1
+     ],
+     [
+      0
+     ],
+     [
+      3
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-12-21"
+  },
+  {
+   "number": 41,
+   "bookNumber": 40,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
    "title": "¿Quién se esconde en los puntos?",
    "level": "avanzado",
    "instruction": "Une los puntos del 1 al 14 con el dedo, empezando en el círculo verde.",
@@ -3651,204 +3878,10 @@
    "release": "2026-12-21"
   },
   {
-   "number": 41,
-   "chapter": 6,
-   "chapterTitle": "La gran fiesta de la manada",
-   "title": "Flores para las guirnaldas",
-   "level": "avanzado",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 2,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 6,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium",
-   "release": "2026-12-21"
-  },
-  {
    "number": 42,
-   "chapter": 6,
-   "chapterTitle": "La gran fiesta de la manada",
-   "title": "La mesa diferente",
-   "level": "avanzado",
-   "instruction": "Alguien ha tocado la mesa de la fiesta: hay 5 diferencias. Rodéalas en el dibujo de la derecha.",
-   "type": "differences",
-   "game": {
-    "pictures": [
-     [
-      0.0,
-      2.3,
-      240.9,
-      307.8
-     ],
-     [
-      258.9,
-      2.3,
-      240.9,
-      307.8
-     ]
-    ],
-    "changes": [
-     [
-      [
-       14.4,
-       236.1,
-       66.2,
-       66.2
-      ],
-      [
-       273.3,
-       236.1,
-       66.2,
-       66.2
-      ]
-     ],
-     [
-      [
-       57.7,
-       123.9,
-       60.8,
-       60.8
-      ],
-      [
-       316.6,
-       123.9,
-       60.8,
-       60.8
-      ]
-     ],
-     [
-      [
-       86.3,
-       20.5,
-       64.2,
-       64.2
-      ],
-      [
-       345.2,
-       20.5,
-       64.2,
-       64.2
-      ]
-     ],
-     [
-      [
-       164.3,
-       237.0,
-       65.1,
-       65.1
-      ],
-      [
-       423.2,
-       237.0,
-       65.1,
-       65.1
-      ]
-     ],
-     [
-      [
-       87.9,
-       219.2,
-       66.7,
-       66.7
-      ],
-      [
-       346.8,
-       219.2,
-       66.7,
-       66.7
-      ]
-     ]
-    ]
-   },
-   "fabrica": "diferencias",
-   "access": "premium",
-   "release": "2026-12-21"
-  },
-  {
-   "number": 43,
-   "chapter": 6,
-   "chapterTitle": "La gran fiesta de la manada",
-   "title": "Adornos que faltan",
-   "level": "avanzado",
-   "instruction": "Toca cada hueco y elige el dibujo que sigue el ritmo.",
-   "type": "pattern",
-   "game": {
-    "rows": [
-     {
-      "options": [
-       "op-0-0.png",
-       "op-0-1.png",
-       "op-0-2.png"
-      ],
-      "blanks": [
-       {
-        "rect": [
-         75.5,
-         6.8,
-         63.3,
-         142.6
-        ],
-        "answer": "op-0-1.png"
-       },
-       {
-        "rect": [
-         361.2,
-         6.8,
-         63.3,
-         142.6
-        ],
-        "answer": "op-0-2.png"
-       }
-      ]
-     },
-     {
-      "options": [
-       "op-1-0.png",
-       "op-1-1.png"
-      ],
-      "blanks": [
-       {
-        "rect": [
-         146.9,
-         162.9,
-         63.3,
-         142.6
-        ],
-        "answer": "op-1-1.png"
-       },
-       {
-        "rect": [
-         289.8,
-         162.9,
-         63.3,
-         142.6
-        ],
-        "answer": "op-1-0.png"
-       }
-      ]
-     }
-    ]
-   },
-   "fabrica": "serie_huecos",
-   "access": "premium",
-   "release": "2026-12-28"
-  },
-  {
-   "number": 44,
-   "chapter": 6,
-   "chapterTitle": "La gran fiesta de la manada",
+   "bookNumber": 44,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
    "title": "¿Quién se esconde en los puntos?",
    "level": "avanzado",
    "instruction": "Une los puntos del 1 al 26 con el dedo, empezando en el círculo verde.",
@@ -3964,15 +3997,432 @@
    "fabrica": "puntos (solo en la app; sustituye a recortables)",
    "appOnly": true,
    "access": "premium",
+   "release": "2026-12-21"
+  },
+  {
+   "number": 43,
+   "bookNumber": 48,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "¿Quién se esconde en los puntos?",
+   "level": "avanzado",
+   "instruction": "Une los puntos del 1 al 28 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      255.5,
+      21.6
+     ],
+     [
+      292.6,
+      32.1
+     ],
+     [
+      329.1,
+      44.3
+     ],
+     [
+      344.5,
+      76.3
+     ],
+     [
+      317.9,
+      100.0
+     ],
+     [
+      337.4,
+      123.2
+     ],
+     [
+      368.0,
+      142.9
+     ],
+     [
+      374.9,
+      179.7
+     ],
+     [
+      389.8,
+      213.8
+     ],
+     [
+      402.5,
+      248.6
+     ],
+     [
+      401.1,
+      287.7
+     ],
+     [
+      375.9,
+      314.2
+     ],
+     [
+      339.5,
+      325.9
+     ],
+     [
+      302.4,
+      328.5
+     ],
+     [
+      263.7,
+      335.7
+     ],
+     [
+      223.2,
+      331.8
+     ],
+     [
+      188.7,
+      315.7
+     ],
+     [
+      154.1,
+      325.4
+     ],
+     [
+      117.0,
+      318.2
+     ],
+     [
+      96.7,
+      286.7
+     ],
+     [
+      99.8,
+      248.5
+     ],
+     [
+      114.0,
+      214.3
+     ],
+     [
+      129.8,
+      180.5
+     ],
+     [
+      143.7,
+      146.0
+     ],
+     [
+      172.6,
+      124.3
+     ],
+     [
+      201.6,
+      98.6
+     ],
+     [
+      220.6,
+      76.0
+     ],
+     [
+      222.4,
+      37.8
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
+   "access": "premium",
+   "release": "2026-12-28"
+  },
+  {
+   "number": 44,
+   "bookNumber": 37,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "La ladera que cambió",
+   "level": "avanzado",
+   "instruction": "Hay 5 cambios en la ladera de la derecha; alguno está del revés. ¡Encuéntralos!",
+   "type": "differences",
+   "game": {
+    "pictures": [
+     [
+      0.0,
+      2.3,
+      240.9,
+      307.8
+     ],
+     [
+      258.9,
+      2.3,
+      240.9,
+      307.8
+     ]
+    ],
+    "changes": [
+     [
+      [
+       11.3,
+       153.4,
+       66.0,
+       66.0
+      ],
+      [
+       270.2,
+       153.4,
+       66.0,
+       66.0
+      ]
+     ],
+     [
+      [
+       8.6,
+       49.8,
+       63.8,
+       63.8
+      ],
+      [
+       267.5,
+       49.8,
+       63.8,
+       63.8
+      ]
+     ],
+     [
+      [
+       94.9,
+       87.2,
+       61.1,
+       61.1
+      ],
+      [
+       353.8,
+       87.2,
+       61.1,
+       61.1
+      ]
+     ],
+     [
+      [
+       169.4,
+       167.0,
+       60.8,
+       60.8
+      ],
+      [
+       428.3,
+       167.0,
+       60.8,
+       60.8
+      ]
+     ],
+     [
+      [
+       148.7,
+       14.2,
+       64.9,
+       64.9
+      ],
+      [
+       407.6,
+       14.2,
+       64.9,
+       64.9
+      ]
+     ]
+    ]
+   },
+   "fabrica": "diferencias",
+   "access": "premium",
    "release": "2026-12-28"
   },
   {
    "number": 45,
-   "chapter": 6,
-   "chapterTitle": "La gran fiesta de la manada",
+   "bookNumber": 42,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "La mesa diferente",
+   "level": "avanzado",
+   "instruction": "Alguien ha tocado la mesa de la fiesta: hay 5 diferencias. Rodéalas en el dibujo de la derecha.",
+   "type": "differences",
+   "game": {
+    "pictures": [
+     [
+      0.0,
+      2.3,
+      240.9,
+      307.8
+     ],
+     [
+      258.9,
+      2.3,
+      240.9,
+      307.8
+     ]
+    ],
+    "changes": [
+     [
+      [
+       14.4,
+       236.1,
+       66.2,
+       66.2
+      ],
+      [
+       273.3,
+       236.1,
+       66.2,
+       66.2
+      ]
+     ],
+     [
+      [
+       57.7,
+       123.9,
+       60.8,
+       60.8
+      ],
+      [
+       316.6,
+       123.9,
+       60.8,
+       60.8
+      ]
+     ],
+     [
+      [
+       86.3,
+       20.5,
+       64.2,
+       64.2
+      ],
+      [
+       345.2,
+       20.5,
+       64.2,
+       64.2
+      ]
+     ],
+     [
+      [
+       164.3,
+       237.0,
+       65.1,
+       65.1
+      ],
+      [
+       423.2,
+       237.0,
+       65.1,
+       65.1
+      ]
+     ],
+     [
+      [
+       87.9,
+       219.2,
+       66.7,
+       66.7
+      ],
+      [
+       346.8,
+       219.2,
+       66.7,
+       66.7
+      ]
+     ]
+    ]
+   },
+   "fabrica": "diferencias",
+   "access": "premium",
+   "release": "2026-12-28"
+  },
+  {
+   "number": 46,
+   "bookNumber": 43,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "Adornos que faltan",
+   "level": "avanzado",
+   "instruction": "Toca cada hueco y elige el dibujo que sigue el ritmo.",
+   "type": "pattern",
+   "game": {
+    "rows": [
+     {
+      "options": [
+       "op-0-0.png",
+       "op-0-1.png",
+       "op-0-2.png"
+      ],
+      "blanks": [
+       {
+        "rect": [
+         75.5,
+         6.8,
+         63.3,
+         142.6
+        ],
+        "answer": "op-0-1.png"
+       },
+       {
+        "rect": [
+         361.2,
+         6.8,
+         63.3,
+         142.6
+        ],
+        "answer": "op-0-2.png"
+       }
+      ]
+     },
+     {
+      "options": [
+       "op-1-0.png",
+       "op-1-1.png"
+      ],
+      "blanks": [
+       {
+        "rect": [
+         146.9,
+         162.9,
+         63.3,
+         142.6
+        ],
+        "answer": "op-1-1.png"
+       },
+       {
+        "rect": [
+         289.8,
+         162.9,
+         63.3,
+         142.6
+        ],
+        "answer": "op-1-0.png"
+       }
+      ]
+     }
+    ]
+   },
+   "fabrica": "serie_huecos",
+   "access": "premium",
+   "release": "2026-12-28"
+  },
+  {
+   "number": 47,
+   "bookNumber": 39,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "El volcán de los espejos",
+   "level": "avanzado",
+   "instruction": "El volcán es igual por los dos lados. Pinta las casillas que faltan a la derecha.",
+   "type": "draw",
+   "game": {},
+   "fabrica": "simetria",
+   "access": "premium",
+   "release": "2026-12-28"
+  },
+  {
+   "number": 48,
+   "bookNumber": 45,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
    "title": "El gran laberinto de helechos",
    "level": "avanzado",
-   "instruction": "El cofre de la fiesta está escondido entre los helechos. Encuentra el camino desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 12,
@@ -4435,384 +4885,12 @@
      93,
      94,
      95
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
-   "access": "premium",
-   "release": "2026-12-28"
-  },
-  {
-   "number": 46,
-   "chapter": 6,
-   "chapterTitle": "La gran fiesta de la manada",
-   "title": "Siluetas al atardecer",
-   "level": "avanzado",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      6.8,
-      9.0,
-      86.3,
-      84.7
-     ],
-     [
-      106.6,
-      15.5,
-      86.3,
-      71.4
-     ],
-     [
-      206.4,
-      4.7,
-      86.3,
-      93.1
-     ],
-     [
-      306.2,
-      17.1,
-      86.3,
-      68.3
-     ],
-     [
-      416.4,
-      0.0,
-      65.3,
-      102.7
-     ]
-    ],
-    "shadows": [
-     [
-      6.8,
-      226.7,
-      86.3,
-      68.3
-     ],
-     [
-      106.6,
-      214.3,
-      86.3,
-      93.1
-     ],
-     [
-      206.4,
-      225.1,
-      86.3,
-      71.4
-     ],
-     [
-      316.6,
-      209.6,
-      65.3,
-      102.7
-     ],
-     [
-      406.0,
-      218.6,
-      86.3,
-      84.7
-     ]
-    ],
-    "accept": [
-     [
-      4
-     ],
-     [
-      2
-     ],
-     [
-      1
-     ],
-     [
-      0
-     ],
-     [
-      3
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "premium",
-   "release": "2026-12-28"
-  },
-  {
-   "number": 47,
-   "chapter": 6,
-   "chapterTitle": "La gran fiesta de la manada",
-   "title": "La manada en el espejo",
-   "level": "avanzado",
-   "instruction": "En cada fila hay un dibujo diferente. Tócalo.",
-   "type": "find",
-   "game": {
-    "items": [
-     {
-      "rect": [
-       9.0,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       108.8,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       208.7,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       308.5,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       408.3,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       9.0,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       108.8,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       208.7,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       308.5,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       408.3,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       9.0,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       108.8,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       208.7,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       308.5,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       408.3,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": false
-     }
-    ]
-   },
-   "fabrica": "intruso",
-   "access": "premium",
-   "release": "2026-12-28"
-  },
-  {
-   "number": 48,
-   "chapter": 6,
-   "chapterTitle": "La gran fiesta de la manada",
-   "title": "¿Quién se esconde en los puntos?",
-   "level": "avanzado",
-   "instruction": "Une los puntos del 1 al 28 con el dedo, empezando en el círculo verde.",
-   "type": "dots",
-   "game": {
-    "points": [
-     [
-      255.5,
-      21.6
-     ],
-     [
-      292.6,
-      32.1
-     ],
-     [
-      329.1,
-      44.3
-     ],
-     [
-      344.5,
-      76.3
-     ],
-     [
-      317.9,
-      100.0
-     ],
-     [
-      337.4,
-      123.2
-     ],
-     [
-      368.0,
-      142.9
-     ],
-     [
-      374.9,
-      179.7
-     ],
-     [
-      389.8,
-      213.8
-     ],
-     [
-      402.5,
-      248.6
-     ],
-     [
-      401.1,
-      287.7
-     ],
-     [
-      375.9,
-      314.2
-     ],
-     [
-      339.5,
-      325.9
-     ],
-     [
-      302.4,
-      328.5
-     ],
-     [
-      263.7,
-      335.7
-     ],
-     [
-      223.2,
-      331.8
-     ],
-     [
-      188.7,
-      315.7
-     ],
-     [
-      154.1,
-      325.4
-     ],
-     [
-      117.0,
-      318.2
-     ],
-     [
-      96.7,
-      286.7
-     ],
-     [
-      99.8,
-      248.5
-     ],
-     [
-      114.0,
-      214.3
-     ],
-     [
-      129.8,
-      180.5
-     ],
-     [
-      143.7,
-      146.0
-     ],
-     [
-      172.6,
-      124.3
-     ],
-     [
-      201.6,
-      98.6
-     ],
-     [
-      220.6,
-      76.0
-     ],
-     [
-      222.4,
-      37.8
-     ]
-    ]
-   },
-   "fabrica": "puntos (solo en la app; sustituye a recortables)",
-   "appOnly": true,
    "access": "premium",
    "release": "2027-01-04"
   }

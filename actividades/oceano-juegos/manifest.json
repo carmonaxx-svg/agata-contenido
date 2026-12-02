@@ -10,128 +10,860 @@
   "world": "oceano",
   "pdf": "AGATA_SECRETOS_OCEANO_INTERIOR_KDP_80P_v2_MAESTRO.pdf",
   "seed": 27,
-  "exportedAt": "2026-12-02T20:31:44+00:00"
+  "exportedAt": "2026-12-02T21:51:47+00:00"
  },
  "files": {
-  "01/escena.jpg": "ed86006387d229d45efbe8e31a66e9f5e9090dadecc4f525694e567fd7c1d2cc",
-  "01/zona.jpg": "eb41e23dcfd48afd7a730d572af70bc4ead773fd2050ff9f2faef8176b6b7e80",
+  "01/escena.jpg": "1c1107db08ebc9945298e2a2fcd1a7bfae6a2ef38c6c644e79347dcc7efd54ea",
+  "01/zona.jpg": "9b393c8a77936254eedbfcc2525a968aa1162cba7fc7873d4e291875c755b4a8",
   "02/escena.jpg": "48e57e60f606c9f992f29afa905ae557355e2965e4ccb26868522916e46c2fde",
   "02/zona.jpg": "aac1a6660be234e26f4605c2b198faf91875bfe8ee75b022760db0381a9f99f5",
-  "03/escena.jpg": "f8a63022f38bfa986ad15ed056d308a3c6f58e03cbfd8b14167eb3973b151ecd",
-  "03/zona.jpg": "40cb965d847740cd4a5483bdaf1d5b651c039af3a477f69f254ff769341ac75c",
+  "03/escena.jpg": "7d8d19a53dc601ebe0ce09a7c536020b9b1c95cf808e3f2bb90e4d92de128093",
+  "03/zona.jpg": "1026e089224a3119a7e4b4966cf953b8dbbd214c367900bc4f91d019b5efd669",
   "04/escena.jpg": "51f2df4eafc7d5940e6348c5334902f18222e48efa99676d68c3c87c5684566c",
   "04/zona.jpg": "d049d8e0cb3c72edb42115ab0b05a6453f5163fcac7f3890b121ed932f0954c7",
-  "05/escena.jpg": "45658526b0290212564a5d123cdd24dabfcf304f61ad6481393473976b93f9c6",
-  "05/zona.jpg": "de0b2a588e42de2eca7f76ebe0cfa867c13d79cd47fb7feb583f13fa624cc89b",
-  "06/escena.jpg": "798b85c32157fc21d2cac9d2a1257a715e9825a8ddb12ce1d7d53430e9203db5",
-  "06/zona.jpg": "a3859528526fd61cc4662cb2b212bf528eb79f7e8dd96c7e11f8838fb8750baf",
-  "07/escena.jpg": "efb119a8fcad066af4dd0b614e81ca19c96625c5f193c174264d7a73cfc251d9",
-  "07/op-0.png": "d947234bc50ead65bc17dfb1b44a1b1168ce55b947a0d28bc75034d98cfa6346",
-  "07/op-1.png": "62e4cf21e0314ec7e2f5a639a769749e5354926bda66e4bbb736ac0f4f2a2e1b",
-  "07/zona.jpg": "8bf7c906672307e3e6b93b27e43acbd7d9cff2aa6269cc3116d0ca96c8ae4e2e",
-  "08/escena.jpg": "1c1107db08ebc9945298e2a2fcd1a7bfae6a2ef38c6c644e79347dcc7efd54ea",
-  "08/zona.jpg": "9b393c8a77936254eedbfcc2525a968aa1162cba7fc7873d4e291875c755b4a8",
-  "09/escena.jpg": "46893437fd1af70dfc388e2e794656e39c46bbdf85182bcef5773122cd580c55",
-  "09/zona.jpg": "0a87596a26fd242455d6c7c769b2383b4e3065c7d6735f8f6c29e9fd07135b02",
-  "10/escena.jpg": "3c65c36ec0eab210b9de1d39d34209d2ae2cc72c181d1df6afd77f3d531e153d",
-  "10/zona.jpg": "becd96e57759f848f1430c6276366c7f0069c9439cca5bd6581c0b70c4ff998b",
-  "11/escena.jpg": "d378c2b75a3f0ffbb452db45b5ac6d74b608d66afbaae7146e5012f912bf3e8e",
-  "11/zona.jpg": "5179aa7f2d7f20845867ed374e181ac7a9c7d2862154f2790ebca49ae3aeb3a1",
+  "05/escena.jpg": "efb119a8fcad066af4dd0b614e81ca19c96625c5f193c174264d7a73cfc251d9",
+  "05/op-0.png": "d947234bc50ead65bc17dfb1b44a1b1168ce55b947a0d28bc75034d98cfa6346",
+  "05/op-1.png": "62e4cf21e0314ec7e2f5a639a769749e5354926bda66e4bbb736ac0f4f2a2e1b",
+  "05/zona.jpg": "8bf7c906672307e3e6b93b27e43acbd7d9cff2aa6269cc3116d0ca96c8ae4e2e",
+  "06/escena.jpg": "355e7482af9be3651587617d76242c9a8d5f7f90e95f562f3e8dc621b4aea998",
+  "06/op-0.png": "e4c818ce9bf88e7b29b21cf4d0273be85a830f12af28d3d249213c45d7c231b3",
+  "06/op-1.png": "e30eb6a1c16b52030129e48a022498af39a2b7a6d6bfbea9e9b373f464cd2d54",
+  "06/zona.jpg": "03185c78daf470c5f94fdb7d4d1c3e27a4712defe13753f9660ebbb739696801",
+  "07/escena.jpg": "798b85c32157fc21d2cac9d2a1257a715e9825a8ddb12ce1d7d53430e9203db5",
+  "07/zona.jpg": "a3859528526fd61cc4662cb2b212bf528eb79f7e8dd96c7e11f8838fb8750baf",
+  "08/escena.jpg": "46893437fd1af70dfc388e2e794656e39c46bbdf85182bcef5773122cd580c55",
+  "08/zona.jpg": "0a87596a26fd242455d6c7c769b2383b4e3065c7d6735f8f6c29e9fd07135b02",
+  "09/escena.jpg": "f8a63022f38bfa986ad15ed056d308a3c6f58e03cbfd8b14167eb3973b151ecd",
+  "09/zona.jpg": "40cb965d847740cd4a5483bdaf1d5b651c039af3a477f69f254ff769341ac75c",
+  "10/escena.jpg": "f3b1b505663aca3f7df0dcb114b265792d14cf595e8437d6c2ca5299756016c6",
+  "10/zona.jpg": "11980d053748a514000b7592b8439b1837550ace12cea4cc424dc7dbf0611b1f",
+  "11/escena.jpg": "3c65c36ec0eab210b9de1d39d34209d2ae2cc72c181d1df6afd77f3d531e153d",
+  "11/zona.jpg": "becd96e57759f848f1430c6276366c7f0069c9439cca5bd6581c0b70c4ff998b",
   "12/escena.jpg": "49cdf8a1bc4c57b9e50b9b97941d8227c0ad62edac77b8ca4cfa56eac4e94031",
   "12/zona.jpg": "7e23608d977e0a29e123478aec32b85c36f876ede98de99b6496bb1a8fdd2368",
-  "13/escena.jpg": "355e7482af9be3651587617d76242c9a8d5f7f90e95f562f3e8dc621b4aea998",
-  "13/op-0.png": "e4c818ce9bf88e7b29b21cf4d0273be85a830f12af28d3d249213c45d7c231b3",
-  "13/op-1.png": "e30eb6a1c16b52030129e48a022498af39a2b7a6d6bfbea9e9b373f464cd2d54",
-  "13/zona.jpg": "03185c78daf470c5f94fdb7d4d1c3e27a4712defe13753f9660ebbb739696801",
-  "14/escena.jpg": "7d8d19a53dc601ebe0ce09a7c536020b9b1c95cf808e3f2bb90e4d92de128093",
-  "14/zona.jpg": "1026e089224a3119a7e4b4966cf953b8dbbd214c367900bc4f91d019b5efd669",
-  "15/escena.jpg": "895b61c6600806684067c17dad75d56510cf1a98971c58c485ae7d74f1bda7a7",
-  "15/zona.jpg": "7b62dde8b22f43122de8ec6c431dda2b880ffb5e65709acc213689352b414536",
-  "16/escena.jpg": "f3b1b505663aca3f7df0dcb114b265792d14cf595e8437d6c2ca5299756016c6",
-  "16/zona.jpg": "11980d053748a514000b7592b8439b1837550ace12cea4cc424dc7dbf0611b1f",
-  "17/escena.jpg": "51c6427601b76447e79ede61c448852378443ab80a205a41bec93a6ba7a57479",
-  "17/zona.jpg": "247179bfec277acd048e56f276190d4254740d542b175eba03f657ea8013692b",
-  "18/escena.jpg": "0f3d4329c184f34147b911a70549a659ddea5cd3d9f2ce6d6b9fa0a11086f4cf",
-  "18/zona.jpg": "f894cea0cdf2df5e9dee6f5a9457c92b80d5d75d14f8905c61c0b6b8848c36d2",
-  "19/escena.jpg": "2b7b4f3d422bec70a6b13b3ddca74a875d0a5dc076fac8b595cff4146245ce75",
-  "19/zona.jpg": "f277beff1a23b95edac42c71eced7883780da3dbecbdd93d4ae2d1beab3dde7d",
-  "20/escena.jpg": "9e239df4f8f6f984d5a6f7309cb160467f0a223c79a84fbd89a0c7f10d4334a8",
-  "20/zona.jpg": "343d4f13648140d84538142606e55335965dd4bfe781f091084c9a60d405cb15",
-  "21/escena.jpg": "eff1a8860b1ecb97b14432a0d674655ad2672b2977e462a79738130de7845028",
-  "21/zona.jpg": "8c455e251cd8d4f65d16133408af66ad0c57d9b4f4e83b8d130817776bd623e3",
-  "22/escena.jpg": "7b8dd7b1c6b370fd774ed4231250c834afe22930171585207f94358fd8aafb1b",
-  "22/zona.jpg": "0dee693a1af51dae5c111c10013d9a4f7dd51879dbbae362d07d9850a429f5d1",
-  "23/escena.jpg": "78e247dc59aa95f7c339452a626cf50c82fb4b442e315dc6e0001845fb44564b",
-  "23/op-0-0.png": "e6d583a1117106d7579d740b626e85b69df69ef51d8daa9b0b7a6bd0940815c7",
-  "23/op-0-1.png": "4cb4f61cfe26ecb0c8b5b7d7e47db50e6be4bffef38ca6624d4d6cf64f5b4db3",
-  "23/op-1-0.png": "3dc31c14f6a692094b3a2b9736c85efb633a953775553bdb33e35b4316c38afc",
-  "23/op-1-1.png": "6f8e994f94cd33eedbe27b02a70121f2f39f444290af4730b558a73858ee4231",
-  "23/zona.jpg": "36780c4f8abb6b081a97ce15b4cdcc5b47a8f80bae0fed5a3f6c3ad98673991e",
-  "24/escena.jpg": "68370045a410def4e6571747d3bf5428f157c448f2fef231984bd4532c8f139e",
-  "24/zona.jpg": "7ca639cd39c84b457117da2c4c379b19d70a6fca7e6c36c4f8ab3f2432d9e2f7",
-  "25/escena.jpg": "529e6b7730d740b5e4c6d3f24c3e044cc6ccdbeaa9eb2140c0722f2dd5867e78",
-  "25/zona.jpg": "2bfd9d77226d975d05a96fbb4e5213d96dd095bde7cbe45f102d940a5d0f6eac",
-  "26/escena.jpg": "277d9d9dafb73e13fae327f25a63c35df6a4c18f0cf399df5672f0cb3de32266",
-  "26/zona.jpg": "532bdf543adadd475243f6f51933d87bcf5ac912eaa74721d4c5c6478358814d",
-  "27/escena.jpg": "3a589c7deb01319d5b4dbcba04a51c901e90f0ba84ec732c564447229587498e",
-  "27/zona.jpg": "e3328557a42af421072b88a836fa227632ea48cd99346f670940dca40e7b31a8",
-  "28/escena.jpg": "cf083460a46f55cda506a9b535680babb6d6a1c44bd835d29f1b669cd44cbea1",
-  "28/op-0.png": "f079d1d6c8c0fee9d41d7ce1b7b02d9e8505bf519e2ca736f9e68952b9911d8a",
-  "28/op-1.png": "83c860b8cbd2b1d44f115cbdff930d7c820f28d1847dbdfe08cf0f83110650d4",
-  "28/zona.jpg": "4ac29ed70650d7e9069c589338a3e26e0827b0962b9ba4f5feef14e6534a9f08",
-  "29/escena.jpg": "32f7288e326ebd160791523b20eef729b66fbd5eff4a249e6ecb50975a167f7a",
-  "29/zona.jpg": "47a03db38069e8cf4a36101952567041232c61e35e3fac8933d03972caa3faea",
-  "30/escena.jpg": "07d2189d0f0334acad3ec8ddb2db99a83092f62f2eccbeab7be3d4f7f4e4bf53",
-  "30/zona.jpg": "e7e8a02d2ac05d30f1ef38a1bc6563d8ad56e2cbb6da97dc5f9edd998b22f33f",
-  "31/escena.jpg": "6f1e226addc3b45428e1b0e5f1ad013c4a2056da49a86bba087c229039c407c2",
-  "31/zona.jpg": "1d6173998ba131095c940f2fd0e97311eb89be4a93746c2f129b2d52640ec6a3",
-  "32/escena.jpg": "faa4a4157d4fa14b7f6275e44c5dc6d05d6beb7712db82c111a3005dd8a9c02c",
-  "32/zona.jpg": "e0eda6dec6990d3cd4849ba6daea77f398c84f7a608ec97ba934710d420960cd",
-  "33/escena.jpg": "2f8247911e4332f7d43d69ee1bc08442e7b1191a33723a6ec2379b8a0e360b09",
-  "33/zona.jpg": "601644d6f3b2a248485dbd06f5bcfb340fd3793dded8d25df3bbc79051a51bd5",
-  "34/escena.jpg": "7467896c4d346b5b6085411e46c506fb427beb23cc262219201a917fec254145",
-  "34/zona.jpg": "110eb7fff05eb54a5a5062d7442a48a7d83ecc0225436df42f85fe0736fb8a91",
-  "35/escena.jpg": "a64dcefed730a5c30e1fc883046ffb2432ae73ee6034dab8ec2fbe6be723f835",
-  "35/zona.jpg": "0afd65d2bd1c2ec9893701d08e022307d283d51075e426e61ef2d99d9d0bf6dc",
-  "36/escena.jpg": "723ba5e131184df633845482ce0c21bc1c0f3c27c623c9c5ce17c4afef7d2a6e",
-  "36/op-0.png": "8c14675cea8428950f9d3b5e13a969162fa56ec4ca841d97b54ec95a4680bc19",
-  "36/op-1.png": "9603d9ee90b7c2b763c2d2b8993cf5cb69dd842acccc5232a75ba09006f47c5d",
-  "36/zona.jpg": "ac87999a38a4236ad956b14ab56d50f00758a63aba34f67a57cde8f65a96ac2e",
-  "37/escena.jpg": "2a3c97b6f7dc6ab6b28ec26e8413f5700f1523a5c49b7ebe427d690aea579423",
-  "37/zona.jpg": "a80a757598cabe438a010f0f708e877e87aafce7ff2a1d77a50e3ae187476d0a",
-  "38/escena.jpg": "0eb5d8fc6542edb6cb27777131667e0ef1c71dece836863ec9c2333188a53992",
-  "38/zona.jpg": "2be791dcd0d1f5dcb1b54f7dc48ef713ba457fa43fc83fdcac38f05d4d8d32d2",
-  "39/escena.jpg": "a9a28ea4ecd5242d13cfb91b75aaf52bab39dca0e5ebc491ab53beddf9d08cca",
-  "39/zona.jpg": "7bfa29182628860c02d951c161f6f1e7b446c5d083011618156536c1bb869138",
-  "40/escena.jpg": "6fb562dba0ee808f57a70794293e4c2a887977dc08d688856587fefbfe72aaa4",
-  "40/zona.jpg": "01dc0f778a57b0df61b46052668c69560c9e022619a5036de9ac3e1b5b1c94bd",
+  "13/escena.jpg": "ed86006387d229d45efbe8e31a66e9f5e9090dadecc4f525694e567fd7c1d2cc",
+  "13/op-inicio.png": "156551022f956be2d7739465f71fe7b91d99d4f5b041c766560c694573b9f512",
+  "13/op-meta.png": "7dd5f2dc582e753a251655819bcb449c2da5ba32480273fd47a968fff1a4d46b",
+  "13/zona.jpg": "eb41e23dcfd48afd7a730d572af70bc4ead773fd2050ff9f2faef8176b6b7e80",
+  "14/escena.jpg": "45658526b0290212564a5d123cdd24dabfcf304f61ad6481393473976b93f9c6",
+  "14/zona.jpg": "de0b2a588e42de2eca7f76ebe0cfa867c13d79cd47fb7feb583f13fa624cc89b",
+  "15/escena.jpg": "07d2189d0f0334acad3ec8ddb2db99a83092f62f2eccbeab7be3d4f7f4e4bf53",
+  "15/zona.jpg": "e7e8a02d2ac05d30f1ef38a1bc6563d8ad56e2cbb6da97dc5f9edd998b22f33f",
+  "16/escena.jpg": "895b61c6600806684067c17dad75d56510cf1a98971c58c485ae7d74f1bda7a7",
+  "16/zona.jpg": "7b62dde8b22f43122de8ec6c431dda2b880ffb5e65709acc213689352b414536",
+  "17/escena.jpg": "0f3d4329c184f34147b911a70549a659ddea5cd3d9f2ce6d6b9fa0a11086f4cf",
+  "17/zona.jpg": "f894cea0cdf2df5e9dee6f5a9457c92b80d5d75d14f8905c61c0b6b8848c36d2",
+  "18/escena.jpg": "2b7b4f3d422bec70a6b13b3ddca74a875d0a5dc076fac8b595cff4146245ce75",
+  "18/zona.jpg": "f277beff1a23b95edac42c71eced7883780da3dbecbdd93d4ae2d1beab3dde7d",
+  "19/escena.jpg": "277d9d9dafb73e13fae327f25a63c35df6a4c18f0cf399df5672f0cb3de32266",
+  "19/zona.jpg": "532bdf543adadd475243f6f51933d87bcf5ac912eaa74721d4c5c6478358814d",
+  "20/escena.jpg": "a64dcefed730a5c30e1fc883046ffb2432ae73ee6034dab8ec2fbe6be723f835",
+  "20/zona.jpg": "0afd65d2bd1c2ec9893701d08e022307d283d51075e426e61ef2d99d9d0bf6dc",
+  "21/escena.jpg": "6f1e226addc3b45428e1b0e5f1ad013c4a2056da49a86bba087c229039c407c2",
+  "21/zona.jpg": "1d6173998ba131095c940f2fd0e97311eb89be4a93746c2f129b2d52640ec6a3",
+  "22/escena.jpg": "cf083460a46f55cda506a9b535680babb6d6a1c44bd835d29f1b669cd44cbea1",
+  "22/op-0.png": "f079d1d6c8c0fee9d41d7ce1b7b02d9e8505bf519e2ca736f9e68952b9911d8a",
+  "22/op-1.png": "83c860b8cbd2b1d44f115cbdff930d7c820f28d1847dbdfe08cf0f83110650d4",
+  "22/zona.jpg": "4ac29ed70650d7e9069c589338a3e26e0827b0962b9ba4f5feef14e6534a9f08",
+  "23/escena.jpg": "723ba5e131184df633845482ce0c21bc1c0f3c27c623c9c5ce17c4afef7d2a6e",
+  "23/op-0.png": "8c14675cea8428950f9d3b5e13a969162fa56ec4ca841d97b54ec95a4680bc19",
+  "23/op-1.png": "9603d9ee90b7c2b763c2d2b8993cf5cb69dd842acccc5232a75ba09006f47c5d",
+  "23/zona.jpg": "ac87999a38a4236ad956b14ab56d50f00758a63aba34f67a57cde8f65a96ac2e",
+  "24/escena.jpg": "51c6427601b76447e79ede61c448852378443ab80a205a41bec93a6ba7a57479",
+  "24/zona.jpg": "247179bfec277acd048e56f276190d4254740d542b175eba03f657ea8013692b",
+  "25/escena.jpg": "7b8dd7b1c6b370fd774ed4231250c834afe22930171585207f94358fd8aafb1b",
+  "25/zona.jpg": "0dee693a1af51dae5c111c10013d9a4f7dd51879dbbae362d07d9850a429f5d1",
+  "26/escena.jpg": "3a589c7deb01319d5b4dbcba04a51c901e90f0ba84ec732c564447229587498e",
+  "26/zona.jpg": "e3328557a42af421072b88a836fa227632ea48cd99346f670940dca40e7b31a8",
+  "27/escena.jpg": "2f8247911e4332f7d43d69ee1bc08442e7b1191a33723a6ec2379b8a0e360b09",
+  "27/zona.jpg": "601644d6f3b2a248485dbd06f5bcfb340fd3793dded8d25df3bbc79051a51bd5",
+  "28/escena.jpg": "32f7288e326ebd160791523b20eef729b66fbd5eff4a249e6ecb50975a167f7a",
+  "28/zona.jpg": "47a03db38069e8cf4a36101952567041232c61e35e3fac8933d03972caa3faea",
+  "29/escena.jpg": "68370045a410def4e6571747d3bf5428f157c448f2fef231984bd4532c8f139e",
+  "29/zona.jpg": "7ca639cd39c84b457117da2c4c379b19d70a6fca7e6c36c4f8ab3f2432d9e2f7",
+  "30/escena.jpg": "faa4a4157d4fa14b7f6275e44c5dc6d05d6beb7712db82c111a3005dd8a9c02c",
+  "30/zona.jpg": "e0eda6dec6990d3cd4849ba6daea77f398c84f7a608ec97ba934710d420960cd",
+  "31/escena.jpg": "9e239df4f8f6f984d5a6f7309cb160467f0a223c79a84fbd89a0c7f10d4334a8",
+  "31/zona.jpg": "343d4f13648140d84538142606e55335965dd4bfe781f091084c9a60d405cb15",
+  "32/escena.jpg": "78e247dc59aa95f7c339452a626cf50c82fb4b442e315dc6e0001845fb44564b",
+  "32/op-0-0.png": "e6d583a1117106d7579d740b626e85b69df69ef51d8daa9b0b7a6bd0940815c7",
+  "32/op-0-1.png": "4cb4f61cfe26ecb0c8b5b7d7e47db50e6be4bffef38ca6624d4d6cf64f5b4db3",
+  "32/op-1-0.png": "3dc31c14f6a692094b3a2b9736c85efb633a953775553bdb33e35b4316c38afc",
+  "32/op-1-1.png": "6f8e994f94cd33eedbe27b02a70121f2f39f444290af4730b558a73858ee4231",
+  "32/zona.jpg": "36780c4f8abb6b081a97ce15b4cdcc5b47a8f80bae0fed5a3f6c3ad98673991e",
+  "33/escena.jpg": "d378c2b75a3f0ffbb452db45b5ac6d74b608d66afbaae7146e5012f912bf3e8e",
+  "33/zona.jpg": "5179aa7f2d7f20845867ed374e181ac7a9c7d2862154f2790ebca49ae3aeb3a1",
+  "34/escena.jpg": "eff1a8860b1ecb97b14432a0d674655ad2672b2977e462a79738130de7845028",
+  "34/op-inicio.png": "2d32c7336a0b9f69541801a08f2b31c2b44f3c4404f15144ab3bd83122507038",
+  "34/op-meta.png": "81f9082baba6c2d286ea298ff1433c312e451bdf7869d26135c23dd98a1f593f",
+  "34/zona.jpg": "8c455e251cd8d4f65d16133408af66ad0c57d9b4f4e83b8d130817776bd623e3",
+  "35/escena.jpg": "529e6b7730d740b5e4c6d3f24c3e044cc6ccdbeaa9eb2140c0722f2dd5867e78",
+  "35/op-inicio.png": "2d32c7336a0b9f69541801a08f2b31c2b44f3c4404f15144ab3bd83122507038",
+  "35/op-meta.png": "a69cf95983258442fff52941e64e4a65e87f7f46f30eb0a0a35d7e9b5d6ea236",
+  "35/zona.jpg": "2bfd9d77226d975d05a96fbb4e5213d96dd095bde7cbe45f102d940a5d0f6eac",
+  "36/escena.jpg": "7467896c4d346b5b6085411e46c506fb427beb23cc262219201a917fec254145",
+  "36/op-inicio.png": "2d32c7336a0b9f69541801a08f2b31c2b44f3c4404f15144ab3bd83122507038",
+  "36/op-meta.png": "509430645af95d6e6675f59e4d1cf9c355942b68bad04354e314310d0be5be37",
+  "36/zona.jpg": "110eb7fff05eb54a5a5062d7442a48a7d83ecc0225436df42f85fe0736fb8a91",
+  "37/escena.jpg": "0eb5d8fc6542edb6cb27777131667e0ef1c71dece836863ec9c2333188a53992",
+  "37/zona.jpg": "2be791dcd0d1f5dcb1b54f7dc48ef713ba457fa43fc83fdcac38f05d4d8d32d2",
+  "38/escena.jpg": "1077788d4d540aa3a0e5360d78a8ae81854288691261f26d3bcec5fc7a1050e7",
+  "38/zona.jpg": "0aae6112ffc487976b2632638756f1d6753d2efb11bf65654c1c078c8d177aab",
+  "39/escena.jpg": "633062bb24f99f698a24f91ece8f344f6b0cb3e743088aff6a104b2005b4ed95",
+  "39/op-0.png": "4ff107a6a62645389aa208a79ba93bc6dee76bf679a3ffb2986e0ba59e57169a",
+  "39/op-1.png": "3864e2eb7b38ff51bb1c68b842a2d8025b7ddf02a5b1e61e908fa335d1d6240c",
+  "39/zona.jpg": "4c7a927fc5dd305c02a61320deec233a167930c8fe3ceeb3bdf466052ff4a7ab",
+  "40/escena.jpg": "f52c66949c1ffdf7160328fe45ee094354dcb75422b2cdfaf48ebfd263b8a965",
+  "40/zona.jpg": "c9cc7d23828515b62a950bfe88a5c4046cce50ddc1f8a1bd22ba597b6d4cc0db",
   "41/escena.jpg": "3267a360c52ef06f7286e1d72d4557660018f78f7f11bfc75fc8a98c0ad23f13",
   "41/zona.jpg": "0a7ad5a90c042a4afbaec94b0e907f6b0b2a964c85a9b51a6e113b3ba612ded3",
-  "42/escena.jpg": "fd577b1de59954903623a5011903843ce4bbfcd3736b25f176e86a1b6525ac98",
-  "42/zona.jpg": "fc6c4804c380e50329adec332b2e5975a83ab416e352458e1607f069f79efd63",
-  "43/escena.jpg": "633062bb24f99f698a24f91ece8f344f6b0cb3e743088aff6a104b2005b4ed95",
-  "43/op-0.png": "4ff107a6a62645389aa208a79ba93bc6dee76bf679a3ffb2986e0ba59e57169a",
-  "43/op-1.png": "3864e2eb7b38ff51bb1c68b842a2d8025b7ddf02a5b1e61e908fa335d1d6240c",
-  "43/zona.jpg": "4c7a927fc5dd305c02a61320deec233a167930c8fe3ceeb3bdf466052ff4a7ab",
-  "44/escena.jpg": "6db73cfd19cc42784afb5b46ef3f44b2957f5493bc00929228e59be7f61f4bed",
-  "44/zona.jpg": "41dce468607f1d43be4a6699522ee5903c42fe34f7b2720c71e20cfc456f1d98",
-  "45/escena.jpg": "815223e4dc79b72ab2bc20d9f3c41c3ff7938eb535448bada2c849aa916b2dbc",
-  "45/zona.jpg": "f38efeaa923ec2c04bedf244c32edab43b5ef5e8f353131e370db45a2bec9587",
-  "46/escena.jpg": "f52c66949c1ffdf7160328fe45ee094354dcb75422b2cdfaf48ebfd263b8a965",
-  "46/zona.jpg": "c9cc7d23828515b62a950bfe88a5c4046cce50ddc1f8a1bd22ba597b6d4cc0db",
-  "47/escena.jpg": "1077788d4d540aa3a0e5360d78a8ae81854288691261f26d3bcec5fc7a1050e7",
-  "47/zona.jpg": "0aae6112ffc487976b2632638756f1d6753d2efb11bf65654c1c078c8d177aab",
-  "48/escena.jpg": "07e2799d6759cfc8ea2d3d6cfed2a19e62326fb8f1a74ad3c3d05bc57fd2d10f",
-  "48/zona.jpg": "97312adfef8fd12b277180d45402d54dd708abf3ec252493fb66a0f6b38c7df2"
+  "42/escena.jpg": "6fb562dba0ee808f57a70794293e4c2a887977dc08d688856587fefbfe72aaa4",
+  "42/zona.jpg": "01dc0f778a57b0df61b46052668c69560c9e022619a5036de9ac3e1b5b1c94bd",
+  "43/escena.jpg": "07e2799d6759cfc8ea2d3d6cfed2a19e62326fb8f1a74ad3c3d05bc57fd2d10f",
+  "43/zona.jpg": "97312adfef8fd12b277180d45402d54dd708abf3ec252493fb66a0f6b38c7df2",
+  "44/escena.jpg": "2a3c97b6f7dc6ab6b28ec26e8413f5700f1523a5c49b7ebe427d690aea579423",
+  "44/zona.jpg": "a80a757598cabe438a010f0f708e877e87aafce7ff2a1d77a50e3ae187476d0a",
+  "45/escena.jpg": "fd577b1de59954903623a5011903843ce4bbfcd3736b25f176e86a1b6525ac98",
+  "45/zona.jpg": "fc6c4804c380e50329adec332b2e5975a83ab416e352458e1607f069f79efd63",
+  "46/escena.jpg": "6db73cfd19cc42784afb5b46ef3f44b2957f5493bc00929228e59be7f61f4bed",
+  "46/zona.jpg": "41dce468607f1d43be4a6699522ee5903c42fe34f7b2720c71e20cfc456f1d98",
+  "47/escena.jpg": "a9a28ea4ecd5242d13cfb91b75aaf52bab39dca0e5ebc491ab53beddf9d08cca",
+  "47/op-inicio.png": "e42ad4f995b84f97481adedaad9e315dea47d1a41f0bdfa830036bfe91b45469",
+  "47/op-meta.png": "7727c3190e4e6ade5d3861fe2f9c94a20569e5e252b19157b8daf4ca2c2e3990",
+  "47/zona.jpg": "7bfa29182628860c02d951c161f6f1e7b446c5d083011618156536c1bb869138",
+  "48/escena.jpg": "815223e4dc79b72ab2bc20d9f3c41c3ff7938eb535448bada2c849aa916b2dbc",
+  "48/op-inicio.png": "e42ad4f995b84f97481adedaad9e315dea47d1a41f0bdfa830036bfe91b45469",
+  "48/op-meta.png": "be312ae60a4edd9a7007c283e6cb5af4a5ec882e3d911f897d00f0318e5a44ce",
+  "48/zona.jpg": "f38efeaa923ec2c04bedf244c32edab43b5ef5e8f353131e370db45a2bec9587"
  },
  "missions": [
   {
    "number": 1,
+   "bookNumber": 8,
    "chapter": 1,
-   "chapterTitle": "La playa de los descubrimientos",
+   "chapterTitle": "Primeros pasos",
+   "title": "Huellas hasta el barquito",
+   "level": "facil",
+   "instruction": "Repasa las huellas de Ágata hasta cada juguete de la playa.",
+   "type": "draw",
+   "game": {},
+   "fabrica": "trazo",
+   "access": "free"
+  },
+  {
+   "number": 2,
+   "bookNumber": 2,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Las estrellas escondidas",
+   "level": "facil",
+   "instruction": "En la charca se esconden 4 estrellas de mar. Rodéalas con un círculo.",
+   "type": "find",
+   "game": {
+    "items": [
+     {
+      "rect": [
+       98.0,
+       6.8,
+       62.0,
+       62.0
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       183.0,
+       30.4,
+       62.6,
+       62.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       272.9,
+       39.4,
+       71.2,
+       71.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       362.1,
+       74.6,
+       69.4,
+       69.4
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       172.6,
+       114.5,
+       65.3,
+       65.3
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       259.4,
+       117.8,
+       62.2,
+       62.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       96.0,
+       134.3,
+       65.1,
+       65.1
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       431.3,
+       150.3,
+       66.2,
+       66.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       330.8,
+       165.4,
+       65.6,
+       65.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       156.2,
+       220.8,
+       72.8,
+       72.8
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       244.3,
+       233.7,
+       73.5,
+       73.5
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       415.7,
+       234.1,
+       71.9,
+       71.9
+      ],
+      "target": true
+     }
+    ]
+   },
+   "fabrica": "busca",
+   "access": "free"
+  },
+  {
+   "number": 3,
+   "bookNumber": 14,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Pececitos escondidos",
+   "level": "facil",
+   "instruction": "Hay 4 peces payaso jugando al escondite entre los corales. ¡Encuéntralos!",
+   "type": "find",
+   "game": {
+    "items": [
+     {
+      "rect": [
+       89.7,
+       16.4,
+       63.5,
+       63.5
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       180.0,
+       22.8,
+       62.9,
+       62.9
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       315.5,
+       14.4,
+       71.4,
+       71.4
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       422.7,
+       41.9,
+       61.7,
+       61.7
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       105.0,
+       123.7,
+       67.8,
+       67.8
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       238.2,
+       126.2,
+       63.8,
+       63.8
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       358.5,
+       129.8,
+       62.2,
+       62.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       428.6,
+       133.2,
+       63.8,
+       63.8
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       129.1,
+       237.3,
+       64.4,
+       64.4
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       374.3,
+       227.1,
+       73.7,
+       73.7
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       252.1,
+       245.2,
+       64.7,
+       64.7
+      ],
+      "target": true
+     }
+    ]
+   },
+   "fabrica": "busca",
+   "access": "free"
+  },
+  {
+   "number": 4,
+   "bookNumber": 4,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "El retrato de la tortuga",
+   "level": "facil",
+   "instruction": "Colorea el dibujo como el modelo.",
+   "type": "draw",
+   "game": {},
+   "fabrica": "colorea_modelo",
+   "access": "premium"
+  },
+  {
+   "number": 5,
+   "bookNumber": 7,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Gaviotas y peces",
+   "level": "facil",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 3,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 2,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium"
+  },
+  {
+   "number": 6,
+   "bookNumber": 13,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Peces alrededor del coral",
+   "level": "facil",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 2,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 3,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium"
+  },
+  {
+   "number": 7,
+   "bookNumber": 6,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Tesoros gemelos de la orilla",
+   "level": "facil",
+   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      9.0,
+      4.7,
+      106.8,
+      93.1
+     ],
+     [
+      133.8,
+      3.2,
+      106.8,
+      96.2
+     ],
+     [
+      259.6,
+      0.0,
+      105.0,
+      102.7
+     ],
+     [
+      388.9,
+      0.0,
+      96.0,
+      102.7
+     ]
+    ],
+    "shadows": [
+     [
+      9.0,
+      212.7,
+      106.8,
+      96.2
+     ],
+     [
+      134.7,
+      209.6,
+      105.0,
+      102.7
+     ],
+     [
+      264.1,
+      209.6,
+      96.0,
+      102.7
+     ],
+     [
+      383.5,
+      214.3,
+      106.8,
+      93.1
+     ]
+    ],
+    "accept": [
+     [
+      3
+     ],
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "fabrica": "parejas",
+   "access": "premium"
+  },
+  {
+   "number": 8,
+   "bookNumber": 9,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Cada pez con su pareja",
+   "level": "facil",
+   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      9.0,
+      12.6,
+      106.8,
+      77.5
+     ],
+     [
+      133.8,
+      15.1,
+      106.8,
+      72.3
+     ],
+     [
+      280.5,
+      0.0,
+      63.1,
+      102.7
+     ],
+     [
+      383.5,
+      10.4,
+      106.8,
+      81.8
+     ]
+    ],
+    "shadows": [
+     [
+      9.0,
+      219.9,
+      106.8,
+      81.8
+     ],
+     [
+      155.7,
+      209.6,
+      63.1,
+      102.7
+     ],
+     [
+      258.7,
+      222.2,
+      106.8,
+      77.5
+     ],
+     [
+      383.5,
+      224.7,
+      106.8,
+      72.3
+     ]
+    ],
+    "accept": [
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      1
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "fabrica": "parejas",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 9,
+   "bookNumber": 3,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "¿Quién dejó esta sombra?",
+   "level": "facil",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      11.7,
+      0.0,
+      142.9,
+      102.7
+     ],
+     [
+      183.2,
+      0.0,
+      133.2,
+      102.7
+     ],
+     [
+      364.4,
+      0.0,
+      103.9,
+      102.7
+     ]
+    ],
+    "shadows": [
+     [
+      16.7,
+      209.6,
+      133.2,
+      102.7
+     ],
+     [
+      197.8,
+      209.6,
+      103.9,
+      102.7
+     ],
+     [
+      344.7,
+      209.6,
+      142.9,
+      102.7
+     ]
+    ],
+    "accept": [
+     [
+      2
+     ],
+     [
+      0
+     ],
+     [
+      1
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 10,
+   "bookNumber": 16,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Las sombras del arrecife",
+   "level": "facil",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      20.1,
+      0.0,
+      126.2,
+      102.7
+     ],
+     [
+      182.7,
+      0.0,
+      134.1,
+      102.7
+     ],
+     [
+      384.6,
+      0.0,
+      63.1,
+      102.7
+     ]
+    ],
+    "shadows": [
+     [
+      51.6,
+      209.6,
+      63.1,
+      102.7
+     ],
+     [
+      186.6,
+      209.6,
+      126.2,
+      102.7
+     ],
+     [
+      349.3,
+      209.6,
+      134.1,
+      102.7
+     ]
+    ],
+    "accept": [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 11,
+   "bookNumber": 10,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "Los colores del coral",
+   "level": "facil",
+   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
+   "type": "choice",
+   "game": {
+    "options": [
+     [
+      52.3,
+      195.8,
+      96.9,
+      84.5
+     ],
+     [
+      201.4,
+      190.6,
+      96.9,
+      94.6
+     ],
+     [
+      350.6,
+      186.1,
+      96.9,
+      103.9
+     ]
+    ],
+    "correct": 0
+   },
+   "fabrica": "serie",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 12,
+   "bookNumber": 12,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
+   "title": "El arrecife diferente",
+   "level": "facil",
+   "instruction": "Busca las 3 cosas que no son iguales en el arrecife de la derecha.",
+   "type": "differences",
+   "game": {
+    "pictures": [
+     [
+      0.0,
+      2.3,
+      240.9,
+      307.8
+     ],
+     [
+      258.9,
+      2.3,
+      240.9,
+      307.8
+     ]
+    ],
+    "changes": [
+     [
+      [
+       40.1,
+       31.8,
+       77.5,
+       77.5
+      ],
+      [
+       299.0,
+       31.8,
+       77.5,
+       77.5
+      ]
+     ],
+     [
+      [
+       101.2,
+       206.8,
+       84.3,
+       84.3
+      ],
+      [
+       360.1,
+       206.8,
+       84.3,
+       84.3
+      ]
+     ],
+     [
+      [
+       13.5,
+       132.5,
+       75.7,
+       75.7
+      ],
+      [
+       272.4,
+       132.5,
+       75.7,
+       75.7
+      ]
+     ]
+    ]
+   },
+   "fabrica": "diferencias",
+   "access": "premium",
+   "release": "2026-11-09"
+  },
+  {
+   "number": 13,
+   "bookNumber": 1,
+   "chapter": 1,
+   "chapterTitle": "Primeros pasos",
    "title": "El camino hasta el castillo",
    "level": "facil",
-   "instruction": "Por la arena hay muchos caminos. Busca el que lleva al castillo de arena, desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 8,
@@ -325,739 +1057,186 @@
      37,
      38,
      39
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
-   "access": "free"
+   "access": "premium",
+   "release": "2026-11-16"
   },
   {
-   "number": 2,
+   "number": 14,
+   "bookNumber": 5,
    "chapter": 1,
-   "chapterTitle": "La playa de los descubrimientos",
-   "title": "Las estrellas escondidas",
-   "level": "facil",
-   "instruction": "En la charca se esconden 4 estrellas de mar. Rodéalas con un círculo.",
-   "type": "find",
-   "game": {
-    "items": [
-     {
-      "rect": [
-       98.0,
-       6.8,
-       62.0,
-       62.0
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       183.0,
-       30.4,
-       62.6,
-       62.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       272.9,
-       39.4,
-       71.2,
-       71.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       362.1,
-       74.6,
-       69.4,
-       69.4
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       172.6,
-       114.5,
-       65.3,
-       65.3
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       259.4,
-       117.8,
-       62.2,
-       62.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       96.0,
-       134.3,
-       65.1,
-       65.1
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       431.3,
-       150.3,
-       66.2,
-       66.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       330.8,
-       165.4,
-       65.6,
-       65.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       156.2,
-       220.8,
-       72.8,
-       72.8
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       244.3,
-       233.7,
-       73.5,
-       73.5
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       415.7,
-       234.1,
-       71.9,
-       71.9
-      ],
-      "target": true
-     }
-    ]
-   },
-   "fabrica": "busca",
-   "access": "free"
-  },
-  {
-   "number": 3,
-   "chapter": 1,
-   "chapterTitle": "La playa de los descubrimientos",
-   "title": "¿Quién dejó esta sombra?",
-   "level": "facil",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      11.7,
-      0.0,
-      142.9,
-      102.7
-     ],
-     [
-      183.2,
-      0.0,
-      133.2,
-      102.7
-     ],
-     [
-      364.4,
-      0.0,
-      103.9,
-      102.7
-     ]
-    ],
-    "shadows": [
-     [
-      16.7,
-      209.6,
-      133.2,
-      102.7
-     ],
-     [
-      197.8,
-      209.6,
-      103.9,
-      102.7
-     ],
-     [
-      344.7,
-      209.6,
-      142.9,
-      102.7
-     ]
-    ],
-    "accept": [
-     [
-      2
-     ],
-     [
-      0
-     ],
-     [
-      1
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "free"
-  },
-  {
-   "number": 4,
-   "chapter": 1,
-   "chapterTitle": "La playa de los descubrimientos",
-   "title": "El retrato de la tortuga",
-   "level": "facil",
-   "instruction": "Colorea el dibujo como el modelo.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "colorea_modelo",
-   "access": "premium"
-  },
-  {
-   "number": 5,
-   "chapter": 1,
-   "chapterTitle": "La playa de los descubrimientos",
+   "chapterTitle": "Primeros pasos",
    "title": "El castillo de la cuadrícula",
    "level": "facil",
    "instruction": "Copia el castillo de arena en la cuadrícula vacía, casilla por casilla.",
    "type": "draw",
    "game": {},
    "fabrica": "cuadricula",
-   "access": "premium"
-  },
-  {
-   "number": 6,
-   "chapter": 1,
-   "chapterTitle": "La playa de los descubrimientos",
-   "title": "Tesoros gemelos de la orilla",
-   "level": "facil",
-   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      9.0,
-      4.7,
-      106.8,
-      93.1
-     ],
-     [
-      133.8,
-      3.2,
-      106.8,
-      96.2
-     ],
-     [
-      259.6,
-      0.0,
-      105.0,
-      102.7
-     ],
-     [
-      388.9,
-      0.0,
-      96.0,
-      102.7
-     ]
-    ],
-    "shadows": [
-     [
-      9.0,
-      212.7,
-      106.8,
-      96.2
-     ],
-     [
-      134.7,
-      209.6,
-      105.0,
-      102.7
-     ],
-     [
-      264.1,
-      209.6,
-      96.0,
-      102.7
-     ],
-     [
-      383.5,
-      214.3,
-      106.8,
-      93.1
-     ]
-    ],
-    "accept": [
-     [
-      3
-     ],
-     [
-      0
-     ],
-     [
-      1
-     ],
-     [
-      2
-     ]
-    ]
-   },
-   "fabrica": "parejas",
-   "access": "premium"
-  },
-  {
-   "number": 7,
-   "chapter": 1,
-   "chapterTitle": "La playa de los descubrimientos",
-   "title": "Gaviotas y peces",
-   "level": "facil",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 3,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 2,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium"
-  },
-  {
-   "number": 8,
-   "chapter": 1,
-   "chapterTitle": "La playa de los descubrimientos",
-   "title": "Huellas hasta el barquito",
-   "level": "facil",
-   "instruction": "Repasa las huellas de Ágata hasta cada juguete de la playa.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "trazo",
-   "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 9,
-   "chapter": 2,
-   "chapterTitle": "El arrecife de los colores",
-   "title": "Cada pez con su pareja",
-   "level": "facil",
-   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      9.0,
-      12.6,
-      106.8,
-      77.5
-     ],
-     [
-      133.8,
-      15.1,
-      106.8,
-      72.3
-     ],
-     [
-      280.5,
-      0.0,
-      63.1,
-      102.7
-     ],
-     [
-      383.5,
-      10.4,
-      106.8,
-      81.8
-     ]
-    ],
-    "shadows": [
-     [
-      9.0,
-      219.9,
-      106.8,
-      81.8
-     ],
-     [
-      155.7,
-      209.6,
-      63.1,
-      102.7
-     ],
-     [
-      258.7,
-      222.2,
-      106.8,
-      77.5
-     ],
-     [
-      383.5,
-      224.7,
-      106.8,
-      72.3
-     ]
-    ],
-    "accept": [
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      1
-     ],
-     [
-      0
-     ]
-    ]
-   },
-   "fabrica": "parejas",
-   "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 10,
-   "chapter": 2,
-   "chapterTitle": "El arrecife de los colores",
-   "title": "Los colores del coral",
-   "level": "facil",
-   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
-   "type": "choice",
-   "game": {
-    "options": [
-     [
-      52.3,
-      195.8,
-      96.9,
-      84.5
-     ],
-     [
-      201.4,
-      190.6,
-      96.9,
-      94.6
-     ],
-     [
-      350.6,
-      186.1,
-      96.9,
-      103.9
-     ]
-    ],
-    "correct": 0
-   },
-   "fabrica": "serie",
-   "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 11,
-   "chapter": 2,
-   "chapterTitle": "El arrecife de los colores",
-   "title": "El pasillo del caballito",
-   "level": "intermedio",
-   "instruction": "Empieza en Ágata y sigue las flechas con el dedo, casilla a casilla.",
-   "type": "maze",
-   "game": {
-    "cols": 6,
-    "rows": 4,
-    "rect": [
-     27.5,
-     58.6,
-     444.8,
-     296.5
-    ],
-    "adj": {
-     "0": [],
-     "1": [],
-     "2": [],
-     "3": [],
-     "4": [],
-     "5": [],
-     "6": [],
-     "7": [],
-     "8": [
-      14
-     ],
-     "9": [],
-     "10": [],
-     "11": [],
-     "12": [],
-     "13": [
-      14,
-      19
-     ],
-     "14": [
-      8,
-      13
-     ],
-     "15": [],
-     "16": [],
-     "17": [],
-     "18": [],
-     "19": [
-      13,
-      20
-     ],
-     "20": [
-      19
-     ],
-     "21": [],
-     "22": [],
-     "23": []
-    },
-    "path": [
-     20,
-     19,
-     13,
-     14,
-     8
-    ]
-   },
-   "fabrica": "flechas",
-   "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 12,
-   "chapter": 2,
-   "chapterTitle": "El arrecife de los colores",
-   "title": "El arrecife diferente",
-   "level": "facil",
-   "instruction": "Busca las 3 cosas que no son iguales en el arrecife de la derecha.",
-   "type": "differences",
-   "game": {
-    "pictures": [
-     [
-      0.0,
-      2.3,
-      240.9,
-      307.8
-     ],
-     [
-      258.9,
-      2.3,
-      240.9,
-      307.8
-     ]
-    ],
-    "changes": [
-     [
-      [
-       40.1,
-       31.8,
-       77.5,
-       77.5
-      ],
-      [
-       299.0,
-       31.8,
-       77.5,
-       77.5
-      ]
-     ],
-     [
-      [
-       101.2,
-       206.8,
-       84.3,
-       84.3
-      ],
-      [
-       360.1,
-       206.8,
-       84.3,
-       84.3
-      ]
-     ],
-     [
-      [
-       13.5,
-       132.5,
-       75.7,
-       75.7
-      ],
-      [
-       272.4,
-       132.5,
-       75.7,
-       75.7
-      ]
-     ]
-    ]
-   },
-   "fabrica": "diferencias",
-   "access": "premium",
-   "release": "2026-11-09"
-  },
-  {
-   "number": 13,
-   "chapter": 2,
-   "chapterTitle": "El arrecife de los colores",
-   "title": "Peces alrededor del coral",
-   "level": "facil",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 2,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 3,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium",
-   "release": "2026-11-16"
-  },
-  {
-   "number": 14,
-   "chapter": 2,
-   "chapterTitle": "El arrecife de los colores",
-   "title": "Pececitos escondidos",
-   "level": "facil",
-   "instruction": "Hay 4 peces payaso jugando al escondite entre los corales. ¡Encuéntralos!",
-   "type": "find",
-   "game": {
-    "items": [
-     {
-      "rect": [
-       89.7,
-       16.4,
-       63.5,
-       63.5
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       180.0,
-       22.8,
-       62.9,
-       62.9
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       315.5,
-       14.4,
-       71.4,
-       71.4
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       422.7,
-       41.9,
-       61.7,
-       61.7
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       105.0,
-       123.7,
-       67.8,
-       67.8
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       238.2,
-       126.2,
-       63.8,
-       63.8
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       358.5,
-       129.8,
-       62.2,
-       62.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       428.6,
-       133.2,
-       63.8,
-       63.8
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       129.1,
-       237.3,
-       64.4,
-       64.4
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       374.3,
-       227.1,
-       73.7,
-       73.7
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       252.1,
-       245.2,
-       64.7,
-       64.7
-      ],
-      "target": true
-     }
-    ]
-   },
-   "fabrica": "busca",
    "access": "premium",
    "release": "2026-11-16"
   },
   {
    "number": 15,
+   "bookNumber": 30,
    "chapter": 2,
-   "chapterTitle": "El arrecife de los colores",
+   "chapterTitle": "Pequeños exploradores",
+   "title": "¿Qué no es igual?",
+   "level": "intermedio",
+   "instruction": "En cada fila hay un dibujo diferente. Tócalo.",
+   "type": "find",
+   "game": {
+    "items": [
+     {
+      "rect": [
+       9.0,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       108.8,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       208.7,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       308.5,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       408.3,
+       6.8,
+       81.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       9.0,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       108.8,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       208.7,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       308.5,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       408.3,
+       110.9,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       9.0,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       108.8,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       208.7,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       308.5,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       408.3,
+       215.0,
+       81.8,
+       90.6
+      ],
+      "target": false
+     }
+    ]
+   },
+   "fabrica": "intruso",
+   "access": "premium",
+   "release": "2026-11-16"
+  },
+  {
+   "number": 16,
+   "bookNumber": 15,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "Burbujas que suben",
    "level": "intermedio",
    "instruction": "Las burbujas salen de la perla. Repasa su camino hasta cada animal.",
@@ -1068,169 +1247,10 @@
    "release": "2026-11-16"
   },
   {
-   "number": 16,
-   "chapter": 2,
-   "chapterTitle": "El arrecife de los colores",
-   "title": "Las sombras del arrecife",
-   "level": "facil",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      20.1,
-      0.0,
-      126.2,
-      102.7
-     ],
-     [
-      182.7,
-      0.0,
-      134.1,
-      102.7
-     ],
-     [
-      384.6,
-      0.0,
-      63.1,
-      102.7
-     ]
-    ],
-    "shadows": [
-     [
-      51.6,
-      209.6,
-      63.1,
-      102.7
-     ],
-     [
-      186.6,
-      209.6,
-      126.2,
-      102.7
-     ],
-     [
-      349.3,
-      209.6,
-      134.1,
-      102.7
-     ]
-    ],
-    "accept": [
-     [
-      1
-     ],
-     [
-      2
-     ],
-     [
-      0
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "premium",
-   "release": "2026-11-16"
-  },
-  {
    "number": 17,
-   "chapter": 3,
-   "chapterTitle": "El bosque de algas gigantes",
-   "title": "Bancos de peces plateados",
-   "level": "intermedio",
-   "instruction": "Toca un grupo y después su número.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      0.0,
-      3.2,
-      249.9,
-      56.1
-     ],
-     [
-      0.0,
-      65.6,
-      249.9,
-      56.1
-     ],
-     [
-      0.0,
-      128.0,
-      249.9,
-      56.1
-     ],
-     [
-      0.0,
-      190.4,
-      249.9,
-      56.1
-     ],
-     [
-      0.0,
-      252.8,
-      249.9,
-      56.1
-     ]
-    ],
-    "shadows": [
-     [
-      365.7,
-      10.8,
-      40.6,
-      40.6
-     ],
-     [
-      365.7,
-      73.2,
-      40.6,
-      40.6
-     ],
-     [
-      365.7,
-      135.6,
-      40.6,
-      40.6
-     ],
-     [
-      365.7,
-      198.1,
-      40.6,
-      40.6
-     ],
-     [
-      365.7,
-      260.5,
-      40.6,
-      40.6
-     ]
-    ],
-    "accept": [
-     [
-      1
-     ],
-     [
-      4
-     ],
-     [
-      3
-     ],
-     [
-      0
-     ],
-     [
-      2
-     ]
-    ]
-   },
-   "fabrica": "cantidades",
-   "access": "premium",
-   "release": "2026-11-16"
-  },
-  {
-   "number": 18,
-   "chapter": 3,
-   "chapterTitle": "El bosque de algas gigantes",
+   "bookNumber": 18,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "Las algas que bailan",
    "level": "intermedio",
    "instruction": "La foca juega entre las algas: repasa sus tres paseos.",
@@ -1238,12 +1258,13 @@
    "game": {},
    "fabrica": "trazo",
    "access": "premium",
-   "release": "2026-11-23"
+   "release": "2026-11-16"
   },
   {
-   "number": 19,
-   "chapter": 3,
-   "chapterTitle": "El bosque de algas gigantes",
+   "number": 18,
+   "bookNumber": 19,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "Escondidos entre las algas",
    "level": "intermedio",
    "instruction": "Una foca, un pulpo y un erizo se esconden entre las algas. Busca a los tres.",
@@ -1374,9 +1395,821 @@
    "release": "2026-11-23"
   },
   {
+   "number": 19,
+   "bookNumber": 26,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Los pasajeros escondidos",
+   "level": "intermedio",
+   "instruction": "Alrededor del velero viajan un delfín, un pez volador y una gaviota. Búscalos.",
+   "type": "find",
+   "game": {
+    "items": [
+     {
+      "rect": [
+       88.6,
+       36.1,
+       57.2,
+       57.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       233.4,
+       2.3,
+       61.1,
+       61.1
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       304.4,
+       36.7,
+       67.6,
+       67.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       408.1,
+       35.4,
+       67.8,
+       67.8
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       156.4,
+       67.1,
+       64.7,
+       64.7
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       245.4,
+       113.8,
+       57.2,
+       57.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       332.8,
+       119.0,
+       60.4,
+       60.4
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       101.6,
+       148.3,
+       66.2,
+       66.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       420.0,
+       128.9,
+       68.7,
+       68.7
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       179.6,
+       206.8,
+       63.5,
+       63.5
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       288.4,
+       205.9,
+       66.5,
+       66.5
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       386.0,
+       214.7,
+       56.6,
+       56.6
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       97.1,
+       246.3,
+       57.7,
+       57.7
+      ],
+      "target": false
+     }
+    ]
+   },
+   "fabrica": "busca",
+   "access": "premium",
+   "release": "2026-11-23"
+  },
+  {
    "number": 20,
-   "chapter": 3,
-   "chapterTitle": "El bosque de algas gigantes",
+   "bookNumber": 35,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Pingüinos grandes y pequeños",
+   "level": "intermedio",
+   "instruction": "Toca los dibujos del más pequeño al más grande.",
+   "type": "order",
+   "game": {
+    "items": [
+     [
+      19.8,
+      120.5,
+      85.2,
+      98.0
+     ],
+     [
+      154.6,
+      143.1,
+      65.3,
+      75.5
+     ],
+     [
+      286.8,
+      160.7,
+      50.2,
+      57.9
+     ],
+     [
+      382.4,
+      92.8,
+      109.1,
+      125.7
+     ]
+    ],
+    "order": [
+     2,
+     1,
+     0,
+     3
+    ]
+   },
+   "fabrica": "tamanos",
+   "access": "premium",
+   "release": "2026-11-23"
+  },
+  {
+   "number": 21,
+   "bookNumber": 31,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "La ballena del cuaderno",
+   "level": "intermedio",
+   "instruction": "Colorea el dibujo como el modelo.",
+   "type": "draw",
+   "game": {},
+   "fabrica": "colorea_modelo",
+   "access": "premium",
+   "release": "2026-11-23"
+  },
+  {
+   "number": 22,
+   "bookNumber": 28,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Delfines y peces voladores",
+   "level": "intermedio",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 2,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 3,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium",
+   "release": "2026-11-23"
+  },
+  {
+   "number": 23,
+   "bookNumber": 36,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Pingüinos y focas",
+   "level": "intermedio",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 2,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 3,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 24,
+   "bookNumber": 17,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Bancos de peces plateados",
+   "level": "intermedio",
+   "instruction": "Toca un grupo y después su número.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      0.0,
+      3.2,
+      249.9,
+      56.1
+     ],
+     [
+      0.0,
+      65.6,
+      249.9,
+      56.1
+     ],
+     [
+      0.0,
+      128.0,
+      249.9,
+      56.1
+     ],
+     [
+      0.0,
+      190.4,
+      249.9,
+      56.1
+     ],
+     [
+      0.0,
+      252.8,
+      249.9,
+      56.1
+     ]
+    ],
+    "shadows": [
+     [
+      365.7,
+      10.8,
+      40.6,
+      40.6
+     ],
+     [
+      365.7,
+      73.2,
+      40.6,
+      40.6
+     ],
+     [
+      365.7,
+      135.6,
+      40.6,
+      40.6
+     ],
+     [
+      365.7,
+      198.1,
+      40.6,
+      40.6
+     ],
+     [
+      365.7,
+      260.5,
+      40.6,
+      40.6
+     ]
+    ],
+    "accept": [
+     [
+      1
+     ],
+     [
+      4
+     ],
+     [
+      3
+     ],
+     [
+      0
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "fabrica": "cantidades",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 25,
+   "bookNumber": 22,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Gemelas sobre la arena",
+   "level": "intermedio",
+   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      6.8,
+      3.2,
+      86.3,
+      96.2
+     ],
+     [
+      106.6,
+      12.4,
+      86.3,
+      77.7
+     ],
+     [
+      206.4,
+      11.9,
+      86.3,
+      78.9
+     ],
+     [
+      306.2,
+      5.2,
+      86.3,
+      92.4
+     ],
+     [
+      406.0,
+      30.4,
+      86.3,
+      41.9
+     ]
+    ],
+    "shadows": [
+     [
+      6.8,
+      221.5,
+      86.3,
+      78.9
+     ],
+     [
+      106.6,
+      240.0,
+      86.3,
+      41.9
+     ],
+     [
+      206.4,
+      212.7,
+      86.3,
+      96.2
+     ],
+     [
+      306.2,
+      221.9,
+      86.3,
+      77.7
+     ],
+     [
+      406.0,
+      214.7,
+      86.3,
+      92.4
+     ]
+    ],
+    "accept": [
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      0
+     ],
+     [
+      4
+     ],
+     [
+      1
+     ]
+    ]
+   },
+   "fabrica": "parejas",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 26,
+   "bookNumber": 27,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Las aletas misteriosas",
+   "level": "intermedio",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      9.0,
+      9.2,
+      106.8,
+      84.3
+     ],
+     [
+      135.2,
+      0.0,
+      103.9,
+      102.7
+     ],
+     [
+      261.8,
+      0.0,
+      100.5,
+      102.7
+     ],
+     [
+      383.5,
+      16.7,
+      106.8,
+      69.4
+     ]
+    ],
+    "shadows": [
+     [
+      10.4,
+      209.6,
+      103.9,
+      102.7
+     ],
+     [
+      137.0,
+      209.6,
+      100.5,
+      102.7
+     ],
+     [
+      258.7,
+      226.2,
+      106.8,
+      69.4
+     ],
+     [
+      383.5,
+      218.8,
+      106.8,
+      84.3
+     ]
+    ],
+    "accept": [
+     [
+      3
+     ],
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 27,
+   "bookNumber": 33,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Las sombras del hielo",
+   "level": "intermedio",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      17.8,
+      0.0,
+      89.0,
+      102.7
+     ],
+     [
+      133.8,
+      11.7,
+      106.8,
+      79.3
+     ],
+     [
+      267.5,
+      0.0,
+      89.0,
+      102.7
+     ],
+     [
+      383.5,
+      9.2,
+      106.8,
+      84.3
+     ]
+    ],
+    "shadows": [
+     [
+      9.0,
+      218.8,
+      106.8,
+      84.3
+     ],
+     [
+      142.6,
+      209.6,
+      89.0,
+      102.7
+     ],
+     [
+      267.5,
+      209.6,
+      89.0,
+      102.7
+     ],
+     [
+      383.5,
+      221.3,
+      106.8,
+      79.3
+     ]
+    ],
+    "accept": [
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      1
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-11-30"
+  },
+  {
+   "number": 28,
+   "bookNumber": 29,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Las boyas siguen un ritmo",
+   "level": "intermedio",
+   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
+   "type": "choice",
+   "game": {
+    "options": [
+     [
+      52.3,
+      191.5,
+      96.9,
+      92.8
+     ],
+     [
+      201.4,
+      174.0,
+      96.9,
+      128.2
+     ],
+     [
+      350.6,
+      181.2,
+      96.9,
+      113.6
+     ]
+    ],
+    "correct": 0
+   },
+   "fabrica": "serie",
+   "access": "premium",
+   "release": "2026-12-07"
+  },
+  {
+   "number": 29,
+   "bookNumber": 24,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "¿Quién se esconde en los puntos?",
+   "level": "intermedio",
+   "instruction": "Une los puntos del 1 al 18 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      208.9,
+      21.4
+     ],
+     [
+      279.4,
+      45.4
+     ],
+     [
+      310.9,
+      110.8
+     ],
+     [
+      314.2,
+      175.8
+     ],
+     [
+      325.1,
+      202.8
+     ],
+     [
+      334.6,
+      133.3
+     ],
+     [
+      348.4,
+      76.4
+     ],
+     [
+      403.3,
+      111.3
+     ],
+     [
+      361.6,
+      166.0
+     ],
+     [
+      358.3,
+      231.9
+     ],
+     [
+      367.7,
+      298.6
+     ],
+     [
+      314.7,
+      333.3
+     ],
+     [
+      239.9,
+      322.0
+     ],
+     [
+      159.8,
+      317.3
+     ],
+     [
+      125.9,
+      258.9
+     ],
+     [
+      110.0,
+      185.7
+     ],
+     [
+      112.7,
+      121.5
+     ],
+     [
+      145.7,
+      57.8
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
+   "access": "premium",
+   "release": "2026-12-07"
+  },
+  {
+   "number": 30,
+   "bookNumber": 32,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "¿Quién se esconde en los puntos?",
+   "level": "intermedio",
+   "instruction": "Une los puntos del 1 al 16 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      390.3,
+      54.1
+     ],
+     [
+      399.5,
+      129.1
+     ],
+     [
+      386.7,
+      210.2
+     ],
+     [
+      365.9,
+      289.6
+     ],
+     [
+      327.5,
+      297.3
+     ],
+     [
+      284.2,
+      292.2
+     ],
+     [
+      253.3,
+      278.3
+     ],
+     [
+      216.8,
+      261.4
+     ],
+     [
+      182.5,
+      272.4
+     ],
+     [
+      153.2,
+      285.7
+     ],
+     [
+      123.2,
+      286.7
+     ],
+     [
+      103.1,
+      263.9
+     ],
+     [
+      125.5,
+      206.4
+     ],
+     [
+      154.2,
+      134.7
+     ],
+     [
+      220.9,
+      85.1
+     ],
+     [
+      304.7,
+      61.7
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
+   "access": "premium",
+   "release": "2026-12-07"
+  },
+  {
+   "number": 31,
+   "bookNumber": 20,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "El rincón de los erizos",
    "level": "intermedio",
    "instruction": "En el rincón de la derecha han cambiado 4 cosas. Encuéntralas.",
@@ -1457,15 +2290,154 @@
    },
    "fabrica": "diferencias",
    "access": "premium",
-   "release": "2026-11-23"
+   "release": "2026-12-07"
   },
   {
-   "number": 21,
-   "chapter": 3,
-   "chapterTitle": "El bosque de algas gigantes",
+   "number": 32,
+   "bookNumber": 23,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "Erizos y estrellas en fila",
+   "level": "intermedio",
+   "instruction": "Toca cada hueco y elige el dibujo que sigue el ritmo.",
+   "type": "pattern",
+   "game": {
+    "rows": [
+     {
+      "options": [
+       "op-0-0.png",
+       "op-0-1.png"
+      ],
+      "blanks": [
+       {
+        "rect": [
+         146.9,
+         6.8,
+         63.3,
+         142.6
+        ],
+        "answer": "op-0-0.png"
+       },
+       {
+        "rect": [
+         361.2,
+         6.8,
+         63.3,
+         142.6
+        ],
+        "answer": "op-0-1.png"
+       }
+      ]
+     },
+     {
+      "options": [
+       "op-1-0.png",
+       "op-1-1.png"
+      ],
+      "blanks": [
+       {
+        "rect": [
+         75.5,
+         162.9,
+         63.3,
+         142.6
+        ],
+        "answer": "op-1-0.png"
+       },
+       {
+        "rect": [
+         361.2,
+         162.9,
+         63.3,
+         142.6
+        ],
+        "answer": "op-1-1.png"
+       }
+      ]
+     }
+    ]
+   },
+   "fabrica": "serie_huecos",
+   "access": "premium",
+   "release": "2026-12-07"
+  },
+  {
+   "number": 33,
+   "bookNumber": 11,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
+   "title": "El pasillo del caballito",
+   "level": "intermedio",
+   "instruction": "Empieza en Ágata y sigue las flechas con el dedo, casilla a casilla.",
+   "type": "maze",
+   "game": {
+    "cols": 6,
+    "rows": 4,
+    "rect": [
+     27.5,
+     58.6,
+     444.8,
+     296.5
+    ],
+    "adj": {
+     "0": [],
+     "1": [],
+     "2": [],
+     "3": [],
+     "4": [],
+     "5": [],
+     "6": [],
+     "7": [],
+     "8": [
+      14
+     ],
+     "9": [],
+     "10": [],
+     "11": [],
+     "12": [],
+     "13": [
+      14,
+      19
+     ],
+     "14": [
+      8,
+      13
+     ],
+     "15": [],
+     "16": [],
+     "17": [],
+     "18": [],
+     "19": [
+      13,
+      20
+     ],
+     "20": [
+      19
+     ],
+     "21": [],
+     "22": [],
+     "23": []
+    },
+    "path": [
+     20,
+     19,
+     13,
+     14,
+     8
+    ]
+   },
+   "fabrica": "flechas",
+   "access": "premium",
+   "release": "2026-12-14"
+  },
+  {
+   "number": 34,
+   "bookNumber": 21,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "El laberinto del bosque gigante",
    "level": "intermedio",
-   "instruction": "La brújula perdida está al otro lado del bosque de algas. Llega hasta ella desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 10,
@@ -1762,271 +2734,23 @@
      39,
      49,
      59
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
    "access": "premium",
-   "release": "2026-11-23"
+   "release": "2026-12-14"
   },
   {
-   "number": 22,
-   "chapter": 3,
-   "chapterTitle": "El bosque de algas gigantes",
-   "title": "Gemelas sobre la arena",
-   "level": "intermedio",
-   "instruction": "Toca un dibujo de arriba y después su igual de abajo.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      6.8,
-      3.2,
-      86.3,
-      96.2
-     ],
-     [
-      106.6,
-      12.4,
-      86.3,
-      77.7
-     ],
-     [
-      206.4,
-      11.9,
-      86.3,
-      78.9
-     ],
-     [
-      306.2,
-      5.2,
-      86.3,
-      92.4
-     ],
-     [
-      406.0,
-      30.4,
-      86.3,
-      41.9
-     ]
-    ],
-    "shadows": [
-     [
-      6.8,
-      221.5,
-      86.3,
-      78.9
-     ],
-     [
-      106.6,
-      240.0,
-      86.3,
-      41.9
-     ],
-     [
-      206.4,
-      212.7,
-      86.3,
-      96.2
-     ],
-     [
-      306.2,
-      221.9,
-      86.3,
-      77.7
-     ],
-     [
-      406.0,
-      214.7,
-      86.3,
-      92.4
-     ]
-    ],
-    "accept": [
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      0
-     ],
-     [
-      4
-     ],
-     [
-      1
-     ]
-    ]
-   },
-   "fabrica": "parejas",
-   "access": "premium",
-   "release": "2026-11-23"
-  },
-  {
-   "number": 23,
-   "chapter": 3,
-   "chapterTitle": "El bosque de algas gigantes",
-   "title": "Erizos y estrellas en fila",
-   "level": "intermedio",
-   "instruction": "Toca cada hueco y elige el dibujo que sigue el ritmo.",
-   "type": "pattern",
-   "game": {
-    "rows": [
-     {
-      "options": [
-       "op-0-0.png",
-       "op-0-1.png"
-      ],
-      "blanks": [
-       {
-        "rect": [
-         146.9,
-         6.8,
-         63.3,
-         142.6
-        ],
-        "answer": "op-0-0.png"
-       },
-       {
-        "rect": [
-         361.2,
-         6.8,
-         63.3,
-         142.6
-        ],
-        "answer": "op-0-1.png"
-       }
-      ]
-     },
-     {
-      "options": [
-       "op-1-0.png",
-       "op-1-1.png"
-      ],
-      "blanks": [
-       {
-        "rect": [
-         75.5,
-         162.9,
-         63.3,
-         142.6
-        ],
-        "answer": "op-1-0.png"
-       },
-       {
-        "rect": [
-         361.2,
-         162.9,
-         63.3,
-         142.6
-        ],
-        "answer": "op-1-1.png"
-       }
-      ]
-     }
-    ]
-   },
-   "fabrica": "serie_huecos",
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 24,
-   "chapter": 3,
-   "chapterTitle": "El bosque de algas gigantes",
-   "title": "¿Quién se esconde en los puntos?",
-   "level": "intermedio",
-   "instruction": "Une los puntos del 1 al 18 con el dedo, empezando en el círculo verde.",
-   "type": "dots",
-   "game": {
-    "points": [
-     [
-      208.9,
-      21.4
-     ],
-     [
-      279.4,
-      45.4
-     ],
-     [
-      310.9,
-      110.8
-     ],
-     [
-      314.2,
-      175.8
-     ],
-     [
-      325.1,
-      202.8
-     ],
-     [
-      334.6,
-      133.3
-     ],
-     [
-      348.4,
-      76.4
-     ],
-     [
-      403.3,
-      111.3
-     ],
-     [
-      361.6,
-      166.0
-     ],
-     [
-      358.3,
-      231.9
-     ],
-     [
-      367.7,
-      298.6
-     ],
-     [
-      314.7,
-      333.3
-     ],
-     [
-      239.9,
-      322.0
-     ],
-     [
-      159.8,
-      317.3
-     ],
-     [
-      125.9,
-      258.9
-     ],
-     [
-      110.0,
-      185.7
-     ],
-     [
-      112.7,
-      121.5
-     ],
-     [
-      145.7,
-      57.8
-     ]
-    ]
-   },
-   "fabrica": "puntos (solo en la app; sustituye a recortables)",
-   "appOnly": true,
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 25,
-   "chapter": 4,
-   "chapterTitle": "La gran travesía",
+   "number": 35,
+   "bookNumber": 25,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "El viaje hacia la isla",
    "level": "intermedio",
-   "instruction": "Navega entre boyas y rocas hasta la isla de la palmera. Sal de la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 10,
@@ -2313,618 +3037,23 @@
      48,
      49,
      59
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 26,
-   "chapter": 4,
-   "chapterTitle": "La gran travesía",
-   "title": "Los pasajeros escondidos",
-   "level": "intermedio",
-   "instruction": "Alrededor del velero viajan un delfín, un pez volador y una gaviota. Búscalos.",
-   "type": "find",
-   "game": {
-    "items": [
-     {
-      "rect": [
-       88.6,
-       36.1,
-       57.2,
-       57.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       233.4,
-       2.3,
-       61.1,
-       61.1
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       304.4,
-       36.7,
-       67.6,
-       67.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       408.1,
-       35.4,
-       67.8,
-       67.8
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       156.4,
-       67.1,
-       64.7,
-       64.7
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       245.4,
-       113.8,
-       57.2,
-       57.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       332.8,
-       119.0,
-       60.4,
-       60.4
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       101.6,
-       148.3,
-       66.2,
-       66.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       420.0,
-       128.9,
-       68.7,
-       68.7
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       179.6,
-       206.8,
-       63.5,
-       63.5
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       288.4,
-       205.9,
-       66.5,
-       66.5
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       386.0,
-       214.7,
-       56.6,
-       56.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       97.1,
-       246.3,
-       57.7,
-       57.7
-      ],
-      "target": false
-     }
-    ]
-   },
-   "fabrica": "busca",
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 27,
-   "chapter": 4,
-   "chapterTitle": "La gran travesía",
-   "title": "Las aletas misteriosas",
-   "level": "intermedio",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      9.0,
-      9.2,
-      106.8,
-      84.3
-     ],
-     [
-      135.2,
-      0.0,
-      103.9,
-      102.7
-     ],
-     [
-      261.8,
-      0.0,
-      100.5,
-      102.7
-     ],
-     [
-      383.5,
-      16.7,
-      106.8,
-      69.4
-     ]
-    ],
-    "shadows": [
-     [
-      10.4,
-      209.6,
-      103.9,
-      102.7
-     ],
-     [
-      137.0,
-      209.6,
-      100.5,
-      102.7
-     ],
-     [
-      258.7,
-      226.2,
-      106.8,
-      69.4
-     ],
-     [
-      383.5,
-      218.8,
-      106.8,
-      84.3
-     ]
-    ],
-    "accept": [
-     [
-      3
-     ],
-     [
-      0
-     ],
-     [
-      1
-     ],
-     [
-      2
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "premium",
-   "release": "2026-11-30"
-  },
-  {
-   "number": 28,
-   "chapter": 4,
-   "chapterTitle": "La gran travesía",
-   "title": "Delfines y peces voladores",
-   "level": "intermedio",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 2,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 3,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 29,
-   "chapter": 4,
-   "chapterTitle": "La gran travesía",
-   "title": "Las boyas siguen un ritmo",
-   "level": "intermedio",
-   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
-   "type": "choice",
-   "game": {
-    "options": [
-     [
-      52.3,
-      191.5,
-      96.9,
-      92.8
-     ],
-     [
-      201.4,
-      174.0,
-      96.9,
-      128.2
-     ],
-     [
-      350.6,
-      181.2,
-      96.9,
-      113.6
-     ]
-    ],
-    "correct": 0
-   },
-   "fabrica": "serie",
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 30,
-   "chapter": 4,
-   "chapterTitle": "La gran travesía",
-   "title": "¿Qué no es igual?",
-   "level": "intermedio",
-   "instruction": "En cada fila hay un dibujo diferente. Tócalo.",
-   "type": "find",
-   "game": {
-    "items": [
-     {
-      "rect": [
-       9.0,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       108.8,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       208.7,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       308.5,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       408.3,
-       6.8,
-       81.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       9.0,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       108.8,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       208.7,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       308.5,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       408.3,
-       110.9,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       9.0,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       108.8,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       208.7,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       308.5,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       408.3,
-       215.0,
-       81.8,
-       90.6
-      ],
-      "target": false
-     }
-    ]
-   },
-   "fabrica": "intruso",
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 31,
-   "chapter": 4,
-   "chapterTitle": "La gran travesía",
-   "title": "La ballena del cuaderno",
-   "level": "intermedio",
-   "instruction": "Colorea el dibujo como el modelo.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "colorea_modelo",
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 32,
-   "chapter": 4,
-   "chapterTitle": "La gran travesía",
-   "title": "¿Quién se esconde en los puntos?",
-   "level": "intermedio",
-   "instruction": "Une los puntos del 1 al 16 con el dedo, empezando en el círculo verde.",
-   "type": "dots",
-   "game": {
-    "points": [
-     [
-      390.3,
-      54.1
-     ],
-     [
-      399.5,
-      129.1
-     ],
-     [
-      386.7,
-      210.2
-     ],
-     [
-      365.9,
-      289.6
-     ],
-     [
-      327.5,
-      297.3
-     ],
-     [
-      284.2,
-      292.2
-     ],
-     [
-      253.3,
-      278.3
-     ],
-     [
-      216.8,
-      261.4
-     ],
-     [
-      182.5,
-      272.4
-     ],
-     [
-      153.2,
-      285.7
-     ],
-     [
-      123.2,
-      286.7
-     ],
-     [
-      103.1,
-      263.9
-     ],
-     [
-      125.5,
-      206.4
-     ],
-     [
-      154.2,
-      134.7
-     ],
-     [
-      220.9,
-      85.1
-     ],
-     [
-      304.7,
-      61.7
-     ]
-    ]
-   },
-   "fabrica": "puntos (solo en la app; sustituye a recortables)",
-   "appOnly": true,
-   "access": "premium",
-   "release": "2026-12-07"
-  },
-  {
-   "number": 33,
-   "chapter": 5,
-   "chapterTitle": "Los mares helados",
-   "title": "Las sombras del hielo",
-   "level": "intermedio",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      17.8,
-      0.0,
-      89.0,
-      102.7
-     ],
-     [
-      133.8,
-      11.7,
-      106.8,
-      79.3
-     ],
-     [
-      267.5,
-      0.0,
-      89.0,
-      102.7
-     ],
-     [
-      383.5,
-      9.2,
-      106.8,
-      84.3
-     ]
-    ],
-    "shadows": [
-     [
-      9.0,
-      218.8,
-      106.8,
-      84.3
-     ],
-     [
-      142.6,
-      209.6,
-      89.0,
-      102.7
-     ],
-     [
-      267.5,
-      209.6,
-      89.0,
-      102.7
-     ],
-     [
-      383.5,
-      221.3,
-      106.8,
-      79.3
-     ]
-    ],
-    "accept": [
-     [
-      2
-     ],
-     [
-      3
-     ],
-     [
-      1
-     ],
-     [
-      0
-     ]
-    ]
-   },
-   "fabrica": "sombras",
    "access": "premium",
    "release": "2026-12-14"
   },
   {
-   "number": 34,
-   "chapter": 5,
-   "chapterTitle": "Los mares helados",
+   "number": 36,
+   "bookNumber": 34,
+   "chapter": 2,
+   "chapterTitle": "Pequeños exploradores",
    "title": "El camino entre témpanos",
    "level": "intermedio",
-   "instruction": "Salta de témpano en témpano hasta el osezno, desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 10,
@@ -3223,188 +3352,20 @@
      39,
      49,
      59
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
    "access": "premium",
    "release": "2026-12-14"
   },
   {
-   "number": 35,
-   "chapter": 5,
-   "chapterTitle": "Los mares helados",
-   "title": "Pingüinos grandes y pequeños",
-   "level": "intermedio",
-   "instruction": "Toca los dibujos del más pequeño al más grande.",
-   "type": "order",
-   "game": {
-    "items": [
-     [
-      19.8,
-      120.5,
-      85.2,
-      98.0
-     ],
-     [
-      154.6,
-      143.1,
-      65.3,
-      75.5
-     ],
-     [
-      286.8,
-      160.7,
-      50.2,
-      57.9
-     ],
-     [
-      382.4,
-      92.8,
-      109.1,
-      125.7
-     ]
-    ],
-    "order": [
-     2,
-     1,
-     0,
-     3
-    ]
-   },
-   "fabrica": "tamanos",
-   "access": "premium",
-   "release": "2026-12-14"
-  },
-  {
-   "number": 36,
-   "chapter": 5,
-   "chapterTitle": "Los mares helados",
-   "title": "Pingüinos y focas",
-   "level": "intermedio",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 2,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 3,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium",
-   "release": "2026-12-14"
-  },
-  {
    "number": 37,
-   "chapter": 5,
-   "chapterTitle": "Los mares helados",
-   "title": "El paisaje que cambió",
-   "level": "avanzado",
-   "instruction": "El paisaje helado de la derecha tiene 5 cambios; alguno está girado. Búscalos.",
-   "type": "differences",
-   "game": {
-    "pictures": [
-     [
-      0.0,
-      2.3,
-      240.9,
-      307.8
-     ],
-     [
-      258.9,
-      2.3,
-      240.9,
-      307.8
-     ]
-    ],
-    "changes": [
-     [
-      [
-       162.5,
-       235.2,
-       60.2,
-       60.2
-      ],
-      [
-       421.4,
-       235.2,
-       60.2,
-       60.2
-      ]
-     ],
-     [
-      [
-       153.2,
-       73.2,
-       67.8,
-       67.8
-      ],
-      [
-       412.1,
-       73.2,
-       67.8,
-       67.8
-      ]
-     ],
-     [
-      [
-       140.2,
-       158.4,
-       61.7,
-       61.7
-      ],
-      [
-       399.1,
-       158.4,
-       61.7,
-       61.7
-      ]
-     ],
-     [
-      [
-       30.2,
-       238.8,
-       63.8,
-       63.8
-      ],
-      [
-       289.1,
-       238.8,
-       63.8,
-       63.8
-      ]
-     ],
-     [
-      [
-       6.8,
-       12.8,
-       61.3,
-       61.3
-      ],
-      [
-       265.7,
-       12.8,
-       61.3,
-       61.3
-      ]
-     ]
-    ]
-   },
-   "fabrica": "diferencias",
-   "access": "premium",
-   "release": "2026-12-14"
-  },
-  {
-   "number": 38,
-   "chapter": 5,
-   "chapterTitle": "Los mares helados",
+   "bookNumber": 38,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
    "title": "Asoman entre los témpanos",
    "level": "avanzado",
    "instruction": "En cada fila hay un dibujo diferente. Tócalo.",
@@ -3550,15 +3511,788 @@
    },
    "fabrica": "intruso",
    "access": "premium",
+   "release": "2026-12-14"
+  },
+  {
+   "number": 38,
+   "bookNumber": 47,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "Criaturas en la oscuridad",
+   "level": "avanzado",
+   "instruction": "Con la linterna, Ágata ve dos criaturas de cada clase. Encuéntralas todas.",
+   "type": "find",
+   "game": {
+    "items": [
+     {
+      "rect": [
+       148.9,
+       14.4,
+       54.5,
+       54.5
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       292.0,
+       19.8,
+       53.2,
+       53.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       429.5,
+       31.8,
+       57.9,
+       57.9
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       221.7,
+       45.7,
+       58.8,
+       58.8
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       352.4,
+       53.9,
+       57.7,
+       57.7
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       95.8,
+       106.8,
+       59.9,
+       59.9
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       425.9,
+       111.5,
+       55.2,
+       55.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       175.3,
+       130.0,
+       53.6,
+       53.6
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       237.3,
+       123.0,
+       64.0,
+       64.0
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       316.8,
+       145.3,
+       61.1,
+       61.1
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       434.7,
+       174.2,
+       55.2,
+       55.2
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       101.8,
+       204.8,
+       64.7,
+       64.7
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       173.3,
+       203.5,
+       54.1,
+       54.1
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       251.9,
+       222.2,
+       59.0,
+       59.0
+      ],
+      "target": true
+     },
+     {
+      "rect": [
+       332.6,
+       246.3,
+       56.8,
+       56.8
+      ],
+      "target": false
+     },
+     {
+      "rect": [
+       443.9,
+       248.3,
+       53.6,
+       53.6
+      ],
+      "target": false
+     }
+    ]
+   },
+   "fabrica": "busca",
+   "access": "premium",
    "release": "2026-12-21"
   },
   {
    "number": 39,
-   "chapter": 5,
-   "chapterTitle": "Los mares helados",
+   "bookNumber": 43,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "Perlas y dólares de arena",
+   "level": "avanzado",
+   "instruction": "Cuenta cada grupo y toca su número.",
+   "type": "count",
+   "game": {
+    "categories": [
+     {
+      "icon": "op-0.png",
+      "answer": 4,
+      "options": []
+     },
+     {
+      "icon": "op-1.png",
+      "answer": 2,
+      "options": []
+     }
+    ]
+   },
+   "fabrica": "cuenta",
+   "access": "premium",
+   "release": "2026-12-21"
+  },
+  {
+   "number": 40,
+   "bookNumber": 46,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "Los guardianes del tesoro",
+   "level": "avanzado",
+   "instruction": "Toca un dibujo y después su sombra.",
+   "type": "shadows",
+   "game": {
+    "drawings": [
+     [
+      6.8,
+      23.2,
+      86.3,
+      56.1
+     ],
+     [
+      106.6,
+      1.4,
+      86.3,
+      99.8
+     ],
+     [
+      206.4,
+      16.2,
+      86.3,
+      70.3
+     ],
+     [
+      306.2,
+      14.0,
+      86.3,
+      74.6
+     ],
+     [
+      406.0,
+      0.7,
+      86.3,
+      101.2
+     ]
+    ],
+    "shadows": [
+     [
+      6.8,
+      210.9,
+      86.3,
+      99.8
+     ],
+     [
+      106.6,
+      232.8,
+      86.3,
+      56.1
+     ],
+     [
+      206.4,
+      223.5,
+      86.3,
+      74.6
+     ],
+     [
+      306.2,
+      210.2,
+      86.3,
+      101.2
+     ],
+     [
+      406.0,
+      225.8,
+      86.3,
+      70.3
+     ]
+    ],
+    "accept": [
+     [
+      1
+     ],
+     [
+      0
+     ],
+     [
+      4
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]
+   },
+   "fabrica": "sombras",
+   "access": "premium",
+   "release": "2026-12-21"
+  },
+  {
+   "number": 41,
+   "bookNumber": 41,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "El código luminoso",
+   "level": "avanzado",
+   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
+   "type": "choice",
+   "game": {
+    "options": [
+     [
+      52.3,
+      196.3,
+      96.9,
+      83.6
+     ],
+     [
+      201.4,
+      205.5,
+      96.9,
+      65.1
+     ],
+     [
+      350.6,
+      176.2,
+      96.9,
+      123.7
+     ]
+    ],
+    "correct": 1
+   },
+   "fabrica": "serie",
+   "access": "premium",
+   "release": "2026-12-21"
+  },
+  {
+   "number": 42,
+   "bookNumber": 40,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "¿Quién se esconde en los puntos?",
+   "level": "avanzado",
+   "instruction": "Une los puntos del 1 al 22 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      242.2,
+      88.8
+     ],
+     [
+      287.5,
+      102.8
+     ],
+     [
+      334.0,
+      110.4
+     ],
+     [
+      379.4,
+      124.1
+     ],
+     [
+      402.2,
+      157.2
+     ],
+     [
+      378.0,
+      195.9
+     ],
+     [
+      341.4,
+      227.4
+     ],
+     [
+      338.0,
+      266.8
+     ],
+     [
+      299.5,
+      242.7
+     ],
+     [
+      250.8,
+      250.7
+     ],
+     [
+      207.0,
+      266.1
+     ],
+     [
+      210.2,
+      236.2
+     ],
+     [
+      177.6,
+      224.6
+     ],
+     [
+      146.3,
+      228.6
+     ],
+     [
+      107.7,
+      247.5
+     ],
+     [
+      123.6,
+      204.1
+     ],
+     [
+      107.7,
+      163.6
+     ],
+     [
+      112.2,
+      138.8
+     ],
+     [
+      148.0,
+      167.6
+     ],
+     [
+      182.7,
+      184.4
+     ],
+     [
+      213.7,
+      165.8
+     ],
+     [
+      237.7,
+      125.9
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
+   "access": "premium",
+   "release": "2026-12-21"
+  },
+  {
+   "number": 43,
+   "bookNumber": 48,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "¿Quién se esconde en los puntos?",
+   "level": "avanzado",
+   "instruction": "Une los puntos del 1 al 28 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      201.4,
+      21.4
+     ],
+     [
+      260.5,
+      66.1
+     ],
+     [
+      304.7,
+      41.5
+     ],
+     [
+      342.5,
+      56.1
+     ],
+     [
+      309.6,
+      81.2
+     ],
+     [
+      356.0,
+      100.3
+     ],
+     [
+      375.4,
+      160.8
+     ],
+     [
+      330.0,
+      130.2
+     ],
+     [
+      334.1,
+      165.9
+     ],
+     [
+      317.7,
+      220.1
+     ],
+     [
+      296.8,
+      174.7
+     ],
+     [
+      268.8,
+      148.1
+     ],
+     [
+      233.8,
+      229.4
+     ],
+     [
+      256.4,
+      285.5
+     ],
+     [
+      270.1,
+      316.1
+     ],
+     [
+      234.5,
+      334.7
+     ],
+     [
+      159.6,
+      327.2
+     ],
+     [
+      179.1,
+      307.5
+     ],
+     [
+      196.0,
+      258.8
+     ],
+     [
+      226.7,
+      164.6
+     ],
+     [
+      201.6,
+      167.3
+     ],
+     [
+      164.9,
+      184.8
+     ],
+     [
+      148.3,
+      163.1
+     ],
+     [
+      167.2,
+      121.1
+     ],
+     [
+      132.3,
+      121.5
+     ],
+     [
+      146.2,
+      83.2
+     ],
+     [
+      225.8,
+      81.1
+     ],
+     [
+      192.6,
+      47.6
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
+   "access": "premium",
+   "release": "2026-12-28"
+  },
+  {
+   "number": 44,
+   "bookNumber": 37,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "El paisaje que cambió",
+   "level": "avanzado",
+   "instruction": "El paisaje helado de la derecha tiene 5 cambios; alguno está girado. Búscalos.",
+   "type": "differences",
+   "game": {
+    "pictures": [
+     [
+      0.0,
+      2.3,
+      240.9,
+      307.8
+     ],
+     [
+      258.9,
+      2.3,
+      240.9,
+      307.8
+     ]
+    ],
+    "changes": [
+     [
+      [
+       162.5,
+       235.2,
+       60.2,
+       60.2
+      ],
+      [
+       421.4,
+       235.2,
+       60.2,
+       60.2
+      ]
+     ],
+     [
+      [
+       153.2,
+       73.2,
+       67.8,
+       67.8
+      ],
+      [
+       412.1,
+       73.2,
+       67.8,
+       67.8
+      ]
+     ],
+     [
+      [
+       140.2,
+       158.4,
+       61.7,
+       61.7
+      ],
+      [
+       399.1,
+       158.4,
+       61.7,
+       61.7
+      ]
+     ],
+     [
+      [
+       30.2,
+       238.8,
+       63.8,
+       63.8
+      ],
+      [
+       289.1,
+       238.8,
+       63.8,
+       63.8
+      ]
+     ],
+     [
+      [
+       6.8,
+       12.8,
+       61.3,
+       61.3
+      ],
+      [
+       265.7,
+       12.8,
+       61.3,
+       61.3
+      ]
+     ]
+    ]
+   },
+   "fabrica": "diferencias",
+   "access": "premium",
+   "release": "2026-12-28"
+  },
+  {
+   "number": 45,
+   "bookNumber": 42,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "El barco hundido que cambió",
+   "level": "avanzado",
+   "instruction": "Junto al barco hundido algo ha cambiado: busca las 5 diferencias en el dibujo de la derecha.",
+   "type": "differences",
+   "game": {
+    "pictures": [
+     [
+      0.0,
+      2.3,
+      240.9,
+      307.8
+     ],
+     [
+      258.9,
+      2.3,
+      240.9,
+      307.8
+     ]
+    ],
+    "changes": [
+     [
+      [
+       169.0,
+       237.3,
+       61.3,
+       61.3
+      ],
+      [
+       427.9,
+       237.3,
+       61.3,
+       61.3
+      ]
+     ],
+     [
+      [
+       89.7,
+       220.4,
+       69.4,
+       69.4
+      ],
+      [
+       348.6,
+       220.4,
+       69.4,
+       69.4
+      ]
+     ],
+     [
+      [
+       7.4,
+       204.1,
+       62.6,
+       62.6
+      ],
+      [
+       266.3,
+       204.1,
+       62.6,
+       62.6
+      ]
+     ],
+     [
+      [
+       18.7,
+       37.2,
+       69.4,
+       69.4
+      ],
+      [
+       277.6,
+       37.2,
+       69.4,
+       69.4
+      ]
+     ],
+     [
+      [
+       105.9,
+       62.9,
+       68.0,
+       68.0
+      ],
+      [
+       364.8,
+       62.9,
+       68.0,
+       68.0
+      ]
+     ]
+    ]
+   },
+   "fabrica": "diferencias",
+   "access": "premium",
+   "release": "2026-12-28"
+  },
+  {
+   "number": 46,
+   "bookNumber": 44,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
+   "title": "La medusa de luz",
+   "level": "avanzado",
+   "instruction": "Esta medusa brilla igual por los dos lados. Termina la mitad de la derecha.",
+   "type": "draw",
+   "game": {},
+   "fabrica": "simetria",
+   "access": "premium",
+   "release": "2026-12-28"
+  },
+  {
+   "number": 47,
+   "bookNumber": 39,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
    "title": "La ruta secreta bajo el hielo",
    "level": "avanzado",
-   "instruction": "Bajo el hielo hay una ruta secreta hasta el pez plateado. Empieza en la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 12,
@@ -4013,298 +4747,23 @@
      71,
      83,
      95
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
    "access": "premium",
-   "release": "2026-12-21"
-  },
-  {
-   "number": 40,
-   "chapter": 5,
-   "chapterTitle": "Los mares helados",
-   "title": "¿Quién se esconde en los puntos?",
-   "level": "avanzado",
-   "instruction": "Une los puntos del 1 al 22 con el dedo, empezando en el círculo verde.",
-   "type": "dots",
-   "game": {
-    "points": [
-     [
-      242.2,
-      88.8
-     ],
-     [
-      287.5,
-      102.8
-     ],
-     [
-      334.0,
-      110.4
-     ],
-     [
-      379.4,
-      124.1
-     ],
-     [
-      402.2,
-      157.2
-     ],
-     [
-      378.0,
-      195.9
-     ],
-     [
-      341.4,
-      227.4
-     ],
-     [
-      338.0,
-      266.8
-     ],
-     [
-      299.5,
-      242.7
-     ],
-     [
-      250.8,
-      250.7
-     ],
-     [
-      207.0,
-      266.1
-     ],
-     [
-      210.2,
-      236.2
-     ],
-     [
-      177.6,
-      224.6
-     ],
-     [
-      146.3,
-      228.6
-     ],
-     [
-      107.7,
-      247.5
-     ],
-     [
-      123.6,
-      204.1
-     ],
-     [
-      107.7,
-      163.6
-     ],
-     [
-      112.2,
-      138.8
-     ],
-     [
-      148.0,
-      167.6
-     ],
-     [
-      182.7,
-      184.4
-     ],
-     [
-      213.7,
-      165.8
-     ],
-     [
-      237.7,
-      125.9
-     ]
-    ]
-   },
-   "fabrica": "puntos (solo en la app; sustituye a recortables)",
-   "appOnly": true,
-   "access": "premium",
-   "release": "2026-12-21"
-  },
-  {
-   "number": 41,
-   "chapter": 6,
-   "chapterTitle": "El misterio de las profundidades",
-   "title": "El código luminoso",
-   "level": "avanzado",
-   "instruction": "¿Qué toca ahora? Tócalo entre los de abajo.",
-   "type": "choice",
-   "game": {
-    "options": [
-     [
-      52.3,
-      196.3,
-      96.9,
-      83.6
-     ],
-     [
-      201.4,
-      205.5,
-      96.9,
-      65.1
-     ],
-     [
-      350.6,
-      176.2,
-      96.9,
-      123.7
-     ]
-    ],
-    "correct": 1
-   },
-   "fabrica": "serie",
-   "access": "premium",
-   "release": "2026-12-21"
-  },
-  {
-   "number": 42,
-   "chapter": 6,
-   "chapterTitle": "El misterio de las profundidades",
-   "title": "El barco hundido que cambió",
-   "level": "avanzado",
-   "instruction": "Junto al barco hundido algo ha cambiado: busca las 5 diferencias en el dibujo de la derecha.",
-   "type": "differences",
-   "game": {
-    "pictures": [
-     [
-      0.0,
-      2.3,
-      240.9,
-      307.8
-     ],
-     [
-      258.9,
-      2.3,
-      240.9,
-      307.8
-     ]
-    ],
-    "changes": [
-     [
-      [
-       169.0,
-       237.3,
-       61.3,
-       61.3
-      ],
-      [
-       427.9,
-       237.3,
-       61.3,
-       61.3
-      ]
-     ],
-     [
-      [
-       89.7,
-       220.4,
-       69.4,
-       69.4
-      ],
-      [
-       348.6,
-       220.4,
-       69.4,
-       69.4
-      ]
-     ],
-     [
-      [
-       7.4,
-       204.1,
-       62.6,
-       62.6
-      ],
-      [
-       266.3,
-       204.1,
-       62.6,
-       62.6
-      ]
-     ],
-     [
-      [
-       18.7,
-       37.2,
-       69.4,
-       69.4
-      ],
-      [
-       277.6,
-       37.2,
-       69.4,
-       69.4
-      ]
-     ],
-     [
-      [
-       105.9,
-       62.9,
-       68.0,
-       68.0
-      ],
-      [
-       364.8,
-       62.9,
-       68.0,
-       68.0
-      ]
-     ]
-    ]
-   },
-   "fabrica": "diferencias",
-   "access": "premium",
-   "release": "2026-12-21"
-  },
-  {
-   "number": 43,
-   "chapter": 6,
-   "chapterTitle": "El misterio de las profundidades",
-   "title": "Perlas y dólares de arena",
-   "level": "avanzado",
-   "instruction": "Cuenta cada grupo y toca su número.",
-   "type": "count",
-   "game": {
-    "categories": [
-     {
-      "icon": "op-0.png",
-      "answer": 4,
-      "options": []
-     },
-     {
-      "icon": "op-1.png",
-      "answer": 2,
-      "options": []
-     }
-    ]
-   },
-   "fabrica": "cuenta",
-   "access": "premium",
    "release": "2026-12-28"
   },
   {
-   "number": 44,
-   "chapter": 6,
-   "chapterTitle": "El misterio de las profundidades",
-   "title": "La medusa de luz",
-   "level": "avanzado",
-   "instruction": "Esta medusa brilla igual por los dos lados. Termina la mitad de la derecha.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "simetria",
-   "access": "premium",
-   "release": "2026-12-28"
-  },
-  {
-   "number": 45,
-   "chapter": 6,
-   "chapterTitle": "El misterio de las profundidades",
+   "number": 48,
+   "bookNumber": 45,
+   "chapter": 3,
+   "chapterTitle": "Grandes retos",
    "title": "El gran laberinto abisal",
    "level": "avanzado",
-   "instruction": "En el centro del fondo marino brilla el cofre hundido. Llega hasta él desde la flecha verde.",
+   "instruction": "Arrastra el dedo desde Ágata por el camino hasta el final.",
    "type": "maze",
    "game": {
     "cols": 12,
@@ -4765,393 +5224,12 @@
      93,
      94,
      95
-    ]
+    ],
+    "render": "app",
+    "start": "op-inicio.png",
+    "goal": "op-meta.png"
    },
    "fabrica": "laberinto",
-   "access": "premium",
-   "release": "2026-12-28"
-  },
-  {
-   "number": 46,
-   "chapter": 6,
-   "chapterTitle": "El misterio de las profundidades",
-   "title": "Los guardianes del tesoro",
-   "level": "avanzado",
-   "instruction": "Toca un dibujo y después su sombra.",
-   "type": "shadows",
-   "game": {
-    "drawings": [
-     [
-      6.8,
-      23.2,
-      86.3,
-      56.1
-     ],
-     [
-      106.6,
-      1.4,
-      86.3,
-      99.8
-     ],
-     [
-      206.4,
-      16.2,
-      86.3,
-      70.3
-     ],
-     [
-      306.2,
-      14.0,
-      86.3,
-      74.6
-     ],
-     [
-      406.0,
-      0.7,
-      86.3,
-      101.2
-     ]
-    ],
-    "shadows": [
-     [
-      6.8,
-      210.9,
-      86.3,
-      99.8
-     ],
-     [
-      106.6,
-      232.8,
-      86.3,
-      56.1
-     ],
-     [
-      206.4,
-      223.5,
-      86.3,
-      74.6
-     ],
-     [
-      306.2,
-      210.2,
-      86.3,
-      101.2
-     ],
-     [
-      406.0,
-      225.8,
-      86.3,
-      70.3
-     ]
-    ],
-    "accept": [
-     [
-      1
-     ],
-     [
-      0
-     ],
-     [
-      4
-     ],
-     [
-      2
-     ],
-     [
-      3
-     ]
-    ]
-   },
-   "fabrica": "sombras",
-   "access": "premium",
-   "release": "2026-12-28"
-  },
-  {
-   "number": 47,
-   "chapter": 6,
-   "chapterTitle": "El misterio de las profundidades",
-   "title": "Criaturas en la oscuridad",
-   "level": "avanzado",
-   "instruction": "Con la linterna, Ágata ve dos criaturas de cada clase. Encuéntralas todas.",
-   "type": "find",
-   "game": {
-    "items": [
-     {
-      "rect": [
-       148.9,
-       14.4,
-       54.5,
-       54.5
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       292.0,
-       19.8,
-       53.2,
-       53.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       429.5,
-       31.8,
-       57.9,
-       57.9
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       221.7,
-       45.7,
-       58.8,
-       58.8
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       352.4,
-       53.9,
-       57.7,
-       57.7
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       95.8,
-       106.8,
-       59.9,
-       59.9
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       425.9,
-       111.5,
-       55.2,
-       55.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       175.3,
-       130.0,
-       53.6,
-       53.6
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       237.3,
-       123.0,
-       64.0,
-       64.0
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       316.8,
-       145.3,
-       61.1,
-       61.1
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       434.7,
-       174.2,
-       55.2,
-       55.2
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       101.8,
-       204.8,
-       64.7,
-       64.7
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       173.3,
-       203.5,
-       54.1,
-       54.1
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       251.9,
-       222.2,
-       59.0,
-       59.0
-      ],
-      "target": true
-     },
-     {
-      "rect": [
-       332.6,
-       246.3,
-       56.8,
-       56.8
-      ],
-      "target": false
-     },
-     {
-      "rect": [
-       443.9,
-       248.3,
-       53.6,
-       53.6
-      ],
-      "target": false
-     }
-    ]
-   },
-   "fabrica": "busca",
-   "access": "premium",
-   "release": "2026-12-28"
-  },
-  {
-   "number": 48,
-   "chapter": 6,
-   "chapterTitle": "El misterio de las profundidades",
-   "title": "¿Quién se esconde en los puntos?",
-   "level": "avanzado",
-   "instruction": "Une los puntos del 1 al 28 con el dedo, empezando en el círculo verde.",
-   "type": "dots",
-   "game": {
-    "points": [
-     [
-      201.4,
-      21.4
-     ],
-     [
-      260.5,
-      66.1
-     ],
-     [
-      304.7,
-      41.5
-     ],
-     [
-      342.5,
-      56.1
-     ],
-     [
-      309.6,
-      81.2
-     ],
-     [
-      356.0,
-      100.3
-     ],
-     [
-      375.4,
-      160.8
-     ],
-     [
-      330.0,
-      130.2
-     ],
-     [
-      334.1,
-      165.9
-     ],
-     [
-      317.7,
-      220.1
-     ],
-     [
-      296.8,
-      174.7
-     ],
-     [
-      268.8,
-      148.1
-     ],
-     [
-      233.8,
-      229.4
-     ],
-     [
-      256.4,
-      285.5
-     ],
-     [
-      270.1,
-      316.1
-     ],
-     [
-      234.5,
-      334.7
-     ],
-     [
-      159.6,
-      327.2
-     ],
-     [
-      179.1,
-      307.5
-     ],
-     [
-      196.0,
-      258.8
-     ],
-     [
-      226.7,
-      164.6
-     ],
-     [
-      201.6,
-      167.3
-     ],
-     [
-      164.9,
-      184.8
-     ],
-     [
-      148.3,
-      163.1
-     ],
-     [
-      167.2,
-      121.1
-     ],
-     [
-      132.3,
-      121.5
-     ],
-     [
-      146.2,
-      83.2
-     ],
-     [
-      225.8,
-      81.1
-     ],
-     [
-      192.6,
-      47.6
-     ]
-    ]
-   },
-   "fabrica": "puntos (solo en la app; sustituye a recortables)",
-   "appOnly": true,
    "access": "premium",
    "release": "2027-01-04"
   }
