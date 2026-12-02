@@ -104,11 +104,14 @@
     {
      "id": "maquinas-juegos",
      "kind": "activities",
-     "name": "Máquinas gigantes",
-     "title": "Ágata y las máquinas gigantes: juega y aprende",
-     "status": "comingSoon",
-     "teaser": "Grúas, excavadoras y grandes retos",
-     "eta": "En preparación"
+     "name": "Las máquinas gigantes",
+     "title": "Ágata y las máquinas gigantes",
+     "status": "available",
+     "teaser": "48 juegos y aventuras con máquinas gigantes",
+     "manifest": "actividades/maquinas-juegos/manifest.json",
+     "cover": {
+      "asset": "assets/covers/maquinas-juegos.jpg"
+     }
     }
    ]
   }

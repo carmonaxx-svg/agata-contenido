@@ -10,7 +10,7 @@
   "world": "dragones",
   "pdf": "AGATA_REINO_DRAGONES_INTERIOR_KDP_80P_v3_MAESTRO.pdf",
   "seed": 27,
-  "exportedAt": "2026-11-28T07:49:58+00:00"
+  "exportedAt": "2026-12-02T20:28:28+00:00"
  },
  "files": {
   "01/escena.jpg": "69215ca8c653d65af2243c56124cb9a66456274483c54960a74fe20ae330ad92",
@@ -64,7 +64,7 @@
   "23/escena.jpg": "362b5b5cd706628040f80fe5540af2d4a9bd03c05ce358350a4185a7333b2e4d",
   "23/zona.jpg": "a2f1cf58feef5d0af45cd24470c1fe20220ef46f1e2aee5bb38d835fdefd43ef",
   "24/escena.jpg": "fd7e1e9829610aedc91f5096978068a767376bf0407e00c104b1611ec7241015",
-  "24/zona.jpg": "9c8777057899dbebafa328b4c07daf77c76ff9d35d6582f43688d7b4ab08faad",
+  "24/zona.jpg": "7842bbba7159675fb863bd062a83fe93788978a6bd49aa1e2aa874202448b164",
   "25/escena.jpg": "bb8342a40b719abb497ec13deecdc909b34745d23ec5d6431b73e4c8e71c3eca",
   "25/zona.jpg": "ba12e626d3e1c2e884e8ae0a2d41ca82c2c4f8b16f91a886568b8e80e01e8496",
   "26/escena.jpg": "a5a967db3ead2144edc0c19647d096f067f293403fe86ed5f9da1971c3ee604e",
@@ -82,7 +82,7 @@
   "31/escena.jpg": "d2e3508fe0e260b90bbeab15c3907bae2fbe6cc184df3e0640950b9068fc95c0",
   "31/zona.jpg": "970e16733cd111ac2c8f6604fa0e1a2ba2a5b23a32f7fb10b1b532318116398b",
   "32/escena.jpg": "2243dc0d09f91511dae385cfc1f8216551c34783159e80eb55cafbd895d64868",
-  "32/zona.jpg": "a68e5cc72325ca9a8f98d220e6d151766c4b82d759e79e46dfc6f8d14338277f",
+  "32/zona.jpg": "26c0f3727f04d889f6595115581473f947d1fe0cc536549327c0ad7069b9cb84",
   "33/escena.jpg": "7c122083dde2dfda33dbefd86487a9c7e8fb84ef26b5d706d0ac27ea7b0ffdde",
   "33/zona.jpg": "5260a82b758d3f4c42a7937d33133f57c2f3957175f50c5d815c794784c540e5",
   "34/escena.jpg": "5e05744598684ab66a259bb33bf7a2582393146dec2b35d68a065c6890c3d7fa",
@@ -96,7 +96,7 @@
   "37/escena.jpg": "0f5ede0be710e3868ce217442bf1a75fde085056145ab07a6ae8211c35d760e2",
   "37/zona.jpg": "11035482712c2b3a4620344c8dd0bdb453d7c879f090e3cd996b60a17a59eac3",
   "38/escena.jpg": "9bd74f9bf45222f90683a220446f2b9b9fa9f86add5c51e2563a94fdd5825003",
-  "38/zona.jpg": "39316ff11ca895b1a4bba426ac54eed115d2e8c1703b9cf28b1c9b7865c18ad7",
+  "38/zona.jpg": "9a1d3f0897e3b4698ebca30d02d1e51d783e0b78518d9cdb32b6f75db95ef6c9",
   "39/escena.jpg": "5a21477d8af2d11c9b76ca53fbff67d7910c89a849d7c763bc389251db1afa55",
   "39/zona.jpg": "855a5e48e066ed7f519c0a3f2a6d863450fc9351281bcd46f71753747cd87516",
   "40/escena.jpg": "a744e7fd10a30976e945ccae6b9ed5969579a34382d9df74b3173d8e4cdefc22",
@@ -123,7 +123,7 @@
   "47/escena.jpg": "71a85decc3e17b6171c6c956f796013914a993655ddfc2696e192ccd0813ac92",
   "47/zona.jpg": "b63b7434a818bf8e75789be802272f240e3fd2a51a56d07a788259e827eb2ac1",
   "48/escena.jpg": "b3a52e1d2cc52eff017df5674cbe8ca738bfa760355552c454f45acf690ed254",
-  "48/zona.jpg": "140514cfd70142e2323953454ad318fc31a14daaecc89496218fb7b514c9e900"
+  "48/zona.jpg": "68737ddcb6bbd0820ff5b1f816ef45aecaad700d26b39f74710df749574ac107"
  },
  "missions": [
   {
@@ -2125,12 +2125,80 @@
    "number": 24,
    "chapter": 3,
    "chapterTitle": "El bosque de los cristales",
-   "title": "El refugio secreto",
+   "title": "¿Quién se esconde en los puntos?",
    "level": "intermedio",
-   "instruction": "Colorea y decora la escena como más te guste.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "recortables",
+   "instruction": "Une los puntos del 1 al 16 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      250.8,
+      44.2
+     ],
+     [
+      332.5,
+      63.7
+     ],
+     [
+      393.4,
+      117.4
+     ],
+     [
+      354.4,
+      124.8
+     ],
+     [
+      397.7,
+      171.2
+     ],
+     [
+      400.4,
+      235.6
+     ],
+     [
+      345.2,
+      288.4
+     ],
+     [
+      261.0,
+      302.2
+     ],
+     [
+      201.8,
+      307.2
+     ],
+     [
+      131.7,
+      267.1
+     ],
+     [
+      102.0,
+      198.1
+     ],
+     [
+      112.1,
+      146.2
+     ],
+     [
+      118.7,
+      104.1
+     ],
+     [
+      161.1,
+      96.7
+     ],
+     [
+      188.0,
+      83.6
+     ],
+     [
+      246.4,
+      91.2
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
    "access": "premium",
    "release": "2026-11-30"
   },
@@ -2814,12 +2882,104 @@
    "number": 32,
    "chapter": 4,
    "chapterTitle": "Las montañas del viento",
-   "title": "Prepara la expedición",
+   "title": "¿Quién se esconde en los puntos?",
    "level": "intermedio",
-   "instruction": "Colorea y decora la escena como más te guste.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "recortables",
+   "instruction": "Une los puntos del 1 al 22 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      237.9,
+      32.9
+     ],
+     [
+      282.5,
+      34.7
+     ],
+     [
+      323.2,
+      43.3
+     ],
+     [
+      357.2,
+      64.0
+     ],
+     [
+      383.5,
+      95.8
+     ],
+     [
+      403.8,
+      129.8
+     ],
+     [
+      390.9,
+      166.1
+     ],
+     [
+      368.5,
+      199.0
+     ],
+     [
+      345.0,
+      230.7
+     ],
+     [
+      319.0,
+      261.9
+     ],
+     [
+      290.2,
+      292.2
+     ],
+     [
+      260.5,
+      320.4
+     ],
+     [
+      226.0,
+      308.2
+     ],
+     [
+      196.5,
+      279.4
+     ],
+     [
+      169.0,
+      248.2
+     ],
+     [
+      142.7,
+      217.0
+     ],
+     [
+      118.8,
+      184.6
+     ],
+     [
+      97.5,
+      151.3
+     ],
+     [
+      105.2,
+      114.0
+     ],
+     [
+      128.4,
+      81.6
+     ],
+     [
+      157.8,
+      52.9
+     ],
+     [
+      195.8,
+      39.0
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
    "access": "premium",
    "release": "2026-12-07"
   },
@@ -3371,12 +3531,120 @@
    "number": 38,
    "chapter": 5,
    "chapterTitle": "El castillo de las nubes",
-   "title": "Los visitantes del castillo",
+   "title": "¿Quién se esconde en los puntos?",
    "level": "intermedio",
-   "instruction": "Colorea y decora la escena como más te guste.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "recortables",
+   "instruction": "Une los puntos del 1 al 26 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      239.5,
+      87.2
+     ],
+     [
+      279.0,
+      90.6
+     ],
+     [
+      312.7,
+      105.0
+     ],
+     [
+      340.9,
+      129.0
+     ],
+     [
+      360.8,
+      159.1
+     ],
+     [
+      372.7,
+      193.2
+     ],
+     [
+      396.8,
+      216.5
+     ],
+     [
+      395.5,
+      248.1
+     ],
+     [
+      363.3,
+      259.7
+     ],
+     [
+      328.3,
+      266.6
+     ],
+     [
+      295.0,
+      257.5
+     ],
+     [
+      278.9,
+      229.2
+     ],
+     [
+      286.1,
+      201.2
+     ],
+     [
+      256.8,
+      181.3
+     ],
+     [
+      221.4,
+      191.4
+     ],
+     [
+      214.1,
+      219.0
+     ],
+     [
+      217.4,
+      250.6
+     ],
+     [
+      184.5,
+      263.4
+     ],
+     [
+      148.8,
+      270.4
+     ],
+     [
+      116.1,
+      257.5
+     ],
+     [
+      94.9,
+      231.2
+     ],
+     [
+      113.4,
+      202.5
+     ],
+     [
+      131.7,
+      175.6
+     ],
+     [
+      148.0,
+      143.8
+     ],
+     [
+      172.4,
+      115.9
+     ],
+     [
+      203.8,
+      97.4
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
    "access": "premium",
    "release": "2026-12-21"
   },
@@ -4951,12 +5219,120 @@
    "number": 48,
    "chapter": 6,
    "chapterTitle": "La gran fiesta de los dragones",
-   "title": "El último secreto de los dragones",
+   "title": "¿Quién se esconde en los puntos?",
    "level": "avanzado",
-   "instruction": "Colorea y decora la escena como más te guste.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "recortables",
+   "instruction": "Une los puntos del 1 al 26 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      249.9,
+      25.9
+     ],
+     [
+      294.4,
+      30.2
+     ],
+     [
+      311.4,
+      48.9
+     ],
+     [
+      275.4,
+      69.4
+     ],
+     [
+      253.9,
+      104.4
+     ],
+     [
+      252.1,
+      147.6
+     ],
+     [
+      269.5,
+      184.2
+     ],
+     [
+      287.4,
+      220.8
+     ],
+     [
+      323.8,
+      240.4
+     ],
+     [
+      367.4,
+      241.3
+     ],
+     [
+      404.7,
+      231.9
+     ],
+     [
+      387.6,
+      268.6
+     ],
+     [
+      356.5,
+      298.4
+     ],
+     [
+      320.3,
+      318.3
+     ],
+     [
+      279.5,
+      329.7
+     ],
+     [
+      234.5,
+      329.7
+     ],
+     [
+      193.1,
+      319.3
+     ],
+     [
+      156.6,
+      300.4
+     ],
+     [
+      125.4,
+      270.4
+     ],
+     [
+      105.2,
+      235.5
+     ],
+     [
+      95.8,
+      194.7
+     ],
+     [
+      98.2,
+      150.6
+     ],
+     [
+      112.9,
+      112.5
+     ],
+     [
+      137.0,
+      78.9
+     ],
+     [
+      169.9,
+      51.8
+     ],
+     [
+      207.5,
+      34.5
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
    "access": "premium",
    "release": "2027-01-04"
   }

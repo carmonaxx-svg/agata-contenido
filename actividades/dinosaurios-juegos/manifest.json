@@ -10,7 +10,7 @@
   "world": "dinosaurios",
   "pdf": "AGATA_VALLE_DINOSAURIOS_INTERIOR_KDP_80P_MAESTRO.pdf",
   "seed": 27,
-  "exportedAt": "2026-11-28T07:51:48+00:00"
+  "exportedAt": "2026-12-02T20:27:41+00:00"
  },
  "files": {
   "01/escena.jpg": "1e22855f782a50ca7244075255e7c3fd59b3d0daf07837dee258c909cddfd0c5",
@@ -64,7 +64,7 @@
   "23/escena.jpg": "ba757a8bd7ca5100095b37efb67b32cbf3d1517e8ce1739b6ff7d15866001b24",
   "23/zona.jpg": "162c83c8ab221353de20d05c44209346fb310b6e50925ce8b6fa80760db92e85",
   "24/escena.jpg": "8919bf0c87547a138af4ca0597e8d2ec81813aea5155022cda8b256d5f9f4dd9",
-  "24/zona.jpg": "221316117931df8428dfa44fc705b4ae3e0fae5491853883b4cf408ad7d1755b",
+  "24/zona.jpg": "3ad44138cc8083d4bf5b657e4a7ed83f6a05adc7994707fba7f69bf74b471d91",
   "25/escena.jpg": "84c91cbf581fc958c6cd6fc5c8912d51a6a176baa2c902a644f9074bc74db8b6",
   "25/zona.jpg": "bf9a175890d987634a32d856b15b3561356e1e74d1320f48b5ae3f1b64519c15",
   "26/escena.jpg": "771170df75d1e979342bbf81dbf2ce15452d0d7caeb68106db1f3a2a7fa72027",
@@ -100,7 +100,7 @@
   "39/escena.jpg": "d5e4b7d1218a79e628f8086c017ead1c2c5c830db525382a205906153d7f04a3",
   "39/zona.jpg": "4a2ea43a7d408711352d3efb8af6639dce2d455ac251cad35006eb62cade9ca7",
   "40/escena.jpg": "4f6ddf00c9cd973fdddcf33c3d2625d15b37496ff4d6b1f463f7552a41709a21",
-  "40/zona.jpg": "5bdb4372ca4a7e48336452127ea5660427df58193030525c9b29d5a92a35b983",
+  "40/zona.jpg": "0cbd37020e01a19f148a8e74b06572afc888353f520116a550894fabb2044959",
   "41/escena.jpg": "d317967fb8d8eceabe11d9bce9e355a36555828b8111782b3327e76567b8d6a9",
   "41/op-0.png": "ef60afcf1889196124ed71a6cc9bbcf11556c3878121fe57360454d2f5add0a2",
   "41/op-1.png": "0f204e0c98a4c4681b4fd9562d9a8e62a1461b50c9811a8863e431af8dcca678",
@@ -115,7 +115,7 @@
   "43/op-1-1.png": "0eed898de8ee3895f1e6f0767659595a3e5c68456f68c9bdfbfc3d907f0e2ead",
   "43/zona.jpg": "859658e72313ef81263417f9c6903689670a4b48c6cd50260812b6e04efbed9f",
   "44/escena.jpg": "d914a4e81cd87bbeef99646994acc94d0bf20425aae0e7976072c3e10ca13b58",
-  "44/zona.jpg": "e389378444bd90e43f198e3a2867562ea661fc822fc52077a8da97bf0dacd42d",
+  "44/zona.jpg": "0400de877d1c59cd610cd8edb8914d239517ff1ebb94d952b9559408bbef4bb1",
   "45/escena.jpg": "b323a690e7940085818a69474c4d41d178b4b6bff69696233d9c5376ef680225",
   "45/zona.jpg": "21ce4af7a9a111b1361e40560c4dc71e41dcd8f1d0e686fa6f6cabc056bb2256",
   "46/escena.jpg": "d4b86fe525524e883afc04cfdde5d8aabf36778ca79da4e68ff53a00b7f9e239",
@@ -123,7 +123,7 @@
   "47/escena.jpg": "c7d99d22811665ec3e633a1573032fe47ae45127ebfbea1afcd838b4a6a392ab",
   "47/zona.jpg": "cdd87552f01d1e8cb06bdd4c49ec7a6ad53c8c2c68fcb985d3732e656c956968",
   "48/escena.jpg": "b48346894065dad172c49047c912e6ea7f3affd8de31fc8ecc5f0993e53b8a1c",
-  "48/zona.jpg": "9bf2f4240786d7fcfc789f25d37c3e1f36e0f7a0aa076e6d5a06769d1e8433f3"
+  "48/zona.jpg": "0cb569f57af2d0c53489c47982f466de61e215c1046306a59c57f6c7c0fc3728"
  },
  "missions": [
   {
@@ -2071,12 +2071,88 @@
    "number": 24,
    "chapter": 3,
    "chapterTitle": "El lago de los cuellos largos",
-   "title": "Los amigos del lago",
+   "title": "¿Quién se esconde en los puntos?",
    "level": "intermedio",
-   "instruction": "Colorea y decora la escena como más te guste.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "recortables",
+   "instruction": "Une los puntos del 1 al 18 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      257.5,
+      21.4
+     ],
+     [
+      315.8,
+      42.9
+     ],
+     [
+      354.2,
+      93.3
+     ],
+     [
+      327.2,
+      145.8
+     ],
+     [
+      315.3,
+      188.4
+     ],
+     [
+      344.6,
+      238.4
+     ],
+     [
+      384.9,
+      283.1
+     ],
+     [
+      340.2,
+      329.9
+     ],
+     [
+      275.7,
+      319.6
+     ],
+     [
+      215.4,
+      326.3
+     ],
+     [
+      150.8,
+      306.0
+     ],
+     [
+      115.2,
+      252.0
+     ],
+     [
+      136.9,
+      191.1
+     ],
+     [
+      160.4,
+      236.8
+     ],
+     [
+      199.6,
+      203.5
+     ],
+     [
+      220.8,
+      160.9
+     ],
+     [
+      207.5,
+      109.3
+     ],
+     [
+      212.9,
+      57.5
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
    "access": "premium",
    "release": "2026-11-30"
   },
@@ -3505,12 +3581,72 @@
    "number": 40,
    "chapter": 5,
    "chapterTitle": "La montaña del volcán dormido",
-   "title": "El equipo del explorador",
+   "title": "¿Quién se esconde en los puntos?",
    "level": "avanzado",
-   "instruction": "Colorea y decora la escena como más te guste.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "recortables",
+   "instruction": "Une los puntos del 1 al 14 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      367.5,
+      21.4
+     ],
+     [
+      391.8,
+      76.9
+     ],
+     [
+      335.3,
+      130.9
+     ],
+     [
+      295.7,
+      193.1
+     ],
+     [
+      252.4,
+      254.1
+     ],
+     [
+      232.6,
+      303.0
+     ],
+     [
+      198.1,
+      336.0
+     ],
+     [
+      143.0,
+      315.0
+     ],
+     [
+      102.5,
+      275.0
+     ],
+     [
+      127.1,
+      240.1
+     ],
+     [
+      147.8,
+      220.4
+     ],
+     [
+      201.7,
+      171.0
+     ],
+     [
+      264.0,
+      129.6
+     ],
+     [
+      309.1,
+      69.6
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
    "access": "premium",
    "release": "2026-12-21"
   },
@@ -3713,12 +3849,120 @@
    "number": 44,
    "chapter": 6,
    "chapterTitle": "La gran fiesta de la manada",
-   "title": "Los invitados de la fiesta",
+   "title": "¿Quién se esconde en los puntos?",
    "level": "avanzado",
-   "instruction": "Colorea y decora la escena como más te guste.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "recortables",
+   "instruction": "Une los puntos del 1 al 26 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      283.2,
+      21.4
+     ],
+     [
+      321.6,
+      26.5
+     ],
+     [
+      353.2,
+      44.1
+     ],
+     [
+      375.8,
+      72.8
+     ],
+     [
+      387.8,
+      106.4
+     ],
+     [
+      387.1,
+      144.9
+     ],
+     [
+      374.3,
+      177.7
+     ],
+     [
+      351.1,
+      205.5
+     ],
+     [
+      319.0,
+      222.2
+     ],
+     [
+      280.5,
+      227.6
+     ],
+     [
+      244.7,
+      217.6
+     ],
+     [
+      222.6,
+      242.0
+     ],
+     [
+      202.3,
+      270.3
+     ],
+     [
+      182.6,
+      300.3
+     ],
+     [
+      157.7,
+      328.0
+     ],
+     [
+      122.9,
+      331.8
+     ],
+     [
+      111.2,
+      299.5
+     ],
+     [
+      130.2,
+      269.1
+     ],
+     [
+      156.4,
+      241.8
+     ],
+     [
+      185.2,
+      215.7
+     ],
+     [
+      204.3,
+      188.9
+     ],
+     [
+      193.5,
+      157.7
+     ],
+     [
+      189.0,
+      119.4
+     ],
+     [
+      198.9,
+      84.2
+     ],
+     [
+      219.1,
+      54.4
+     ],
+     [
+      248.1,
+      32.4
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
    "access": "premium",
    "release": "2026-12-28"
   },
@@ -4447,12 +4691,128 @@
    "number": 48,
    "chapter": 6,
    "chapterTitle": "La gran fiesta de la manada",
-   "title": "El gran final de la manada",
+   "title": "¿Quién se esconde en los puntos?",
    "level": "avanzado",
-   "instruction": "Colorea y decora la escena como más te guste.",
-   "type": "draw",
-   "game": {},
-   "fabrica": "recortables",
+   "instruction": "Une los puntos del 1 al 28 con el dedo, empezando en el círculo verde.",
+   "type": "dots",
+   "game": {
+    "points": [
+     [
+      255.5,
+      21.6
+     ],
+     [
+      292.6,
+      32.1
+     ],
+     [
+      329.1,
+      44.3
+     ],
+     [
+      344.5,
+      76.3
+     ],
+     [
+      317.9,
+      100.0
+     ],
+     [
+      337.4,
+      123.2
+     ],
+     [
+      368.0,
+      142.9
+     ],
+     [
+      374.9,
+      179.7
+     ],
+     [
+      389.8,
+      213.8
+     ],
+     [
+      402.5,
+      248.6
+     ],
+     [
+      401.1,
+      287.7
+     ],
+     [
+      375.9,
+      314.2
+     ],
+     [
+      339.5,
+      325.9
+     ],
+     [
+      302.4,
+      328.5
+     ],
+     [
+      263.7,
+      335.7
+     ],
+     [
+      223.2,
+      331.8
+     ],
+     [
+      188.7,
+      315.7
+     ],
+     [
+      154.1,
+      325.4
+     ],
+     [
+      117.0,
+      318.2
+     ],
+     [
+      96.7,
+      286.7
+     ],
+     [
+      99.8,
+      248.5
+     ],
+     [
+      114.0,
+      214.3
+     ],
+     [
+      129.8,
+      180.5
+     ],
+     [
+      143.7,
+      146.0
+     ],
+     [
+      172.6,
+      124.3
+     ],
+     [
+      201.6,
+      98.6
+     ],
+     [
+      220.6,
+      76.0
+     ],
+     [
+      222.4,
+      37.8
+     ]
+    ]
+   },
+   "fabrica": "puntos (solo en la app; sustituye a recortables)",
+   "appOnly": true,
    "access": "premium",
    "release": "2027-01-04"
   }
